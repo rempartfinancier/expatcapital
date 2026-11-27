@@ -6,7 +6,7 @@ section: page
 ordre: 8
 ---
 
-## Protéger et transmettre le patrimoine des Français qui vivent à l'étranger
+## Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
 
 Capital Expat accompagne les Français installés hors de France sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
 

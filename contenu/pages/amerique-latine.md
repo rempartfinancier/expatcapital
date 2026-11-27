@@ -6,7 +6,7 @@ section: page
 ordre: 0
 ---
 
-## Protéger et transmettre le patrimoine des Français qui vivent à l'étranger
+## Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
 
 Chaque pays d'Amérique latine a ses propres règles de séjour, de fiscalité, de santé et de banque. Capital Expat vous aide à relier ces règles à votre patrimoine et à votre protection, pour le Mexique, la Colombie, le Brésil, le Chili, le Pérou, l'Argentine, l'Uruguay et d'autres pays.
 

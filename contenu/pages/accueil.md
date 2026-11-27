@@ -5,7 +5,7 @@ url: /
 section: page
 ordre: 1
 hero: oui
-h1: Protéger et transmettre le patrimoine des Français qui vivent à l'étranger
+h1: Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
 surtitre: Français de l'étranger : Europe et Amérique latine
 cta: Réserver un appel de 30 minutes|/contact/#rendez-vous
 cta2: Découvrir la méthode|/accompagnement/

@@ -4,7 +4,7 @@ Site statique généré par `build.py` (Python 3, aucune dépendance). Il fusion
 
 ## Promesse retenue
 
-> Protéger et transmettre le patrimoine des Français qui vivent à l'étranger.
+> Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger.
 
 Pourquoi celle-ci : elle nomme les deux sujets du cabinet (protéger, transmettre), le public (les Français installés hors de France) et reste vraie pour les deux zones sans citer de pays.
 

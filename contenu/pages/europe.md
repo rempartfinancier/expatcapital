@@ -6,7 +6,7 @@ section: page
 ordre: 1
 ---
 
-## Protéger et transmettre le patrimoine des Français qui vivent à l'étranger
+## Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
 
 Installé en Europe, vous gardez souvent des liens avec la France : un bien immobilier, une épargne, une retraite, une famille. Ces éléments relèvent de plusieurs pays à la fois, ce qui rend utile une vue d'ensemble.
 

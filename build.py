@@ -391,7 +391,7 @@ def pied(docs):
     return f"""<footer class="pied"><div class="conteneur">
 <div class="colonnes">
 <div class="marque"><a class="logo" href="/">capital<em>expat</em></a>
-<p>Protéger et transmettre le patrimoine des Français qui vivent à l'étranger, en Europe comme en Amérique latine.</p></div>
+<p>Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger.</p></div>
 <div><strong>Accompagnement</strong><ul><li><a href="/accompagnement/">Méthode en quatre étapes</a></li><li><a href="/tarifs/">Tarifs et honoraires</a></li><li><a href="/faq/">Questions fréquentes</a></li></ul></div>
 <div><strong>Expertises</strong><ul><li><a href="/patrimoine/">Patrimoine</a></li><li><a href="/protection/">Protection</a></li><li><a href="/europe/">Vivre en Europe</a></li><li><a href="/amerique-latine/">Vivre en Amérique latine</a></li></ul></div>
 <div><strong>Contact</strong><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#rendez-vous">Prendre rendez-vous</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
