@@ -36,7 +36,7 @@ REDIRECTIONS = os.path.join(ROOT, "docs", "redirections.csv")
 
 SITE_URL = "https://expatcapital.fr"  # domaine retenu
 # Tant que le domaine n'est pas validé, le site reste masqué des moteurs de recherche.
-NOINDEX = True
+NOINDEX = False
 NOM = "Expat Capital"
 CAL_COMPTE = "rempartfinancier"  # compte Cal.com unique
 CAL_SLUG = "capitalexpat"        # slug du site, seule valeur propre à ce site
