@@ -1,6 +1,6 @@
 ---
 title: Contact et prise de rendez-vous
-description: Parlez de votre patrimoine et de votre protection à l'étranger lors d'un appel visio de 30 minutes, ou joignez Capital Expat par téléphone ou par e-mail.
+description: Parlez de votre patrimoine et de votre protection à l'étranger lors d'un appel visio de 30 minutes, ou joignez Expat Capital par téléphone ou par e-mail.
 url: /contact/
 section: page
 ordre: 9

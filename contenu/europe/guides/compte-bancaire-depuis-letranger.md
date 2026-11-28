@@ -145,6 +145,6 @@ Gérer ses comptes depuis l'étranger est faisable si vous vous y prenez avant l
 
 Écrivez dès maintenant à votre banque pour connaître sa politique à l'égard des non-résidents. Pour que vos proches sachent quoi faire en cas de décès, lisez [la succession d'un expatrié et le règlement européen](/europe/guides/succession-expatrie-reglement-europeen/), qui explique quelle loi s'applique à votre succession.
 
-Capital Expat accompagne les expatriés originaires d'Europe sur le patrimoine et la protection, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nos honoraires et toute commission éventuelle vous sont annoncés par écrit, et rien ne démarre sans votre accord écrit.
+Expat Capital accompagne les expatriés originaires d'Europe sur le patrimoine et la protection, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nos honoraires et toute commission éventuelle vous sont annoncés par écrit, et rien ne démarre sans votre accord écrit.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé : une situation réelle se regarde au cas par cas. Les règles bancaires et fiscales varient selon les pays et les établissements, et elles évoluent. Aucun rendement, aucune économie d'impôt ni aucune décision d'une banque ou d'une administration ne peut être promis.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Générateur du site Capital Expat : Markdown (contenu/) vers HTML statique (site/).
+"""Générateur du site Expat Capital : Markdown (contenu/) vers HTML statique (site/).
 
 Aucune dépendance externe. Usage : python3 build.py
 
@@ -34,10 +34,10 @@ SITE = os.path.join(ROOT, "site")
 ASSETS = os.path.join(ROOT, "assets")
 REDIRECTIONS = os.path.join(ROOT, "docs", "redirections.csv")
 
-SITE_URL = "https://capitalexpat.com"  # domaine visé, à valider avant mise en ligne
+SITE_URL = "https://expatcapital.fr"  # domaine retenu
 # Tant que le domaine n'est pas validé, le site reste masqué des moteurs de recherche.
 NOINDEX = True
-NOM = "Capital Expat"
+NOM = "Expat Capital"
 CAL_COMPTE = "rempartfinancier"  # compte Cal.com unique
 CAL_SLUG = "capitalexpat"        # slug du site, seule valeur propre à ce site
 TEL = "+33 1 84 16 37 91"
@@ -53,8 +53,7 @@ NAV = [
     ("/accompagnement/", "Accompagnement"),
     ("/patrimoine/", "Patrimoine"),
     ("/protection/", "Protection"),
-    ("/europe/", "Europe"),
-    ("/amerique-latine/", "Amérique latine"),
+    ("/zones/", "Zones"),
     ("/tarifs/", "Tarifs"),
     ("/faq/", "Questions"),
 ]
@@ -390,10 +389,10 @@ def navigation(mobile=False):
 def pied(docs):
     return f"""<footer class="pied"><div class="conteneur">
 <div class="colonnes">
-<div class="marque"><a class="logo" href="/">capital<em>expat</em></a>
+<div class="marque"><a class="logo" href="/">expat<em>capital</em></a>
 <p>Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger.</p></div>
 <div><strong>Accompagnement</strong><ul><li><a href="/accompagnement/">Méthode en quatre étapes</a></li><li><a href="/tarifs/">Tarifs et honoraires</a></li><li><a href="/faq/">Questions fréquentes</a></li></ul></div>
-<div><strong>Expertises</strong><ul><li><a href="/patrimoine/">Patrimoine</a></li><li><a href="/protection/">Protection</a></li><li><a href="/europe/">Vivre en Europe</a></li><li><a href="/amerique-latine/">Vivre en Amérique latine</a></li></ul></div>
+<div><strong>Expertises</strong><ul><li><a href="/patrimoine/">Patrimoine</a></li><li><a href="/protection/">Protection</a></li><li><a href="/zones/">Les six zones</a></li></ul></div>
 <div><strong>Contact</strong><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#rendez-vous">Prendre rendez-vous</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
 </div>
 <p class="avertissement">Les informations publiées sur ce site sont données à titre pédagogique. Elles ne constituent pas un conseil personnalisé. Toute décision fiscale, juridique, patrimoniale ou d'assurance doit être prise après l'examen de votre situation. Les rémunérations éventuelles sont annoncées par écrit, avant toute mission : voir les <a href="/tarifs/">tarifs</a> et les <a href="/mentions-legales/">mentions légales</a>.</p>
@@ -487,7 +486,7 @@ def gabarit(titre, desc, url, corps, classe, ld=None, fil=None):
 <span>Téléphone du cabinet : <a class="tel" href="tel:+33184163791">{html.escape(TEL)}</a></span>
 </div></div>
 <header class="haut"><div class="conteneur barre">
-<a class="logo" href="/">capital<em>expat</em></a>
+<a class="logo" href="/">expat<em>capital</em></a>
 <nav class="menu" aria-label="Principal">{NAVIGATION_CACHE["bureau"]}</nav>
 <div class="actions-haut">
 <a class="bouton petit" href="/contact/#rendez-vous">Prendre rendez-vous</a>

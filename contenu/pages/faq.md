@@ -11,8 +11,8 @@ ordre: 7
 Faire appel à un conseil depuis l'étranger suppose de lui accorder sa confiance sans l'avoir rencontré. Il est donc normal de vouloir des réponses précises avant de réserver un appel. Si votre question n'y figure pas, posez-la pendant l'appel ou écrivez-nous depuis la page [contact](/contact/).
 
 :::faq
-### À qui s'adresse Capital Expat ?
-Aux Français qui vivent à l'étranger, s'apprêtent à partir ou envisagent de revenir. Nous couvrons deux zones : l'[Europe](/europe/) et ses pays voisins, et l'[Amérique latine](/amerique-latine/) (Mexique, Colombie, Brésil, Chili, Pérou, Argentine, Uruguay et d'autres pays). Si votre pays n'est pas couvert, nous vous le disons dès le premier appel.
+### À qui s'adresse Expat Capital ?
+Aux Français qui vivent à l'étranger, s'apprêtent à partir ou envisagent de revenir. Nous couvrons six zones : l'[Europe](/europe/) (Union européenne et pays voisins, avec aussi le Canada, le Maroc et les Émirats arabes unis), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). L'Amérique latine comprend notamment le Mexique, la Colombie, le Brésil, le Chili, le Pérou, l'Argentine et l'Uruguay. Si votre pays n'est pas couvert, nous vous le disons dès le premier appel.
 ### Que traitez-vous exactement ?
 Deux sujets : votre [patrimoine](/patrimoine/) (épargne, immobilier, fiscalité, retraite, transmission) et votre [protection](/protection/) (prévoyance, santé, rapatriement, responsabilité civile, dépendance, habitation).
 ### Comment se déroule le premier appel ?
@@ -27,6 +27,10 @@ Par des honoraires et, lorsque nous mettons en place un contrat à votre demande
 Non. Aucun rendement n'est garanti, et un placement peut perdre de la valeur. Les décisions fiscales et juridiques relèvent des administrations et des tribunaux. Nous vous disons ce qui est certain, ce qui est probable et ce qui reste incertain.
 ### Comment traitez-vous une situation qui concerne plusieurs pays ?
 Nous commençons par établir votre résidence fiscale et ce qui s'applique dans chaque pays, puis nous classons les actions dans l'ordre. Si un avocat, un notaire ou un expert local est nécessaire, nous vous l'indiquons et vous gardez le choix du professionnel.
+### Comment savoir dans quel pays je suis résident fiscal ?
+En droit français, vous êtes domicilié fiscalement en France si votre foyer y reste, si vous y exercez une activité professionnelle (sauf accessoire) ou si vous y avez le centre de vos intérêts économiques. Si deux pays vous considèrent comme résident, les conventions fiscales internationales prévalent sur le droit interne ([impots.gouv.fr](https://www.impots.gouv.fr/particulier/suis-je-bien-non-resident)). Nous vérifions ces critères avec vous dans le bilan.
+### La carte européenne d'assurance maladie me couvre-t-elle à l'étranger ?
+Elle concerne les séjours temporaires dans l'Union européenne, en Norvège, en Islande, au Liechtenstein, en Suisse et au Royaume-Uni, et ne remplace pas une assurance voyage privée pour le sauvetage ou le rapatriement ([Cleiss](https://www.cleiss.fr/particuliers/ceam.html)). Pour une installation durable, interrogez votre caisse d'assurance maladie sur votre situation, car la carte ne vise pas ce cas.
 ### Le décalage horaire est-il un obstacle ?
 Non. Les appels se font en visio et vous choisissez le créneau qui vous convient. Le suivi se fait par écrit.
 ### Pouvez-vous faire mes démarches à ma place ?

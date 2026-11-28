@@ -1,21 +1,21 @@
 ---
-title: Capital Expat : patrimoine et protection des Français
-description: Capital Expat conseille les Français qui vivent à l'étranger sur leur patrimoine et leur protection, en Europe et en Amérique latine, avec un plan écrit.
+title: Expat Capital : patrimoine et protection des Français
+description: Expat Capital conseille les Français qui vivent à l'étranger sur leur patrimoine et leur protection, dans six zones du monde, avec un plan écrit.
 url: /
 section: page
 ordre: 1
 hero: oui
 h1: Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
-surtitre: Français de l'étranger : Europe et Amérique latine
+surtitre: Français de l'étranger : six zones, un seul interlocuteur
 cta: Réserver un appel de 30 minutes|/contact/#rendez-vous
 cta2: Découvrir la méthode|/accompagnement/
 ---
 
-## Que fait Capital Expat pour les Français qui vivent à l'étranger ?
+## Que fait Expat Capital pour les Français qui vivent à l'étranger ?
 
-Capital Expat accompagne les Français qui vivent hors de France, qui s'apprêtent à partir ou qui envisagent de revenir. Nous traitons deux sujets, votre patrimoine et votre protection, avec un seul interlocuteur et dans un ordre précis : ce qui est urgent ou difficile à corriger plus tard passe d'abord, le reste suit.
+Expat Capital accompagne les Français qui vivent hors de France, qui s'apprêtent à partir ou qui envisagent de revenir. Nous traitons deux sujets, votre patrimoine et votre protection, avec un seul interlocuteur et dans un ordre précis : ce qui est urgent ou difficile à corriger plus tard passe d'abord, le reste suit.
 
-Nous intervenons dans deux zones. L'[Europe](/europe/) et ses pays voisins d'un côté, l'[Amérique latine](/amerique-latine/) de l'autre (Mexique, Colombie, Brésil, Chili, Pérou, Argentine, Uruguay et d'autres pays). Les règles changent d'un pays à l'autre, mais la difficulté est partout la même : votre patrimoine et votre protection dépendent désormais de plusieurs pays, dont les règles ne sont pas faites pour s'emboîter.
+Nous intervenons dans six zones : l'[Europe](/europe/) (Union européenne et pays voisins, avec aussi le Canada, le Maroc et les Émirats arabes unis), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). L'Amérique latine couvre notamment le Mexique, la Colombie, le Brésil, le Chili, le Pérou, l'Argentine et l'Uruguay. Les règles changent d'un pays à l'autre, mais la difficulté est partout la même : votre patrimoine et votre protection dépendent désormais de plusieurs pays, dont les règles ne sont pas faites pour s'emboîter.
 
 :::piliers
 ### Patrimoine
@@ -37,6 +37,8 @@ Un bilan, un plan d'action écrit, une mise en œuvre contrôlée, puis un suivi
 Parce que l'un dépend de l'autre. Un contrat de prévoyance ou de santé mal choisi peut obliger à vendre des actifs au mauvais moment. Une épargne bien construite ne vaut pas grand-chose si une maladie, un décès ou un accident à l'étranger n'a pas été anticipé. Et la transmission, souvent repoussée, suppose de savoir quel pays appliquera quelle règle à votre succession.
 
 Traiter ces sujets dans un même dossier évite les décisions contradictoires. Cela permet aussi de savoir ce que vous avez réellement, ce qui est couvert et ce qui ne l'est pas.
+
+La succession en donne un exemple. Dans l'Union européenne, le règlement n° 650/2012 désigne en principe la loi de la résidence habituelle du défunt (article 21), avec une option pour la loi de sa nationalité (article 22). Le Danemark et l'Irlande n'y participent pas ([texte du règlement sur EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012R0650)). Hors de l'Union, chaque pays applique sa propre règle, qu'il faut vérifier auprès d'un notaire local.
 
 ## Comment travaillons-nous ?
 
@@ -60,7 +62,9 @@ Rien ne démarre sans votre accord écrit. Un point annuel permet ensuite d'adap
 
 ## Quel que soit votre pays de résidence
 
-Que vous viviez à Lisbonne, à Montréal, à Dubaï, à Mexico ou à Bogotá, la méthode reste la même. Les guides par pays et par sujet vous donnent un premier niveau d'information avant tout rendez-vous : consultez les [guides pour l'Europe](/europe/guides/) ou les [contenus pour l'Amérique latine](/amerique-latine/).
+Que vous viviez à Lisbonne, à Montréal, à Dubaï, à Mexico ou à Bogotá, la méthode reste la même. Les guides par pays et par sujet vous donnent un premier niveau d'information avant tout rendez-vous : consultez les [guides pour l'Europe](/europe/guides/), les [contenus pour l'Amérique latine](/amerique-latine/) ou la page de votre zone : [Amérique du Nord](/amerique-du-nord/), [Afrique](/afrique/), [Asie-Pacifique](/asie-pacifique/), [Moyen-Orient](/moyen-orient/).
+
+> **Avant de partir.** Lisez la fiche officielle de votre pays dans les [Conseils aux voyageurs](https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/) du ministère de l'Europe et des Affaires étrangères, qui signale les zones déconseillées. Le dispositif Fil d'Ariane permet de s'y inscrire pour recevoir des alertes pendant le séjour.
 
 Pour connaître le coût de l'accompagnement, rendez-vous sur la page [tarifs](/tarifs/). Les réponses aux questions courantes figurent dans la [FAQ](/faq/).
 

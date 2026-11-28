@@ -1,6 +1,6 @@
-# Capital Expat : patrimoine et protection des Français qui vivent à l'étranger
+# Expat Capital : patrimoine et protection des Français qui vivent à l'étranger
 
-Site statique généré par `build.py` (Python 3, aucune dépendance). Il fusionne les deux sites précédents, expateuro (Europe) et expatlatam-fr (Amérique latine), en un seul site. Domaine visé : capitalexpat.com, pas encore validé : le site reste en `noindex` tant que vous ne l'avez pas validé.
+Site statique généré par `build.py` (Python 3, aucune dépendance). Il fusionne les deux sites précédents, expateuro (Europe) et expatlatam-fr (Amérique latine), en un seul site. Domaine visé : expatcapital.fr, pas encore validé : le site reste en `noindex` tant que vous ne l'avez pas validé.
 
 ## Promesse retenue
 
@@ -15,7 +15,7 @@ Alternatives écartées :
 
 ## Identité
 
-- Nom : Capital Expat (logo « capital<em>expat</em> »).
+- Nom : Expat Capital (logo « capital<em>expat</em> »).
 - Ton : vouvoiement systématique, phrases sobres, aucune promesse de rendement ni de résultat fiscal.
 - Cabinet : les données propres au cabinet (raison sociale, SIREN, ORIAS, adresse, médiateur, hébergeur, DPO, équipe, grille d'honoraires) restent entre crochets « [à compléter] ».
 - Rendez-vous : Cal.com uniquement (compte `rempartfinancier`, lien `30min`, `CAL_SLUG` = `capitalexpat`). Téléphone du cabinet : +33 1 84 16 37 91.
@@ -80,7 +80,7 @@ Les en-têtes ne sont pas réécrits à la main pour les 384 fichiers : les titr
 
 ## Avant mise en ligne
 
-1. Valider le nom de domaine capitalexpat.com et la marque « Capital Expat » (dépôt, disponibilité).
+1. Valider le nom de domaine expatcapital.fr et la marque « Expat Capital » (dépôt, disponibilité).
 2. Compléter tous les champs « [à compléter] » : mentions légales, adresse, éditeur, médiateur, hébergeur, DPO, équipe, grille tarifaire.
 3. Faire relire les mentions légales et la politique de confidentialité par un professionnel.
 4. Vérifier les seuils et règles cités (visa, fiscalité, santé, successions) à la date de publication.

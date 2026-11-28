@@ -10,7 +10,7 @@ ordre: 2
 
 ## À qui s'adresse l'accompagnement ?
 
-Aux Français qui vivent à l'étranger, quelle que soit la zone : Europe et pays voisins, ou Amérique latine. Quatre situations reviennent le plus souvent.
+Aux Français qui vivent à l'étranger, quelle que soit la zone : [Europe](/europe/), [Amérique latine](/amerique-latine/), [Amérique du Nord](/amerique-du-nord/), [Afrique](/afrique/), [Asie-Pacifique](/asie-pacifique/) ou [Moyen-Orient](/moyen-orient/). Quatre situations reviennent le plus souvent.
 
 - **Vous préparez votre départ.** Il faut décider dans le bon ordre : résidence fiscale, assurances, comptes, contrats d'épargne, logement resté en France.
 - **Vous êtes déjà installé.** Une partie des sujets est restée en suspens depuis l'arrivée : déclarations, santé prise à la hâte, épargne laissée telle quelle.
@@ -36,9 +36,9 @@ Un point par an sur votre situation, sur les changements de règles dans vos pay
 
 Voici ce que nous vérifions en priorité avec une personne déjà installée.
 
-- **Résidence fiscale.** Dans quel pays vous êtes résident fiscal, ce que vous avez déclaré jusqu'ici et ce qu'il reste à déclarer ou à corriger.
+- **Résidence fiscale.** Dans quel pays vous êtes résident fiscal, ce que vous avez déclaré jusqu'ici et ce qu'il reste à déclarer ou à corriger. Les critères français figurent sur la page [Suis-je non-résident fiscal ?](https://www.impots.gouv.fr/particulier/suis-je-bien-non-resident) de l'administration fiscale.
 - **Banque.** Comptes français conservés ou fermés, compte local, transferts entre pays, justificatifs demandés par les établissements.
-- **Santé et rapatriement.** Ce que couvre réellement votre contrat actuel, vos droits éventuels en France, l'affiliation au système local.
+- **Santé et rapatriement.** Ce que couvre réellement votre contrat actuel, vos droits éventuels en France, l'affiliation au système local. La [Caisse des Français de l'étranger](https://www.cfe.fr/) propose, par exemple, des offres de santé et une assurance retraite destinées aux expatriés.
 - **Patrimoine et épargne.** Contrats souscrits en France avant le départ, bénéficiaires, biens immobiliers, retraite, transmission.
 - **Assurances.** Responsabilité civile, habitation, prévoyance : ce qui vous couvre encore depuis votre départ, et ce qui ne vous couvre plus.
 

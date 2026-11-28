@@ -1,6 +1,6 @@
 ---
 title: Politique de confidentialité
-description: Données collectées sur Capital Expat, finalités, sous-traitants dont Cal.com pour les rendez-vous, durées de conservation et exercice de vos droits.
+description: Données collectées sur Expat Capital, finalités, sous-traitants dont Cal.com pour les rendez-vous, durées de conservation et exercice de vos droits.
 url: /confidentialite/
 section: page
 ordre: 12

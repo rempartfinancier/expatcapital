@@ -1,6 +1,6 @@
 ---
-title: À propos de Capital Expat
-description: Qui est Capital Expat, comment le cabinet accompagne les Français installés à l'étranger sur leur patrimoine et leur protection, et comment le vérifier.
+title: À propos de Expat Capital
+description: Qui est Expat Capital, comment le cabinet accompagne les Français installés à l'étranger sur leur patrimoine et leur protection, et comment le vérifier.
 url: /a-propos/
 section: page
 ordre: 8
@@ -8,9 +8,9 @@ ordre: 8
 
 ## Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
 
-Capital Expat accompagne les Français installés hors de France sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
+Expat Capital accompagne les Français installés hors de France sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
 
-Le cabinet intervient dans deux zones : l'[Europe](/europe/) et les pays voisins, et l'[Amérique latine](/amerique-latine/) (Mexique, Colombie, Brésil, Chili, Pérou, Argentine, Uruguay et d'autres pays).
+Le cabinet intervient dans six zones : l'[Europe](/europe/) (Union européenne et pays voisins, avec aussi le Canada, le Maroc et les Émirats arabes unis), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). L'Amérique latine couvre notamment le Mexique, la Colombie, le Brésil, le Chili, le Pérou, l'Argentine et l'Uruguay.
 
 ## Qui est derrière ce site ?
 

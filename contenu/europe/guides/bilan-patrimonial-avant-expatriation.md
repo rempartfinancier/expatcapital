@@ -91,7 +91,7 @@ Quel que soit le mode, demandez par écrit :
 - ce qui est inclus et ce qui ne l'est pas (professionnels locaux, frais propres aux contrats) ;
 - ce qui se passe si vous interrompez la mission en cours de route.
 
-Chez Capital Expat, la rémunération peut prendre la forme d'honoraires, de commissions éventuelles versées par un assureur ou un établissement lorsque vous mettez en place un contrat à votre demande, ou des deux. Elle vous est annoncée par écrit avant tout engagement, et rien ne démarre sans votre accord écrit ; le détail figure sur la page [tarifs](/tarifs/).
+Chez Expat Capital, la rémunération peut prendre la forme d'honoraires, de commissions éventuelles versées par un assureur ou un établissement lorsque vous mettez en place un contrat à votre demande, ou des deux. Elle vous est annoncée par écrit avant tout engagement, et rien ne démarre sans votre accord écrit ; le détail figure sur la page [tarifs](/tarifs/).
 
 ## Quelles erreurs éviter, et que risque-t-on en s'y prenant trop tard ?
 
@@ -149,6 +149,6 @@ Non. Le bilan situe les sujets et leur ordre, puis indique à quel moment un pro
 
 Vous n'avez pas besoin de tout régler avant le départ ni de tout comprendre seul : il suffit de poser les cinq décisions dans l'ordre et de dater chaque vérification. Le coût de l'attente est d'abord un coût de temps : à l'approche du départ, les décisions se prennent sous contrainte, avec moins de marge pour obtenir un justificatif ou une réponse d'assureur. Pour la suite, lisez [la méthode en quatre étapes](/accompagnement/) : elle montre ce que contient chaque étape, du bilan au suivi annuel, et ce que vous décidez avant de passer à la suivante.
 
-Capital Expat accompagne les Européens qui vivent ou partent vivre à l'étranger sur deux sujets, le patrimoine et la protection, avec un seul interlocuteur du début à la fin. Si vous préparez un départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement : nous vous disons si nous pouvons vous aider, par quoi commencer et ce que nous ne ferons pas.
+Expat Capital accompagne les Européens qui vivent ou partent vivre à l'étranger sur deux sujets, le patrimoine et la protection, avec un seul interlocuteur du début à la fin. Si vous préparez un départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement : nous vous disons si nous pouvons vous aider, par quoi commencer et ce que nous ne ferons pas.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé : une situation réelle se regarde au cas par cas. Les règles fiscales et sociales varient selon les pays et évoluent : vérifiez-les auprès des sources officielles ou d'un professionnel avant toute décision. Aucun rendement, aucune économie d'impôt ni aucune décision d'une administration ne peut être promis.

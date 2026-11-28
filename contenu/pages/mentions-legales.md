@@ -1,6 +1,6 @@
 ---
 title: Mentions légales
-description: Éditeur du site Capital Expat, activités réglementées, médiateur, hébergeur, prise de rendez-vous avec Cal.com, propriété intellectuelle et données.
+description: Éditeur du site Expat Capital, activités réglementées, médiateur, hébergeur, prise de rendez-vous avec Cal.com, propriété intellectuelle et données.
 url: /mentions-legales/
 section: page
 ordre: 11
@@ -8,7 +8,7 @@ ordre: 11
 
 ## Éditeur du site
 
-Le site Capital Expat est édité par :
+Le site Expat Capital est édité par :
 
 - Raison sociale : [à compléter]
 - Forme juridique et capital : [à compléter]
