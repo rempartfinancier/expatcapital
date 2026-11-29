@@ -37,6 +37,14 @@ REDIRECTIONS = os.path.join(ROOT, "docs", "redirections.csv")
 SITE_URL = "https://expatcapital.fr"  # domaine retenu
 # Tant que le domaine n'est pas validé, le site reste masqué des moteurs de recherche.
 NOINDEX = False
+GTM_ID = "GTM-5N27RRKG"
+GTM_HEAD = ("<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n"
+            "new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n"
+            "j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n"
+            "'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n"
+            "})(window,document,'script','dataLayer','" + GTM_ID + "');</script>\n<!-- End Google Tag Manager -->")
+GTM_BODY = ('<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + GTM_ID
+            + '"\nheight="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n<!-- End Google Tag Manager (noscript) -->')
 NOM = "Expat Capital"
 CAL_COMPTE = "rempartfinancier"  # compte Cal.com unique
 CAL_SLUG = "capitalexpat"        # slug du site, seule valeur propre à ce site
@@ -459,6 +467,7 @@ def gabarit(titre, desc, url, corps, classe, ld=None, fil=None):
     return f"""<!doctype html>
 <html lang="fr">
 <head>
+{GTM_HEAD}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(titre)}</title>
@@ -480,6 +489,7 @@ def gabarit(titre, desc, url, corps, classe, ld=None, fil=None):
 {bloc_ld}
 </head>
 <body class="{classe}">
+{GTM_BODY}
 <a class="skip" href="#contenu">Aller au contenu</a>
 <div class="annonce"><div class="conteneur">
 <span class="gauche">Consultation en visio de 30 minutes, sans engagement</span>
