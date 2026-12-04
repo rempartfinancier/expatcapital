@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" class="pp2" role="img" aria-labelledby="pp2-t pp2-d">
+<title id="pp2-t">Besoins et ressources d'un foyer fictif en cas de décès</title>
+<desc id="pp2-d">Barres à partir de zéro : besoins de 575 000 euros (revenu à remplacer 360, crédit 120, études 80, frais immédiats 15) contre 330 000 euros de ressources existantes (épargne 90, capital de l'employeur 120, prêt assuré 120). Le manque est de 245 000 euros. Exemple fictif.</desc>
+<style>
+.pp2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pp2 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pp2 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp2 .vide{fill:url(#pp2h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp2 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp2 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp2 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp2 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.pp2 .b{font-weight:700;fill:var(--encre,#0A1628)}
+.pp2 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.pp2 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.pp2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.pp2 .pt{fill:var(--encre,#0A1628)}
+.pp2 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+</style>
+<defs><pattern id="pp2h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<rect class="fond" x="2" y="2" width="716" height="376" rx="4"/>
+<text class="h" x="30" y="36">EXEMPLE FICTIF : foyer de quatre personnes, montants en milliers d'euros</text>
+<text class="t b" x="40" y="76">Besoins si le parent assuré décède : 575</text>
+<path class="boite" d="M40.1 87.1Q193.0 86.9 347.0 85.4Q345.8 113.0 345.6 141.1Q193.0 141.3 39.0 139.1Q39.2 113.0 39.3 86.0Z"/>
+<text class="t" x="193.0" y="110" text-anchor="middle">Revenu à remplacer</text>
+<text class="g" x="193.0" y="129" text-anchor="middle">360</text>
+<path class="boite" d="M346.2 85.3Q397.0 84.6 447.8 85.6Q448.2 113.0 449.3 140.5Q397.0 140.0 346.3 140.5Q344.8 113.0 347.1 86.8Z"/>
+<text class="t" x="397.0" y="110" text-anchor="middle">Crédit</text>
+<text class="g" x="397.0" y="129" text-anchor="middle">120</text>
+<path class="boite" d="M449.0 86.8Q482.0 85.7 515.7 84.9Q516.4 113.0 514.8 138.8Q482.0 139.2 447.1 139.6Q446.7 113.0 446.6 85.0Z"/>
+<text class="t" x="482.0" y="110" text-anchor="middle">Études</text>
+<text class="g" x="482.0" y="129" text-anchor="middle">80</text>
+<path class="boite" d="M514.9 85.6Q522.4 84.7 529.8 86.3Q527.8 113.0 528.1 139.6Q522.4 139.6 514.9 141.0Q517.4 113.0 515.9 86.0Z"/>
+<text class="g" x="40" y="164">Le dernier bloc (15) correspond aux frais immédiats : formalités, retour éventuel.</text>
+<text class="t b" x="40" y="206">Ressources déjà là : 330</text>
+<path class="neutre" d="M38.8 214.9Q78.2 215.6 115.8 216.9Q115.6 243.0 115.2 271.3Q78.2 270.1 39.0 270.1Q38.7 243.0 40.1 217.3Z"/>
+<text class="t" x="78.25" y="240" text-anchor="middle">Épargne</text>
+<text class="g" x="78.25" y="259" text-anchor="middle">90</text>
+<path class="neutre" d="M117.5 216.5Q167.5 215.3 218.1 215.1Q219.3 243.0 218.6 270.8Q167.5 269.5 115.7 270.9Q117.9 243.0 117.5 216.9Z"/>
+<text class="t" x="167.5" y="240" text-anchor="middle">Employeur</text>
+<text class="g" x="167.5" y="259" text-anchor="middle">120</text>
+<path class="neutre" d="M219.4 216.7Q269.5 215.2 320.5 215.6Q319.2 243.0 319.2 269.4Q269.5 269.3 219.0 271.3Q218.4 243.0 219.7 217.4Z"/>
+<text class="t" x="269.5" y="240" text-anchor="middle">Prêt assuré</text>
+<text class="g" x="269.5" y="259" text-anchor="middle">120</text>
+<path class="vide" d="M321.8 215.6Q424.6 215.2 528.0 215.2Q527.9 243.0 529.1 271.1Q424.6 271.0 320.4 270.4Q321.3 243.0 319.3 216.4Z"/>
+<text class="t b" x="424.625" y="240" text-anchor="middle">Manque</text>
+<text class="g" x="424.625" y="259" text-anchor="middle">245</text>
+<text class="g" x="40" y="300" text-anchor="middle">0</text>
+<text class="g" x="528.75" y="300" text-anchor="middle">575</text>
+<path class="trait" d="M40 282L528.8 282M40 277L40 287M528.8 277L528.8 287"/>
+<text class="a" x="40" y="334">Le chiffre à retenir est le manque, pas le besoin brut : 575 moins 330.</text>
+<text class="g" x="40" y="358">Hypothèses inventées pour l'illustration (voir le tableau dans le texte). Aucun résultat n'est attendu.</text>
+</svg>

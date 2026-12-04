@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" class="tv1" role="img" aria-labelledby="tv1-t tv1-d">
+<title id="tv1-t">Les trois questions d'une succession internationale</title>
+<desc id="tv1-d">Schéma en trois colonnes : la situation de départ conduit à trois questions successives, quelle loi s'applique, quel impôt est dû, quels biens se trouvent où, puis à la consultation d'un notaire ou d'un avocat dans chaque pays concerné.</desc>
+<style>
+.tv1{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tv1 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.tv1 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv1 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv1 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
+.tv1 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv1 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.tv1 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.tv1 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.tv1 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="366" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">Une succession internationale pose trois questions</text>
+<text class="g" x="24" y="58">Elles se traitent dans cet ordre : chaque réponse conditionne la suivante.</text>
+<path class="neutre" d="M27 79L694 78Q696 78 696 81L695 133Q695 136 692 136L27 135Q24 135 24 132L25 81Q25 79 27 79Z"/>
+<text class="t b" x="36" y="102">Votre situation de départ</text>
+<text class="g" x="36" y="122">Pays de résidence, nationalités, famille, biens, contrats : à lister avant toute décision.</text>
+<path class="trait" d="M132 138Q135 149 132 164M130 154L132 164L138 156"/>
+<path class="boite" d="M27 167L238 166Q240 166 240 169L239 261Q239 264 236 264L27 263Q24 263 24 260L25 169Q25 167 27 167Z"/>
+<text class="t b" x="36" y="190">1. Quelle loi ?</text>
+<text class="g" x="36" y="210">La loi qui désigne les héritiers</text>
+<text class="g" x="36" y="230">et leurs parts, dont la réserve</text>
+<text class="g" x="36" y="250">héréditaire.</text>
+<path class="trait" d="M360 138Q363 149 360 164M358 154L360 164L366 156"/>
+<path class="boite" d="M255 167L466 166Q468 166 468 169L467 261Q467 264 464 264L255 263Q252 263 252 260L253 169Q253 167 255 167Z"/>
+<text class="t b" x="264" y="190">2. Quel impôt ?</text>
+<text class="g" x="264" y="210">Le ou les pays qui taxent,</text>
+<text class="g" x="264" y="230">sur quels biens, et la</text>
+<text class="g" x="264" y="250">convention éventuelle.</text>
+<path class="trait" d="M588 138Q591 149 588 164M586 154L588 164L594 156"/>
+<path class="boite" d="M483 167L694 166Q696 166 696 169L695 261Q695 264 692 264L483 263Q480 263 480 260L481 169Q481 167 483 167Z"/>
+<text class="t b" x="492" y="190">3. Quels biens, où ?</text>
+<text class="g" x="492" y="210">Où sont comptes, contrats et</text>
+<text class="g" x="492" y="230">immeubles, et qui peut</text>
+<text class="g" x="492" y="250">les débloquer.</text>
+<path class="trait" d="M360 266Q363 278 360 294M357 284L360 294L366 286"/>
+<path class="alerte" d="M27 297L694 296Q696 296 696 299L695 351Q695 354 692 354L27 353Q24 353 24 350L25 299Q25 297 27 297Z"/>
+<text class="t b" x="36" y="320">Dans chaque pays concerné : un notaire ou un avocat local</text>
+<text class="g" x="36" y="340">Le droit étranger se lit avec un professionnel de ce pays.</text>
+</svg>

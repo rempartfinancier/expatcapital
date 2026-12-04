@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="rf1-t rf1-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+  <title id="rf1-t">Arbre des trois critères de l'article 4 B du CGI</title>
+  <desc id="rf1-d">Trois questions se suivent : foyer ou séjour principal, activité professionnelle principale, centre des intérêts économiques. Une seule réponse « oui » suffit pour rester résident au regard du droit français ; trois « non » mènent au statut de non-résident.</desc>
+  <g stroke="var(--encre)">
+    <path d="M150 52 C151 60 149 66 150 74"/>
+    <path d="M149 152 C151 160 148 168 150 176"/>
+    <path d="M150 256 C148 264 151 270 150 278"/>
+    <path d="M149 356 C151 364 148 370 150 378"/>
+    <path d="M301 112 C340 111 372 113 410 112"/>
+    <path d="M301 216 C340 217 372 215 410 216"/>
+    <path d="M301 318 C340 317 372 319 410 318"/>
+  </g>
+  <rect x="40" y="10" width="220" height="42" rx="4" fill="var(--papier-2)" stroke="var(--encre)"/>
+  <text x="150" y="36" text-anchor="middle" fill="var(--encre)" stroke="none" font-weight="600">Votre situation de départ</text>
+  <rect x="10" y="74" width="290" height="78" rx="4" fill="var(--blanc)" stroke="var(--encre)"/>
+  <text x="155" y="101" text-anchor="middle" fill="var(--texte)" stroke="none" font-weight="600">1. Foyer ou séjour principal</text>
+  <text x="155" y="123" text-anchor="middle" fill="var(--texte)" stroke="none">Votre logement permanent ou votre</text>
+  <text x="155" y="142" text-anchor="middle" fill="var(--texte)" stroke="none">séjour principal est-il en France ?</text>
+  <rect x="10" y="178" width="290" height="78" rx="4" fill="var(--blanc)" stroke="var(--encre)"/>
+  <text x="155" y="205" text-anchor="middle" fill="var(--texte)" stroke="none" font-weight="600">2. Activité professionnelle</text>
+  <text x="155" y="227" text-anchor="middle" fill="var(--texte)" stroke="none">Exercez-vous en France votre activité</text>
+  <text x="155" y="246" text-anchor="middle" fill="var(--texte)" stroke="none">principale (hors activité accessoire) ?</text>
+  <rect x="10" y="280" width="290" height="78" rx="4" fill="var(--blanc)" stroke="var(--encre)"/>
+  <text x="155" y="307" text-anchor="middle" fill="var(--texte)" stroke="none" font-weight="600">3. Intérêts économiques</text>
+  <text x="155" y="329" text-anchor="middle" fill="var(--texte)" stroke="none">Le centre de vos investissements et de</text>
+  <text x="155" y="348" text-anchor="middle" fill="var(--texte)" stroke="none">vos revenus est-il en France ?</text>
+  <rect x="40" y="380" width="220" height="62" rx="4" fill="var(--ciel-pale)" stroke="var(--encre)"/>
+  <text x="150" y="406" text-anchor="middle" fill="var(--encre)" stroke="none" font-weight="600">Trois « non »</text>
+  <text x="150" y="428" text-anchor="middle" fill="var(--texte)" stroke="none">Non-résident en droit français</text>
+  <text x="168" y="166" fill="var(--gris)" stroke="none" font-size="13">non</text>
+  <text x="168" y="270" fill="var(--gris)" stroke="none" font-size="13">non</text>
+  <text x="168" y="372" fill="var(--gris)" stroke="none" font-size="13">non</text>
+  <text x="338" y="104" fill="var(--crayon)" stroke="none" font-size="13" font-weight="600">oui</text>
+  <text x="338" y="208" fill="var(--crayon)" stroke="none" font-size="13" font-weight="600">oui</text>
+  <text x="338" y="310" fill="var(--crayon)" stroke="none" font-size="13" font-weight="600">oui</text>
+  <rect x="410" y="60" width="300" height="300" rx="4" fill="var(--crayon-pale)" stroke="var(--crayon)"/>
+  <text x="560" y="96" text-anchor="middle" fill="var(--crayon)" stroke="none" font-weight="600">Un seul « oui » suffit</text>
+  <text x="560" y="128" text-anchor="middle" fill="var(--texte)" stroke="none">Vous restez domicilié</text>
+  <text x="560" y="148" text-anchor="middle" fill="var(--texte)" stroke="none">fiscalement en France</text>
+  <text x="560" y="168" text-anchor="middle" fill="var(--texte)" stroke="none">au regard du droit interne.</text>
+  <text x="560" y="214" text-anchor="middle" fill="var(--texte)" stroke="none">Si le pays d'accueil vous</text>
+  <text x="560" y="234" text-anchor="middle" fill="var(--texte)" stroke="none">revendique aussi, la convention</text>
+  <text x="560" y="254" text-anchor="middle" fill="var(--texte)" stroke="none">fiscale peut vous départager.</text>
+  <text x="560" y="300" text-anchor="middle" fill="var(--gris)" stroke="none" font-size="13">Aucun nombre de jours n'est</text>
+  <text x="560" y="320" text-anchor="middle" fill="var(--gris)" stroke="none" font-size="13">fixé par la loi française.</text>
+</svg>

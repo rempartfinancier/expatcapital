@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" class="tv10" role="img" aria-labelledby="tv10-t tv10-d">
+<title id="tv10-t">Tutelle d'un enfant mineur après le décès des parents</title>
+<desc id="tv10-d">Schéma : au décès du dernier parent vivant, un tuteur désigné par écrit est confirmé sous le contrôle du juge ou du conseil de famille ; sans désignation, le conseil de famille choisit. Pour des parents expatriés, la reconnaissance de la tutelle dans le pays de résidence doit être vérifiée.</desc>
+<style>
+.tv10{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tv10 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.tv10 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv10 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.tv10 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.tv10 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.tv10 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="380" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">Qui s'occupe des enfants si les deux parents décèdent ?</text>
+<path class="neutre" d="M27 59L228 58Q230 58 230 61L229 133Q229 136 226 136L27 135Q24 135 24 132L25 61Q25 59 27 59Z"/>
+<text class="t b" x="36" y="82">Décès du dernier parent</text>
+<text class="g" x="36" y="102">vivant, titulaire de</text>
+<text class="g" x="36" y="122">l'autorité parentale.</text>
+<path class="trait" d="M232 88Q248 86 258 88M248 90L258 88L250 82"/>
+<path class="boite" d="M263 59L464 58Q466 58 466 61L465 133Q465 136 462 136L263 135Q260 135 260 132L261 61Q261 59 263 59Z"/>
+<text class="t b" x="272" y="82">Désignation écrite</text>
+<text class="g" x="272" y="102">d'un tuteur : testament ou</text>
+<text class="g" x="272" y="122">déclaration chez le notaire.</text>
+<path class="trait" d="M468 88Q484 86 494 88M484 90L494 88L486 82"/>
+<path class="boite" d="M499 59L694 58Q696 58 696 61L695 133Q695 136 692 136L499 135Q496 135 496 132L497 61Q497 59 499 59Z"/>
+<text class="t b" x="508" y="82">Tuteur confirmé</text>
+<text class="g" x="508" y="102">Le juge des tutelles ou</text>
+<text class="g" x="508" y="122">le conseil de famille.</text>
+<text class="a" x="160" y="172">sans désignation écrite</text>
+<path class="trait" d="M130 138Q133 157 130 180M127 171L130 180L135 172"/>
+<path class="alerte" d="M27 183L352 182Q354 182 354 185L353 277Q353 280 350 280L27 279Q24 279 24 276L25 185Q25 183 27 183Z"/>
+<text class="t b" x="36" y="206">Le conseil de famille choisit</text>
+<text class="g" x="36" y="226">La famille propose, le juge tranche.</text>
+<text class="g" x="36" y="246">Le choix peut ne pas être celui que</text>
+<text class="g" x="36" y="266">vous auriez fait.</text>
+<path class="neutre" d="M385 183L694 182Q696 182 696 185L695 277Q695 280 692 280L385 279Q382 279 382 276L383 185Q383 183 385 183Z"/>
+<text class="t b" x="394" y="206">Le patrimoine du mineur</text>
+<text class="g" x="394" y="226">Géré par le tuteur, sous contrôle.</text>
+<text class="g" x="394" y="246">Les actes graves demandent l'accord</text>
+<text class="g" x="394" y="266">du juge ou du conseil de famille.</text>
+<path class="trait" d="M360 282Q363 293 360 308M358 298L360 308L366 300"/>
+<path class="alerte" d="M27 311L694 310Q696 310 696 313L695 365Q695 368 692 368L27 367Q24 367 24 364L25 313Q25 311 27 311Z"/>
+<text class="t b" x="36" y="334">Parents expatriés : quel juge, quelle loi ?</text>
+<text class="g" x="36" y="354">Un tuteur désigné en France n'est pas reconnu partout sans formalité.</text>
+</svg>

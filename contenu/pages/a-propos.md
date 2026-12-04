@@ -1,45 +1,45 @@
 ---
-title: À propos de Expat Capital
-description: Qui est Expat Capital, comment le cabinet accompagne les Français installés à l'étranger sur leur patrimoine et leur protection, et comment le vérifier.
+title: À propos d'Expat Capital
+description: Qui est derrière Expat Capital, comment le cabinet conseille les Français de l'étranger sur leur patrimoine et leur protection, et comment le vérifier.
 url: /a-propos/
-section: page
+type: page
+theme:
+zones: toutes
 ordre: 8
+maj: 2026-12-04
 ---
 
-## Protéger, faire fructifier et transmettre le patrimoine des Français qui vivent à l'étranger
+## Que fait Expat Capital ?
 
-Expat Capital accompagne les Français installés hors de France sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
+Expat Capital conseille les Français qui vivent hors de France, s'apprêtent à partir ou envisagent de revenir, sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
 
-Le cabinet intervient dans six zones : l'[Europe](/europe/) (Union européenne et pays voisins, avec aussi le Canada, le Maroc et les Émirats arabes unis), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). L'Amérique latine couvre notamment le Mexique, la Colombie, le Brésil, le Chili, le Pérou, l'Argentine et l'Uruguay.
+Le site couvre six zones, présentées de la même façon : l'[Europe](/europe/), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). Il s'organise en cinq thèmes : [épargne et investissement](/epargne-investissement/), [protection et prévoyance](/protection-prevoyance/), [assurances et rapatriement](/assurances-rapatriement/), [transmission et succession](/transmission-succession/), [fiscalité et résidence](/fiscalite-residence/).
 
 ## Qui est derrière ce site ?
 
-Les informations sur le cabinet sont à compléter avant publication.
+Le lien entre la marque Expat Capital et son éditeur, la raison sociale de l'éditeur et les statuts réglementés sont [statut à confirmer] avant la mise en ligne définitive.
 
 - Dénomination et forme juridique : [à compléter]
 - Dirigeant et équipe : [à compléter]
-- Statuts réglementés et numéros d'immatriculation : [à compléter]
-- Photos et parcours : [à compléter]
+- Statuts réglementés : [statut à confirmer]
+- Numéros d'immatriculation : [à compléter]
+- Parcours et photographie : [à compléter]
 
-Vous pouvez demander ces éléments par écrit, et les vérifier sur les registres publics avant tout engagement. Les [mentions légales](/mentions-legales/) les rassemblent.
+Vous pouvez demander ces éléments par écrit et les vérifier sur les registres publics avant tout engagement. Les [mentions légales](/mentions-legales/) les rassemblent. Le site ne contient aucune photographie d'illustration : un portrait ne sera publié que s'il est celui d'une personne du cabinet.
 
-## Comment nous travaillons
+## Comment travaille le cabinet ?
 
-:::piliers
-### Un bilan avant toute proposition
-Nous commençons par comprendre votre situation : pays de résidence, patrimoine, famille, contrats existants. Aucune solution n'est proposée avant ce bilan.
-### Des échanges écrits
-Nos analyses et nos recommandations vous sont remises par écrit, afin que vous puissiez les relire, les comparer et les faire examiner par un tiers.
-### Une rémunération annoncée à l'avance
-Le mode de rémunération et son montant vous sont présentés avant votre accord. Le détail figure sur la page [Tarifs](/tarifs/).
-### Aucune garantie de résultat
-Nous ne garantissons ni rendement, ni résultat fiscal, ni résultat juridique. Nous expliquons les options, leurs avantages et leurs limites.
-:::
+- **Un bilan avant toute proposition.** Nous comprenons d'abord votre situation : pays de résidence, patrimoine, famille, contrats existants. Aucune solution n'est avancée avant ce bilan.
+- **Des documents écrits.** Nos analyses et nos recommandations vous sont remises par écrit, pour que vous puissiez les relire, les comparer et les faire examiner par un tiers.
+- **Une rémunération annoncée à l'avance.** Honoraires et commissions éventuelles vous sont présentés avant votre accord. La grille est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
+- **Aucune garantie de résultat.** Nous ne garantissons ni rendement, ni résultat fiscal, ni résultat juridique. Nous expliquons les options, leurs avantages et leurs limites.
 
-## Ce que nous ne faisons pas
+Les sources des articles sont indiquées, et les chiffres qui n'ont pas été lus à la source officielle sont marqués « à vérifier à la date de publication ». Chaque article et chaque guide indique sa date de mise à jour.
 
-Nous ne remplaçons pas un avocat, un notaire ou un conseil fiscal local lorsque votre situation l'exige. Quand un sujet relève d'un tel professionnel, nous vous le disons et nous coordonnons notre travail avec le sien.
+## Que ne fait pas le cabinet ?
 
-## Faire connaissance
+Nous ne remplaçons pas un avocat, un notaire, un expert-comptable ou un conseil fiscal local lorsque votre situation l'exige. Quand un sujet relève d'un de ces professionnels, nous vous le disons et nous coordonnons notre travail avec le sien. La mise en œuvre des contrats est confiée à des partenaires habilités : leur statut est [statut à confirmer].
 
-Le plus simple est un appel visio de 30 minutes, sans engagement, pour exposer votre situation. Vous pouvez [réserver un créneau](/contact/#rendez-vous) ou nous joindre au +33 1 84 16 37 91. Pour un aperçu de la méthode, consultez la page [Accompagnement](/accompagnement/) et les réponses de la [FAQ](/faq/).
+## Comment faire connaissance ?
+
+Le plus simple est un appel visio de 30 minutes, sans engagement, pour exposer votre situation. Vous pouvez [réserver un créneau](/contact/#rendez-vous) ou nous joindre au +33 1 84 16 37 91. Pour un aperçu de la méthode, lisez la page [accompagnement](/accompagnement/), puis la page [questions](/questions/).

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="ref-t ref-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<title id="ref-t">Frise : préparer la continuité de la santé au retour en France</title>
+<desc id="ref-d">Cinq étapes : dresser la liste des contrats avant le retour, rétablir l'affiliation à l'arrivée, couvrir la période de transition, activer la complémentaire, puis résilier les contrats étrangers devenus inutiles.</desc>
+<path d="M24 171 C150 165 260 175 380 170 S600 166 692 171" stroke="var(--bleu)"/>
+<path d="M684 164 L694 171 L684 178" stroke="var(--bleu)"/>
+<circle cx="70" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="67" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">1</text>
+<path d="M70 161 C73 140 67 125 70 110" stroke="var(--bleu-2)"/>
+<text x="70" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Avant le retour</text>
+<text x="70" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Liste des contrats</text>
+<text x="70" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">et dates de fin</text>
+<circle cx="215" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="212" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">2</text>
+<path d="M215 179 C212 200 218 215 215 230" stroke="var(--bleu-2)"/>
+<text x="215" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">À l'arrivée</text>
+<text x="215" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Demande d'affiliation,</text>
+<text x="215" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">nouvelle adresse</text>
+<circle cx="360" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="357" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">3</text>
+<path d="M360 161 C363 140 357 125 360 110" stroke="var(--bleu-2)"/>
+<text x="360" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Transition</text>
+<text x="360" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Contrat international</text>
+<text x="360" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">ou assurance temporaire</text>
+<circle cx="505" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="502" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">4</text>
+<path d="M505 179 C502 200 508 215 505 230" stroke="var(--bleu-2)"/>
+<text x="505" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Reprise</text>
+<text x="505" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Caisse et complémentaire</text>
+<text x="505" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">actives, carences levées</text>
+<circle cx="650" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="647" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">5</text>
+<path d="M650 161 C653 140 647 125 650 110" stroke="var(--bleu-2)"/>
+<text x="650" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Ensuite</text>
+<text x="650" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Résilier les contrats</text>
+<text x="650" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">étrangers inutiles</text>
+</svg>

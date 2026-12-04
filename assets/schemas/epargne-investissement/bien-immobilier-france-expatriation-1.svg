@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="a11-t a11-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<title id="a11-t">Arbre de décision : vendre, louer ou garder son bien en France</title>
+<desc id="a11-d">Premier choix : vendre ou conserver. Si vous vendez, le délai d'exonération de la résidence principale court dès le départ. Si vous conservez, vous louez ou vous gardez le bien vacant, avec chacun ses conséquences fiscales, d'assurance et de gestion.</desc>
+<path d="M250 20 C253 15 466 17 470 19 C472 48.0 468 75 470 80 C360.0 83 258 78 250 80 C248 48.0 252 26 250 20 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="360.0" y="43" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Que faire du bien ?</text>
+<text x="360.0" y="63" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">avant ou après le départ</text>
+<path d="M310 82 C260 100 200 108 150 126" stroke="var(--bleu-2)"/>
+<path d="M410 82 C460 100 520 108 570 126" stroke="var(--bleu-2)"/>
+<text x="215" y="102" text-anchor="end" font-size="13" stroke="none" fill="var(--bleu)">Vendre</text>
+<text x="505" y="102" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu)">Conserver</text>
+<path d="M20 130 C23 125 276 127 280 129 C282 174.0 278 217 280 222 C150.0 225 28 220 20 222 C18 174.0 22 136 20 130 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="150.0" y="153" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Vendre</text>
+<text x="150.0" y="173" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">exonération possible si vente avant</text>
+<text x="150" y="191" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">le 31 décembre de l'année</text>
+<text x="150" y="209" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">suivant le départ</text>
+<path d="M440 130 C443 125 696 127 700 129 C702 158.0 698 185 700 190 C570.0 193 448 188 440 190 C438 158.0 442 136 440 130 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="570.0" y="153" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Conserver</text>
+<text x="570.0" y="173" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">louer ou garder vacant ?</text>
+<path d="M510 192 C480 215 440 232 400 248" stroke="var(--bleu-2)"/>
+<path d="M630 192 C650 215 650 232 640 248" stroke="var(--bleu-2)"/>
+<text x="445" y="224" text-anchor="end" font-size="13" stroke="none" fill="var(--bleu)">Garder vacant</text>
+<text x="660" y="224" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu)">Louer</text>
+<path d="M250 252 C253 247 486 249 490 251 C492 294.0 488 335 490 340 C370.0 343 258 338 250 340 C248 294.0 252 258 250 252 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="370.0" y="275" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Garder vacant</text>
+<text x="370.0" y="295" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">taxe foncière, résidence</text>
+<text x="370" y="311" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">secondaire (taxe d'habitation),</text>
+<text x="370" y="328" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">assurance adaptée à l'usage</text>
+<path d="M500 252 C503 247 696 249 700 251 C702 294.0 698 335 700 340 C600.0 343 508 338 500 340 C498 294.0 502 258 500 252 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="600.0" y="275" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Louer</text>
+<text x="600.0" y="295" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">loyers imposés en France,</text>
+<text x="600" y="311" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">exonération totale de la</text>
+<text x="600" y="328" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">plus-value fermée</text>
+<path d="M600 342 C598 360 602 372 600 384" stroke="var(--bleu-2)"/>
+<path d="M430 388 C433 383 696 385 700 387 C702 416.0 698 443 700 448 C565.0 451 438 446 430 448 C428 416.0 432 394 430 388 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="565.0" y="411" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Gestion à distance</text>
+<text x="565.0" y="431" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">vous, un relais ou une agence</text>
+<path d="M30 300 C60 296 150 304 200 300" stroke="var(--crayon)"/>
+<text x="24" y="330" text-anchor="start" font-size="13" stroke="none" fill="var(--crayon)">Dans tous les cas,</text>
+<text x="24" y="348" text-anchor="start" font-size="13" stroke="none" fill="var(--crayon)">l'ordre compte :</text>
+<text x="24" y="366" text-anchor="start" font-size="13" stroke="none" fill="var(--crayon)">décider avant le départ.</text>
+</svg>

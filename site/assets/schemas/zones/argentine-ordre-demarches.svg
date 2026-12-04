@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" class="zs" role="img" aria-labelledby="ar-t ar-d">
+<title id="ar-t">Argentine : l'ordre des quatre décisions</title>
+<desc id="ar-d">Quatre décisions à l'arrivée en Argentine : le titre de séjour, le compte et les règles de change, la devise de l'épargne face à l'inflation, puis la revue des contrats français.</desc>
+<style>
+.zs{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.zs .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.zs .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.zs .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.zs .t{font-size:15px;fill:var(--texte,#1C2433)}
+.zs .b{font-weight:600;fill:var(--encre,#0A1628)}
+.zs .g{font-size:13px;fill:var(--gris,#5A6474)}
+.zs .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.zs .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="316" rx="4"/>
+<g transform="translate(0,28)">
+<text class="t b" x="24" y="38" style="font-size:18px">Argentine : par quoi commencer</text>
+<path class="boite" d="M26 72 Q99 69 172 72 L173 170 Q99 173 25 169 Z"/>
+<text class="t b" x="36" y="100">1. Titre</text><text class="t" x="36" y="128">Séjour selon motif</text><text class="g" x="36" y="152">pièces légalisées</text>
+<path class="trait" d="M175 121 Q185 118 195 121 M188 114 L195 121 L188 128"/>
+<path class="boite" d="M200 72 Q273 69 346 72 L347 170 Q273 173 199 169 Z"/>
+<text class="t b" x="210" y="100">2. Compte</text><text class="t" x="210" y="128">Banque locale</text><text class="g" x="210" y="152">règles de change</text>
+<path class="trait" d="M349 121 Q359 118 369 121 M362 114 L369 121 L362 128"/>
+<path class="boite" d="M374 72 Q447 69 520 72 L521 170 Q447 173 373 169 Z"/>
+<text class="t b" x="384" y="100">3. Épargne</text><text class="t" x="384" y="128">Devise et inflation</text><text class="g" x="384" y="152">décider par usage</text>
+<path class="trait" d="M523 121 Q533 118 543 121 M536 114 L543 121 L536 128"/>
+<path class="boite" d="M548 72 Q621 69 694 72 L695 170 Q621 173 547 169 Z"/>
+<text class="t b" x="558" y="100">4. Patrimoine</text><text class="t" x="558" y="128">Contrats français</text><text class="g" x="558" y="152">à relire, pas à fermer</text>
+<path class="ac" d="M60 205 Q200 222 330 208"/>
+<text class="a" x="345" y="214">l'ordre compte : le statut ouvre les autres portes</text>
+</g>
+</svg>

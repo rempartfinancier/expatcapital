@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="a01-t a01-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<title id="a01-t">Escalier des décisions d'épargne à l'étranger</title>
+<desc id="a01-d">Cinq marches dans l'ordre : situer sa résidence fiscale, constituer une réserve de précaution, aligner les devises, choisir les enveloppes, puis seulement choisir les placements selon l'horizon et le risque supporté.</desc>
+<path d="M30 372 C31 340 29 370 30 340 C70 338 120 342 164 340 L164 372" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<circle cx="52" cy="270" r="13" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="52" y="275" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">1</text>
+<text x="72" y="275" text-anchor="start" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Situer</text>
+<text x="38" y="302" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Résidence fiscale</text>
+<text x="38" y="320" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">et date de bascule</text>
+<path d="M164 372 C165 340 163 312 164 282 C204 280 254 284 298 282 L298 372" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<circle cx="186" cy="212" r="13" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="186" y="217" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">2</text>
+<text x="206" y="217" text-anchor="start" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Protéger</text>
+<text x="172" y="244" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Réserve de précaution</text>
+<text x="172" y="262" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">dans la devise de vie</text>
+<path d="M298 372 C299 340 297 254 298 224 C338 222 388 226 432 224 L432 372" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<circle cx="320" cy="154" r="13" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="320" y="159" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">3</text>
+<text x="340" y="159" text-anchor="start" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Aligner</text>
+<text x="306" y="186" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Devises : revenus,</text>
+<text x="306" y="204" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">dépenses, projets</text>
+<path d="M432 372 C433 340 431 196 432 166 C472 164 522 168 566 166 L566 372" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<circle cx="454" cy="96" r="13" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="454" y="101" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">4</text>
+<text x="474" y="101" text-anchor="start" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Choisir</text>
+<text x="440" y="128" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">L'enveloppe : contrat,</text>
+<text x="440" y="146" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">compte, immobilier</text>
+<path d="M566 372 C567 340 565 138 566 108 C606 106 656 110 700 108 L700 372" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<circle cx="588" cy="38" r="13" fill="var(--blanc)" stroke="var(--bleu)"/>
+<text x="588" y="43" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">5</text>
+<text x="608" y="43" text-anchor="start" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Placer</text>
+<text x="574" y="70" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Selon l'horizon et</text>
+<text x="574" y="88" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">le risque supporté</text>
+<path d="M40 385 C200 381 400 388 600 384" stroke="var(--gris)" stroke-dasharray="2 6"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" class="tv4" role="img" aria-labelledby="tv4-t tv4-d">
+<title id="tv4-t">Quand la France taxe une succession ou une donation</title>
+<desc id="tv4-d">Arbre de décision : si le défunt ou le donateur est domicilié fiscalement en France, tous les biens sont visés ; sinon, la France taxe tous les biens reçus par un héritier ou donataire domicilié en France depuis au moins six des dix dernières années, et seulement les biens situés en France dans les autres cas. Un autre pays peut aussi taxer, et une convention peut intervenir.</desc>
+<style>
+.tv4{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tv4 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.tv4 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv4 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.tv4 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.tv4 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.tv4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="452" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">La France taxe-t-elle ? Arbre de décision (article 750 ter du CGI)</text>
+<path class="boite" d="M173 59L548 58Q550 58 550 61L549 113Q549 116 546 116L173 115Q170 115 170 112L171 61Q171 59 173 59Z"/>
+<text class="t b" x="182" y="82">Le défunt (ou le donateur) est-il</text>
+<text class="g" x="182" y="102">domicilié fiscalement en France ?</text>
+<text class="a" x="120" y="150">oui</text>
+<text class="a" x="580" y="150">non</text>
+<path class="trait" d="M270 118Q213 135 150 156M157 149L150 156L160 157"/>
+<path class="trait" d="M450 118Q498 135 540 156M530 156L540 156L534 148"/>
+<path class="alerte" d="M27 161L272 160Q274 160 274 163L273 235Q273 238 270 238L27 237Q24 237 24 234L25 163Q25 161 27 161Z"/>
+<text class="t b" x="36" y="184">France : tous les biens</text>
+<text class="g" x="36" y="204">Situés en France ou à l'étranger.</text>
+<text class="g" x="36" y="224">Sous réserve d'une convention.</text>
+<path class="boite" d="M333 161L694 160Q696 160 696 163L695 215Q695 218 692 218L333 217Q330 217 330 214L331 163Q331 161 333 161Z"/>
+<text class="t b" x="342" y="184">L'héritier (ou donataire) est-il domicilié</text>
+<text class="g" x="342" y="204">en France depuis 6 ans sur les 10 derniers ?</text>
+<text class="a" x="380" y="252">oui</text>
+<text class="a" x="664" y="252">non</text>
+<path class="trait" d="M430 220Q418 237 400 258M403 248L400 258L409 254"/>
+<path class="trait" d="M600 220Q618 237 630 258M622 252L630 258L629 248"/>
+<path class="alerte" d="M333 263L498 262Q500 262 500 265L499 357Q499 360 496 360L333 359Q330 359 330 356L331 265Q331 263 333 263Z"/>
+<text class="t b" x="342" y="286">France : tous</text>
+<text class="g" x="342" y="306">les biens reçus</text>
+<text class="g" x="342" y="326">Y compris ceux</text>
+<text class="g" x="342" y="346">situés à l'étranger.</text>
+<path class="neutre" d="M529 263L694 262Q696 262 696 265L695 357Q695 360 692 360L529 359Q526 359 526 356L527 265Q527 263 529 263Z"/>
+<text class="t b" x="538" y="286">France : biens</text>
+<text class="g" x="538" y="306">situés en France</text>
+<text class="g" x="538" y="326">Les autres biens</text>
+<text class="g" x="538" y="346">échappent à la France.</text>
+<path class="neutre" d="M27 383L694 382Q696 382 696 385L695 437Q695 440 692 440L27 439Q24 439 24 436L25 385Q25 383 27 383Z"/>
+<text class="t b" x="36" y="406">Dans tous les cas : un autre pays peut aussi taxer</text>
+<text class="g" x="36" y="426">Une convention fiscale peut répartir l'impôt ou éviter la double imposition.</text>
+</svg>

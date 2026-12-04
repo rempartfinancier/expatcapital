@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" class="rt20" role="img" aria-labelledby="rt20-t rt20-d">
+<title id="rt20-t">Frise d'une carrière en trois pays : où se placent les droits à retraite et les trous (exemple fictif)</title>
+<desc id="rt20-d">Frise fictive de 25 à 65 ans : sept ans en France, sept ans dans un pays hors Union européenne sans convention (période hachurée, droits à risque), huit ans dans un pays de l'Union européenne (périodes additionnables), puis retour en France. Sous chaque période, l'action à étudier : relevé de carrière, assurance volontaire ou rachat, totalisation.</desc>
+<style>
+.rt20{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.rt20 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.rt20 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.rt20 .papier{fill:var(--papier,#F6F3EC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.rt20 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.rt20 .vide{fill:#fff;stroke:var(--gris,#5A6474);stroke-width:1.5;stroke-dasharray:5 4;stroke-linejoin:round}
+.rt20 .barre{fill:var(--bleu,#1F5476);stroke:none}
+.rt20 .barre2{fill:var(--ciel,#8BCFF2);stroke:var(--bleu,#1F5476);stroke-width:1.5}
+.rt20 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.rt20 .crayon{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.rt20 .fil{stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.rt20 .t{font-size:14px;fill:var(--texte,#1C2433)}
+.rt20 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.rt20 .w{font-size:14px;font-weight:600;fill:#fff}
+.rt20 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.rt20 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.rt20 .a{font:italic 14px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.rt20 .ti{font-size:17px;font-weight:600;fill:var(--encre,#0A1628)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="426" rx="4"/>
+<defs><pattern id="rt20-h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F4E1DA"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1.5"/></pattern></defs>
+<text class="ti" x="24" y="36">Une carrière en trois pays, exemple fictif</text>
+<text class="g" x="24" y="58">Chaque bande est une période de votre vie active. L'âge est en bas.</text>
+<path class="boite" d="M43 100.6 Q96.0 99.1 149 100.4 Q152.8 100.6 152 103 Q152.9 135.0 151.7 167 Q152 170 149 169.6 Q96.0 171 43 170 Q39.2 169.7 40 167 Q39.1 135.0 40.3 103 Q40 100 43 100.6Z"/>
+<text class="t b" x="96.0" y="128" text-anchor="middle">France</text>
+<text class="g" x="96.0" y="148" text-anchor="middle">7 ans</text>
+<path d="M152 100 L264 100 L264 170 L152 170Z" fill="url(#rt20-h)" stroke="var(--crayon,#A8402A)" stroke-width="1.75" stroke-linejoin="round"/>
+<text class="t b" x="208.0" y="128" text-anchor="middle">Pays A</text>
+<text class="g" x="208.0" y="148" text-anchor="middle">hors UE, 7 ans</text>
+<path class="boite" d="M267 100.6 Q328.0 99.1 389 100.4 Q392.8 100.6 392 103 Q392.9 135.0 391.7 167 Q392 170 389 169.6 Q328.0 171 267 170 Q263.2 169.7 264 167 Q263.1 135.0 264.3 103 Q264 100 267 100.6Z"/>
+<text class="t b" x="328.0" y="128" text-anchor="middle">Pays B, UE</text>
+<text class="g" x="328.0" y="148" text-anchor="middle">8 ans</text>
+<path class="boite" d="M395 100.6 Q536.0 99.1 677 100.4 Q680.8 100.6 680 103 Q680.9 135.0 679.7 167 Q680 170 677 169.6 Q536.0 171 395 170 Q391.2 169.7 392 167 Q391.1 135.0 392.3 103 Q392 100 395 100.6Z"/>
+<text class="t b" x="536.0" y="128" text-anchor="middle">France</text>
+<text class="g" x="536.0" y="148" text-anchor="middle">18 ans</text>
+<circle cx="152" cy="84" r="11" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="152" y="89" text-anchor="middle">1</text>
+<circle cx="208.0" cy="84" r="11" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="208.0" y="89" text-anchor="middle">2</text>
+<circle cx="328" cy="84" r="11" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="328" y="89" text-anchor="middle">3</text>
+<circle cx="536" cy="84" r="11" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="536" y="89" text-anchor="middle">4</text>
+<path class="trait" d="M40 200 Q360.0 200.0 680 200"/>
+<path class="trait" d="M40 194 Q40.0 200.0 40 206"/>
+<text class="g" x="40" y="224" text-anchor="middle">25</text>
+<path class="trait" d="M120 194 Q120.0 200.0 120 206"/>
+<text class="g" x="120" y="224" text-anchor="middle">30</text>
+<path class="trait" d="M200 194 Q200.0 200.0 200 206"/>
+<text class="g" x="200" y="224" text-anchor="middle">35</text>
+<path class="trait" d="M280 194 Q280.0 200.0 280 206"/>
+<text class="g" x="280" y="224" text-anchor="middle">40</text>
+<path class="trait" d="M360 194 Q360.0 200.0 360 206"/>
+<text class="g" x="360" y="224" text-anchor="middle">45</text>
+<path class="trait" d="M440 194 Q440.0 200.0 440 206"/>
+<text class="g" x="440" y="224" text-anchor="middle">50</text>
+<path class="trait" d="M520 194 Q520.0 200.0 520 206"/>
+<text class="g" x="520" y="224" text-anchor="middle">55</text>
+<path class="trait" d="M600 194 Q600.0 200.0 600 206"/>
+<text class="g" x="600" y="224" text-anchor="middle">60</text>
+<path class="trait" d="M680 194 Q680.0 200.0 680 206"/>
+<text class="g" x="680" y="224" text-anchor="middle">65</text>
+<text class="g" x="680" y="244" text-anchor="end">âge</text>
+<circle cx="52" cy="257" r="12" class="crayonc" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="52" y="262" text-anchor="middle">1</text>
+<text class="t" x="76" y="262">Avant le départ : relevé de carrière, assurance volontaire ou rachat à comparer</text>
+<circle cx="52" cy="291" r="12" class="crayonc" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="52" y="296" text-anchor="middle">2</text>
+<text class="t" x="76" y="296">Pays A : demander à chaque caisse comment les droits sont reconnus</text>
+<circle cx="52" cy="325" r="12" class="crayonc" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="52" y="330" text-anchor="middle">3</text>
+<text class="t" x="76" y="330">Pays B : demander la totalisation à chaque caisse (règlement européen)</text>
+<circle cx="52" cy="359" r="12" class="crayonc" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)" stroke-width="1.75"/>
+<text class="t b" x="52" y="364" text-anchor="middle">4</text>
+<text class="t" x="76" y="364">Dès 55 ans : estimation globale et demande de pension</text>
+<text class="a" x="24" y="408">Exemple fictif : les âges et les pays sont inventés pour l'illustration.</text>
+</svg>
