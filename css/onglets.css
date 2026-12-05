@@ -1,18 +1,18 @@
 /* Lot G : onglets. Sans JS : liste masquée (attribut hidden), panneaux empilés avec leur titre. */
 .onglets{margin:1.5rem 0;max-width:100%}
-.onglets-liste{display:flex;gap:.25rem;overflow-x:auto;max-width:100%;border-bottom:2px solid var(--royal);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.onglets-liste{display:flex;gap:.25rem;overflow-x:auto;max-width:100%;border-bottom:2px solid var(--filet);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .onglets-liste[hidden]{display:none}
-.onglets-liste [role=tab]{flex:none;min-height:44px;padding:0 1.1rem;border:0;border-radius:var(--r) var(--r) 0 0;background:var(--clair);color:var(--royal);font:600 .95rem var(--sans);cursor:pointer;white-space:nowrap}
-.onglets-liste [role=tab][aria-selected=true]{background:var(--royal);color:var(--blanc)}
-.onglets-liste [role=tab]:focus-visible{outline:3px solid var(--royal);outline-offset:-3px}
-.onglets-liste [role=tab][aria-selected=true]:focus-visible{outline-color:var(--jaune)}
+.onglets-liste [role=tab]{flex:none;min-height:44px;padding:0 1.1rem;border:0;border-radius:var(--r) var(--r) 0 0;background:var(--papier-2);color:var(--royal);font:600 .95rem var(--sans);cursor:pointer;white-space:nowrap}
+.onglets-liste [role=tab][aria-selected=true]{background:var(--papier);color:var(--encre);border-bottom:3px solid var(--crayon)}
+.onglets-liste [role=tab]:focus-visible{outline:3px solid var(--encre);outline-offset:-3px}
+.onglets-liste [role=tab][aria-selected=true]:focus-visible{outline-color:var(--encre)}
 .onglet-panneau{padding:1rem 0;min-width:0;overflow-wrap:anywhere}
 .onglet-panneau[hidden]{display:none}
-.onglet-panneau:focus-visible{outline:3px solid var(--royal);outline-offset:2px}
+.onglet-panneau:focus-visible{outline:3px solid var(--encre);outline-offset:2px}
 .onglets.actif .onglet-titre{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .onglets.actif .onglet-panneau{border:1px solid var(--bord);border-top:0;padding:1rem 1.25rem}
 .onglets:not(.actif) .onglet-panneau{border-top:1px solid var(--bord)}
-.sombre .onglets-liste{border-color:var(--bord-sombre)}
-.sombre .onglets-liste [role=tab]{background:var(--nuit);color:var(--blanc)}
-.sombre .onglets-liste [role=tab][aria-selected=true]{background:var(--jaune);color:var(--brun)}
-.sombre .onglets-liste [role=tab]:focus-visible,.sombre .onglet-panneau:focus-visible{outline-color:var(--jaune)}
+.sombre .onglets-liste{border-color:var(--filet)}
+.sombre .onglets-liste [role=tab]{background:var(--papier-2);color:var(--encre)}
+.sombre .onglets-liste [role=tab][aria-selected=true]{background:var(--papier);color:var(--encre);border-bottom:3px solid var(--crayon)}
+.sombre .onglets-liste [role=tab]:focus-visible,.sombre .onglet-panneau:focus-visible{outline-color:var(--encre)}
