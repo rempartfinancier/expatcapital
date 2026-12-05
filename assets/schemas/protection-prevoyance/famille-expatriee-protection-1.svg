@@ -3,21 +3,21 @@
 <desc id="pp3-d">Exemple où seul le parent qui travaille est assuré. Matrice de huit protections (capital décès, rente éducation, invalidité et arrêt de travail, assurance de prêt, tuteur désigné, santé et assistance, droits propres du conjoint, capital décès sur la tête du conjoint) croisées avec trois personnes : le conjoint, les enfants et le parent qui travaille. Point plein : protection directe ; point creux : indirecte ou fragile. Le capital décès sur la tête du conjoint manque.</desc>
 <style>
 .pp3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.pp3 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.pp3 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp3 .vide{fill:url(#pp3h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
-.pp3 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp3 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp3 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp3 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.pp3 .b{font-weight:700;fill:var(--encre,#0A1628)}
-.pp3 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.pp3 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
-.pp3 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
-.pp3 .pt{fill:var(--encre,#0A1628)}
-.pp3 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+.pp3 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.pp3 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp3 .vide{fill:url(#pp3h);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp3 .neutre{fill:var(--blanc,#FFFFFF);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp3 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp3 .ac{fill:none;stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp3 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.pp3 .b{font-weight:700;fill:var(--royal,#1F2470)}
+.pp3 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.pp3 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--bleu,#3338A0)}
+.pp3 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
+.pp3 .pt{fill:var(--royal,#1F2470)}
+.pp3 .po{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75}
 </style>
-<defs><pattern id="pp3h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<defs><pattern id="pp3h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#3338A0" stroke-width="1" opacity=".45"/></pattern></defs>
 <rect class="fond" x="2" y="2" width="716" height="472" rx="4"/>
 <text class="h" x="30" y="38">EXEMPLE : SEUL LE PARENT QUI TRAVAILLE EST ASSURÉ</text>
 <text class="t b" x="470" y="66" text-anchor="middle">Conjoint</text>

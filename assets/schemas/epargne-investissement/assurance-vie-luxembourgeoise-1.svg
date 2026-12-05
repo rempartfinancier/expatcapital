@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 355" role="img" aria-labelledby="a03-t a03-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 355" role="img" aria-labelledby="a03-t a03-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--royal,#1F2470)">
 <title id="a03-t">Le triangle de sécurité d'une assurance-vie luxembourgeoise</title>
 <desc id="a03-d">L'assureur luxembourgeois, la banque dépositaire et l'autorité de contrôle forment un triangle. Les actifs des contrats sont conservés chez le dépositaire, séparés de ceux de l'assureur, et les souscripteurs bénéficient d'un privilège sur ces actifs.</desc>
 <path d="M175 262 C240 200 300 130 358 88" stroke="var(--bleu-2)"/>
 <path d="M545 262 C480 200 420 130 362 88" stroke="var(--bleu-2)"/>
 <path d="M200 296 C300 292 420 300 520 296" stroke="var(--bleu-2)"/>
-<path d="M260 24 C263 19 456 21 460 23 C462 52.0 458 79 460 84 C360.0 87 268 82 260 84 C258 52.0 262 30 260 24 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
-<text x="360.0" y="47" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Autorité de contrôle</text>
-<text x="360.0" y="67" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Commissariat aux assurances</text>
-<path d="M30 274 C33 269 226 271 230 273 C232 302.0 228 329 230 334 C130.0 337 38 332 30 334 C28 302.0 32 280 30 274 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
-<text x="130.0" y="297" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Assureur</text>
-<text x="130.0" y="317" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">société agréée au Luxembourg</text>
-<path d="M490 274 C493 269 686 271 690 273 C692 302.0 688 329 690 334 C590.0 337 498 332 490 334 C488 302.0 492 280 490 274 Z" fill="var(--blanc)" stroke="var(--bleu)"/>
-<text x="590.0" y="297" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Banque dépositaire</text>
-<text x="590.0" y="317" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">conserve les actifs</text>
-<text x="250" y="150" text-anchor="end" font-size="13" stroke="none" fill="var(--bleu)">Supervise</text>
-<text x="470" y="150" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu)">Valide le dépositaire</text>
-<text x="360" y="290" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu)">Actifs du contrat remis</text>
-<text x="360" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu)">au dépositaire, séparés</text>
-<text x="360" y="330" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu)">de ceux de l'assureur</text>
-<path d="M252 205 C300 196 420 198 468 207 C475 228 466 246 466 252 C420 260 300 262 252 254 C245 240 250 220 252 205 Z" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="360" y="226" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">Privilège des souscripteurs</text>
-<text x="360" y="244" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">sur ces actifs, en cas de faillite</text>
+<path d="M260 24 C263 19 456 21 460 23 C462 52.0 458 79 460 84 C360.0 87 268 82 260 84 C258 52.0 262 30 260 24 Z" fill="var(--blanc,#FFFFFF)" stroke="var(--bleu,#3338A0)"/>
+<text x="360.0" y="47" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--royal,#1F2470)">Autorité de contrôle</text>
+<text x="360.0" y="67" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Commissariat aux assurances</text>
+<path d="M30 274 C33 269 226 271 230 273 C232 302.0 228 329 230 334 C130.0 337 38 332 30 334 C28 302.0 32 280 30 274 Z" fill="var(--blanc,#FFFFFF)" stroke="var(--bleu,#3338A0)"/>
+<text x="130.0" y="297" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--royal,#1F2470)">Assureur</text>
+<text x="130.0" y="317" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">société agréée au Luxembourg</text>
+<path d="M490 274 C493 269 686 271 690 273 C692 302.0 688 329 690 334 C590.0 337 498 332 490 334 C488 302.0 492 280 490 274 Z" fill="var(--blanc,#FFFFFF)" stroke="var(--bleu,#3338A0)"/>
+<text x="590.0" y="297" text-anchor="middle" font-weight="700" font-size="14" stroke="none" fill="var(--royal,#1F2470)">Banque dépositaire</text>
+<text x="590.0" y="317" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">conserve les actifs</text>
+<text x="250" y="150" text-anchor="end" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">Supervise</text>
+<text x="470" y="150" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">Valide le dépositaire</text>
+<text x="360" y="290" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">Actifs du contrat remis</text>
+<text x="360" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">au dépositaire, séparés</text>
+<text x="360" y="330" text-anchor="middle" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">de ceux de l'assureur</text>
+<path d="M252 205 C300 196 420 198 468 207 C475 228 466 246 466 252 C420 260 300 262 252 254 C245 240 250 220 252 205 Z" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="360" y="226" text-anchor="middle" font-weight="700" font-size="13" stroke="none" fill="var(--royal,#1F2470)">Privilège des souscripteurs</text>
+<text x="360" y="244" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">sur ces actifs, en cas de faillite</text>
 </svg>

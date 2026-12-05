@@ -3,15 +3,15 @@
 <desc id="tv10-d">Schéma : au décès du dernier parent vivant, un tuteur désigné par écrit est confirmé sous le contrôle du juge ou du conseil de famille ; sans désignation, le conseil de famille choisit. Pour des parents expatriés, la reconnaissance de la tutelle dans le pays de résidence doit être vérifiée.</desc>
 <style>
 .tv10{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.tv10 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.tv10 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv10 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv10 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
-.tv10 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.tv10 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.tv10 .b{font-weight:600;fill:var(--encre,#0A1628)}
-.tv10 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.tv10 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.tv10 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.tv10 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .neutre{fill:var(--papier-2,#E3E3E3);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .alerte{fill:var(--clair,#F7F7F7);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linejoin:round}
+.tv10 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv10 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.tv10 .b{font-weight:600;fill:var(--royal,#1F2470)}
+.tv10 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.tv10 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
 </style>
 <rect class="fond" x="2" y="2" width="716" height="380" rx="4"/>
 <text class="t b" x="24" y="36" style="font-size:18px">Qui s'occupe des enfants si les deux parents décèdent ?</text>
