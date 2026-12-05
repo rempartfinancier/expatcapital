@@ -1,14 +1,14 @@
 ---
-title: Vous installer en Colombie : diagnostic de 30 minutes
-description: Hugo vit en Colombie. Il vous aide à préparer l'installation, protéger votre famille et organiser votre patrimoine avant le départ. Diagnostic de 30 minutes.
-url: /colombie/
+title: Diagnostic de 30 minutes pour vivre en Colombie
+description: Démarches, assurances et patrimoine : faites le point avant de partir vivre en Colombie, lors d'un diagnostic de 30 minutes en visio ou par téléphone.
+url: /diagnostic-colombie/
 type: page
 noindex: oui
-h1: Vous installer en Colombie sans vous perdre dans les démarches, et protéger votre famille et votre patrimoine avant de partir.
+h1: Vous partez vivre en Colombie ? Faites le point en 30 minutes : démarches, assurances, patrimoine.
 zones: toutes
 ---
 
-Hugo vit en Colombie. Il est votre premier interlocuteur si vous êtes Français, que vous préparez votre installation et que vous voulez savoir par où commencer : démarches, assurances, prévoyance et patrimoine. Pour la partie patrimoniale, il travaille avec un cabinet de gestion de patrimoine spécialisé dans l'expatriation et l'Amérique latine.
+Hugo vit en Colombie. Il est votre premier interlocuteur si vous êtes Français et que vous voulez savoir par où commencer : démarches, assurances, prévoyance et patrimoine. Pour la partie patrimoniale, il travaille avec un cabinet de gestion de patrimoine spécialisé dans l'expatriation et l'Amérique latine. Dans cette page, « nous » désigne Hugo et ce cabinet.
 
 ## Trois sujets à traiter avant le départ
 
@@ -22,7 +22,7 @@ Visa, titre de séjour, inscription auprès des autorités : les règles changen
 
 ### Les assurances et la prévoyance
 
-Une fois sur place, votre couverture française peut s'arrêter ou changer. Mieux vaut le vérifier avant de partir qu'après un accident.
+Une fois sur place, votre couverture française peut s'arrêter ou changer. Vérifiez-la avant le départ.
 
 - Santé : ce qui est pris en charge, dans quel pays, à quelles conditions.
 - Rapatriement et assistance en cas d'urgence.
@@ -31,12 +31,12 @@ Une fois sur place, votre couverture française peut s'arrêter ou changer. Mieu
 
 ### L'accompagnement patrimonial
 
-Avec le cabinet associé, nous regardons votre situation d'ensemble selon vos besoins : épargne, retraite, transmission, fiscalité. Le point de départ est votre situation, pas un produit.
+Avec le cabinet associé, nous regardons l'ensemble selon vos besoins : épargne, retraite, transmission, fiscalité. Le point de départ, c'est vous, pas un produit.
 
 - Ce que devient votre épargne actuelle quand vous changez de résidence.
 - Votre retraite et vos droits acquis en France.
 - La transmission à vos proches, en France et à l'étranger.
-- Votre situation fiscale : à examiner au cas par cas, avec les professionnels habilités.
+- Votre fiscalité : à examiner au cas par cas, avec les professionnels habilités.
 
 ## Pour qui ?
 
@@ -50,19 +50,19 @@ Avec le cabinet associé, nous regardons votre situation d'ensemble selon vos be
 
 - Vous cherchez une promesse de rendement ou d'économie d'impôt.
 - Vous attendez que quelqu'un obtienne votre visa à votre place.
-- Vous voulez seulement comparer des produits, sans regarder votre situation.
+- Vous voulez seulement comparer des produits, sans regarder votre cas.
 
 ## Comment ça se passe
 
-1. **Un diagnostic de 30 minutes**, en visio ou par téléphone. Nous faisons le point sur votre projet et vos priorités.
-2. **Un plan écrit et chiffré**, en fonction de votre situation. Vous le recevez avant de décider quoi que ce soit.
+1. **Un diagnostic de 30 minutes**, en visio ou par téléphone. Sans engagement : nous faisons le point sur votre projet et vos priorités.
+2. **Un plan écrit avec les coûts estimés**, en fonction de votre cas. Vous le recevez avant de décider quoi que ce soit.
 3. **La mise en œuvre, si vous le décidez**, avec les partenaires habilités. Rien ne démarre sans votre accord écrit.
 
 ## Questions fréquentes
 
 ### Combien cela coûte-t-il ?
 
-Le diagnostic de 30 minutes est sans engagement. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission : [à compléter].
+Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission : [à compléter].
 
 ### Qui est Hugo, et quel est son statut ?
 
@@ -74,4 +74,4 @@ Nous ne traitons pas à votre place les démarches auprès des autorités colomb
 
 ### Suis-je engagé après le diagnostic ?
 
-Non. Vous décidez ensuite de poursuivre ou non. Aucune mission ne commence sans votre accord écrit.
+Non, sans engagement. Vous décidez ensuite de poursuivre ou non. Aucune mission ne commence sans votre accord écrit.

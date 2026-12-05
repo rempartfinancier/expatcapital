@@ -1245,7 +1245,7 @@ def main(argv=None):
             z = d["zones"][0]
             par_theme_zone = {t: [vues[x["url"]] for x in xs if x["type"] != "guide-pays"] for t, xs in par_zone[z].items()}
             pages[d["url"]] = gab.page_zone(v, par_theme_zone, [vues[x["url"]] for x in guides_zone[z]])
-        elif d["url"] == "/colombie/":
+        elif d["url"] == "/diagnostic-colombie/":
             pages[d["url"]] = gab.page_landing(v)
         elif d["type"] == "page":
             pages[d["url"]] = gab.page_simple(v)
