@@ -100,7 +100,7 @@ ZONES = [
 PARCOURS_DEFAUT = [
     ("Je prépare mon départ", "Avant de partir, quelques décisions sont difficiles à corriger plus tard.", "/accompagnement/avant-le-depart/"),
     ("Je vis à l'étranger", "Déjà sur place : faire le point, combler les trous, mettre de l'ordre.", "/accompagnement/deja-installe/"),
-    ("Je prépare mon retour", "Revenir en France se prépare avec un an d'avance sur les contrats et les impôts.", "/accompagnement/#parcours"),
+    ("Je prépare mon retour", "Revenir en France se prépare avec un an d'avance sur les contrats et les impôts.", "/fiscalite-residence/retour-en-france-fiscal-patrimonial/"),
 ]
 LIBELLE_TYPE = {"guide-pays": "Guide pays", "fiche": "Fiche locale", "article": "Article", "parcours": "Parcours",
                 "hub-theme": "Thème", "zone": "Zone", "page": ""}

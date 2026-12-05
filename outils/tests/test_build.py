@@ -176,6 +176,9 @@ class Site:
                  _corps="Chapô du thème de test.\n")
             page(f"themes/{t}/article-test.md", title=f"Article de test {titre}", url=f"/{t}/article-test/", type="article",
                  theme=t, zones="toutes", maj="2026-12-04", prioritaire="oui", _corps=corps_article())
+        page("themes/fiscalite-residence/retour-en-france-fiscal-patrimonial.md", title="Retour en France de test",
+             url="/fiscalite-residence/retour-en-france-fiscal-patrimonial/", type="article", theme="fiscalite-residence",
+             zones="toutes", maj="2026-12-04", _corps=corps_article())
         for z, nom in ZONES:
             page(f"zones/{z}/index.md", title=f"Zone {nom}", url=f"/{z}/", type="zone", zones=z)
         page("zones/europe/allemagne.md", title="S'installer en Allemagne", url="/europe/allemagne/", type="guide-pays",
