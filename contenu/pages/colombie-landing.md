@@ -8,7 +8,7 @@ h1: Vous partez vivre en Colombie ? Faites le point en 30 minutes : démarches, 
 zones: toutes
 ---
 
-Hugo vit en Colombie. Hugo vous accompagne sur les démarches d'installation et les assurances, si vous êtes Français et que vous voulez savoir par où commencer. Pour la partie patrimoniale, il travaille avec un cabinet de gestion de patrimoine spécialisé dans l'expatriation et l'Amérique latine. Dans cette page, « nous » désigne Hugo et ce cabinet.
+Hugo vit en Colombie. Hugo vous accompagne sur les démarches d'installation et les assurances, si vous êtes Français et que vous voulez savoir par où commencer. L'accompagnement patrimonial est assuré par Expat Capital, cabinet de conseil en gestion de patrimoine. Dans cette page, « nous » désigne Hugo et Expat Capital.
 
 ## Trois sujets à traiter avant le départ
 
@@ -31,7 +31,7 @@ Une fois sur place, votre couverture française peut s'arrêter ou changer. Vér
 
 ### L'accompagnement patrimonial
 
-Avec le cabinet associé, nous regardons l'ensemble selon vos besoins : épargne, retraite, transmission, fiscalité. Le point de départ, c'est vous, pas un produit.
+Avec Expat Capital, nous regardons l'ensemble selon vos besoins : épargne, retraite, transmission, fiscalité. Le point de départ, c'est vous, pas un produit.
 
 - Ce que devient votre épargne actuelle quand vous changez de résidence.
 - Votre retraite et vos droits acquis en France.
@@ -56,17 +56,17 @@ Avec le cabinet associé, nous regardons l'ensemble selon vos besoins : épargne
 
 1. **Un diagnostic de 30 minutes**, en visio ou par téléphone. Sans engagement : nous faisons le point sur votre projet et vos priorités.
 2. **Un plan écrit avec les coûts estimés**, en fonction de votre cas. Vous le recevez avant de décider quoi que ce soit.
-3. **La mise en œuvre, si vous le décidez**, avec les partenaires habilités. Rien ne démarre sans votre accord écrit.
+3. **La mise en œuvre, si vous le décidez**, avec les professionnels habilités. Rien ne démarre sans votre accord écrit.
 
 ## Questions fréquentes
 
 ### Combien cela coûte-t-il ?
 
-Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission : [à compléter].
+Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission. Frais du diagnostic : [frais du diagnostic : à fournir].
 
 ### Qui est Hugo, et quel est son statut ?
 
-Hugo intervient pour Expat Capital, cabinet de conseil en gestion de patrimoine réglementé en France. Son statut d'intermédiaire et son numéro d'immatriculation sont indiqués dans les mentions en bas de page : [à compléter]. Hugo est associé à un cabinet de gestion de patrimoine partenaire ; ce partenariat peut donner lieu à une rémunération, détail sur demande.
+Hugo intervient pour Expat Capital, cabinet de conseil en gestion de patrimoine réglementé en France. Son statut : [statut de Hugo : à fournir]. Numéro ORIAS : [numéro ORIAS d'Expat Capital : à fournir]. Expat Capital est rémunéré par [honoraires / commissions : à préciser].
 
 ### Qu'est-ce qui n'est pas couvert ?
 
