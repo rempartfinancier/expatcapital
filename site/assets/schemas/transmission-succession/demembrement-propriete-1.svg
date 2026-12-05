@@ -3,15 +3,15 @@
 <desc id="tv11-d">Schéma : la pleine propriété d'un bien se divise en usufruit (utiliser et percevoir les revenus, jusqu'à l'extinction) et nue-propriété (disposer du bien, qui redevient pleine propriété à l'extinction de l'usufruit). Une illustration fictive donne la répartition fiscale française à 65 ans, à vérifier.</desc>
 <style>
 .tv11{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.tv11 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.tv11 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv11 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv11 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
-.tv11 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.tv11 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.tv11 .b{font-weight:600;fill:var(--encre,#0A1628)}
-.tv11 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.tv11 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.tv11 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.tv11 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv11 .neutre{fill:var(--papier-2,#E3E3E3);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv11 .alerte{fill:var(--clair,#F7F7F7);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linejoin:round}
+.tv11 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv11 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.tv11 .b{font-weight:600;fill:var(--royal,#1F2470)}
+.tv11 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.tv11 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
 </style>
 <rect class="fond" x="2" y="2" width="716" height="358" rx="4"/>
 <text class="t b" x="24" y="36" style="font-size:18px">La pleine propriété se partage en deux droits</text>

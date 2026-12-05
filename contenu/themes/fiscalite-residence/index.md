@@ -16,6 +16,8 @@ Le fil de ce thème : [quand cessez-vous d'être résident français](/fiscalite
 
 Ces pages décrivent des règles, pas des résultats. Toute règle fiscale renvoie à l'examen de votre situation, et seuils et taux sont marqués « à vérifier à la date de publication » tant qu'ils n'ont pas été lus à la source officielle.
 
+Pays par pays, voir les pages zones : [Europe](/europe/), [Amérique latine](/amerique-latine/), [Amérique du Nord](/amerique-du-nord/), [Afrique](/afrique/), [Asie-Pacifique](/asie-pacifique/), [Moyen-Orient](/moyen-orient/).
+
 :::rubrique Où êtes-vous résident fiscal ?
 Les critères, la convention et la comparaison entre deux pays.
 - /fiscalite-residence/residence-fiscale-cesser-residence-francaise/
@@ -45,21 +47,6 @@ Télétravail, frontaliers, micro-entreprise française depuis l'étranger.
 :::rubrique Revenir en France
 Le retour fiscal et patrimonial, douze mois avant et douze mois après.
 - /fiscalite-residence/retour-en-france-fiscal-patrimonial/
-:::
-
-:::rubrique Ce qui se joue pays par pays
-Résidence fiscale, imposition des revenus et conventions, pays par pays.
-- /amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/
-- /moyen-orient/emirats-arabes-unis/gratuity-epargne-golfe/
-- /afrique/maroc/comptes-devises-transfert-fonds-maghreb/
-- /asie-pacifique/singapour/cpf-mpf-epargne-retraite-locale/
-- /europe/suisse/2e-3e-pilier-francais/
-- /afrique/senegal/epargne-franc-cfa-ou-euro/
-- /amerique-latine/colombie/fiscalite-expatrie-colombie/
-- /amerique-latine/bresil/fiscalite-placements-bresil-residence-france/
-- /amerique-latine/mexique/fiscalite-francais-resident-mexique/
-- /amerique-latine/chili/fiscalite-francais-resident-chili/
-- /amerique-latine/panama/fiscalite-panama-revenus-etrangers-expatrie/
 :::
 
 :::rubrique Ce que ce thème change selon la zone

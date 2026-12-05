@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="pt-transmission-succession-t pt-transmission-succession-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<title id="pt-transmission-succession-t">Transmission et succession</title>
-<desc id="pt-transmission-succession-d">Un arbre aux branches ouvertes : le patrimoine qui se transmet d'une génération à la suivante.</desc>
-<path d="M20 38c-9 0-11-11-3-14 0-10 12-14 19-8 8-4 18 4 13 13 8 3 5 14-4 12-4 5-21 5-25-3Z" fill="#DCEFF9"/><path d="M32 59V40M32 52l-8-7M32 48l8-7"/><path d="M22 59h20"/><circle cx="24" cy="28" r="1.5" fill="#A8402A" stroke="none"/><circle cx="38" cy="25" r="1.5" fill="#A8402A" stroke="none"/><circle cx="44" cy="33" r="1.5" fill="#A8402A" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>Transmission et succession</title>
+<desc>Un arbre aux branches ouvertes : le patrimoine qui se transmet d'une génération à la suivante.</desc>
+<path d="M20 38c-9 0-11-11-3-14 0-10 12-14 19-8 8-4 18 4 13 13 8 3 5 14-4 12-4 5-21 5-25-3Z" fill="#F7F7F7"/><path d="M32 59V40M32 52l-8-7M32 48l8-7"/><path d="M22 59h20"/><circle cx="24" cy="28" r="1.5" fill="#3338A0" stroke="none"/><circle cx="38" cy="25" r="1.5" fill="#3338A0" stroke="none"/><circle cx="44" cy="33" r="1.5" fill="#3338A0" stroke="none"/>
 </svg>

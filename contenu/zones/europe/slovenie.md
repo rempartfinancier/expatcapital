@@ -166,7 +166,7 @@ Non. Louer d'abord permet de connaître la ville, les charges et la vie locale a
 
 **La prochaine étape.** Notez votre statut, vos revenus et vos contrats. Le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) sert de point de départ, et [changer de résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/) vous aide à établir où vous serez imposé.
 
-**Où nous intervenons.** Expat Capital accompagne les Français installés dans ce pays, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement : nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires sont annoncés par écrit : [à compléter]. Voyez aussi [l'accompagnement](/accompagnement/) et [les tarifs](/accompagnement/#tarifs).
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement : nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires sont annoncés par écrit : [à compléter]. Voyez aussi [l'accompagnement](/accompagnement/) et [les tarifs](/accompagnement/#tarifs).
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Les autres pays de la zone sont réunis sur la page [Europe](/europe/).
 

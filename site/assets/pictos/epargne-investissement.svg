@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="pt-epargne-investissement-t pt-epargne-investissement-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<title id="pt-epargne-investissement-t">Épargne et investissement</title>
-<desc id="pt-epargne-investissement-d">Un bocal dans lequel pousse une jeune plante, posé sur une pile de pièces : l'épargne qui se développe avec le temps.</desc>
-<path d="M16 26h32"/><path d="M19 26v26a6 6 0 0 0 6 6h14a6 6 0 0 0 6-6V26" fill="#DCEFF9"/><path d="M32 50V24"/><path d="M32 33c-6 0-10-4-11-10 6 0 10 4 11 10Z" fill="#fff"/><path d="M32 28c2-6 7-9 12-9 0 6-4 9-12 9Z" fill="#fff"/><path d="M24 54h16" stroke="#A8402A"/><path d="M9 12l4 4M55 12l-4 4M32 6v5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>Épargne et investissement</title>
+<desc>Un bocal dans lequel pousse une jeune plante, posé sur une pile de pièces : l'épargne qui se développe avec le temps.</desc>
+<path d="M16 26h32"/><path d="M19 26v26a6 6 0 0 0 6 6h14a6 6 0 0 0 6-6V26" fill="#F7F7F7"/><path d="M32 50V24"/><path d="M32 33c-6 0-10-4-11-10 6 0 10 4 11 10Z" fill="#FFFFFF"/><path d="M32 28c2-6 7-9 12-9 0 6-4 9-12 9Z" fill="#FFFFFF"/><path d="M24 54h16" stroke="#3338A0"/><path d="M9 12l4 4M55 12l-4 4M32 6v5"/>
 </svg>

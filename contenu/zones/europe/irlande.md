@@ -170,7 +170,7 @@ Après cinq ans de résidence continue, un citoyen de l'Union peut demander un c
 
 **La prochaine étape.** Faites l'inventaire de vos contrats et de votre situation fiscale. Le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) vous donne la marche à suivre, et [changer de résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/) explique comment établir où vous serez imposé.
 
-**Où nous intervenons.** Expat Capital accompagne les Français installés dans ce pays, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Les honoraires, et toute commission éventuelle, sont annoncés par écrit : voir [nos tarifs](/accompagnement/#tarifs) [à compléter]. Nous ne remplaçons ni un avocat fiscaliste ni les conseillers irlandais.
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Les honoraires, et toute commission éventuelle, sont annoncés par écrit : voir [nos tarifs](/accompagnement/#tarifs) [à compléter]. Nous ne remplaçons ni un avocat fiscaliste ni les conseillers irlandais.
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Les autres pays de la zone sont réunis sur la page [Europe](/europe/).
 

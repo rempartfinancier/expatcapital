@@ -3,15 +3,15 @@
 <desc id="tv2-d">Arbre en deux niveaux : pour un décès intervenu depuis le 17 août 2015, la loi applicable est celle de la résidence habituelle du défunt au décès, sauf choix de la loi de sa nationalité par testament ; deux limites sont signalées, la clause d'exception du lien manifestement plus étroit et les pays qui n'appliquent pas le règlement.</desc>
 <style>
 .tv2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.tv2 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.tv2 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv2 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv2 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
-.tv2 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.tv2 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.tv2 .b{font-weight:600;fill:var(--encre,#0A1628)}
-.tv2 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.tv2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.tv2 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.tv2 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .neutre{fill:var(--papier-2,#E3E3E3);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .alerte{fill:var(--clair,#F7F7F7);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv2 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.tv2 .b{font-weight:600;fill:var(--royal,#1F2470)}
+.tv2 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.tv2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
 </style>
 <rect class="fond" x="2" y="2" width="716" height="440" rx="4"/>
 <text class="t b" x="24" y="36" style="font-size:18px">Quelle loi pour la succession ? Le rattachement du règlement 650/2012</text>

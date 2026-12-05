@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="t d" font-family="Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+<title id="t">Attention</title>
+<desc id="d">Icône de triangle d'attention.</desc>
+<g fill="none" stroke="#1F2470" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L22 20H2z" fill="#FCC61D"/><path d="M12 10v4M12 17h.01"/></g>
+</svg>

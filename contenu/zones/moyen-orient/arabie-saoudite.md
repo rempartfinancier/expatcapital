@@ -154,7 +154,7 @@ Les risques sont de trois ordres.
 
 **Le droit et la vie quotidienne.** Les lois sur les mœurs, l'alcool, les médicaments, la liberté d'expression et les droits des femmes ou des minorités diffèrent profondément du droit français. Informez-vous sur la fiche officielle et sur le contrat de travail avant de signer.
 
-**Le patrimoine et la dépendance à l'employeur.** Votre iqama, votre assurance et votre logement dépendent d'un seul interlocuteur. Une rupture de contrat peut vous obliger à quitter le pays rapidement. Gardez des liquidités en France, une assurance qui ne dépend pas de l'employeur et un plan de retour écrit.
+**Le patrimoine et la dépendance à l'employeur.** Votre iqama, votre assurance et votre logement dépendent tous de votre employeur. Une rupture de contrat peut vous obliger à quitter le pays rapidement. Gardez des liquidités en France, une assurance qui ne dépend pas de l'employeur et un plan de retour écrit.
 
 Une comparaison utile : le [guide pour s'installer au Qatar](/moyen-orient/qatar/) décrit une situation voisine, avec son propre cadre de sécurité. Les deux pays ne se superposent pas : relisez chaque fiche officielle.
 
@@ -203,7 +203,7 @@ Non, les droits déjà acquis en France restent acquis. En revanche, l'existence
 
 **La prochaine étape.** Faites d'abord l'inventaire de vos comptes, contrats et assurances avec le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/). Ensuite, comparez les couvertures avec [comparer des devis d'assurance expatrié](/assurances-rapatriement/comparer-devis-assurance-expatrie/). Pour l'ensemble de nos approches, voyez [l'accompagnement](/accompagnement/) et [les tarifs](/accompagnement/#tarifs).
 
-**Où nous intervenons.** Expat Capital accompagne les expatriés avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Sur l'épargne locale, lisez aussi [gratuity et épargne dans le Golfe](/moyen-orient/emirats-arabes-unis/gratuity-epargne-golfe/). Les autres pays de la zone sont réunis sur la page [Moyen-Orient](/moyen-orient/).
 

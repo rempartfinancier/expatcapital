@@ -111,6 +111,8 @@ Le point décisif est la résidence fiscale. En France, elle dépend notamment d
 
 Bogotá, capitale d'altitude, concentre les institutions et une grande partie de l'activité économique. Medellín attire entrepreneurs et télétravailleurs. Cartagena et la côte caraïbe ont un climat chaud toute l'année. Cali, Barranquilla ou Santa Marta ont chacune leur profil. Pour le patrimoine, la ville compte surtout pour la santé : la qualité de l'offre médicale, les délais de rendez-vous et la présence d'un réseau de cliniques varient d'une ville à l'autre. Vérifiez le réseau de votre EPS ou de votre assureur dans la ville visée avant de signer.
 
+Pour voir à quoi ressemble la vie de tous les jours, sans aucune règle ni démarche, la page [Vivre en Colombie au quotidien](/amerique-latine/vivre-en-colombie-au-quotidien/) rassemble photos et vidéos d'un collègue installé sur place.
+
 ## Tableau des démarches
 
 Tableau : Les démarches d'une installation en Colombie, dans l'ordre (autorités citées à titre indicatif, délais à vérifier)

@@ -2,13 +2,13 @@
 <title id="eu-t">États-Unis : trois niveaux à examiner, dans l&#x27;ordre</title>
 <desc id="eu-d">Quatre cases : statut de séjour fédéral, résidence fiscale fédérale, règles de l&#x27;État de résidence, puis convention France États-Unis pour les doubles impositions.</desc>
 <style>.zs{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.zs .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.zs .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.zs .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.zs .t{font-size:15px;fill:var(--texte,#1C2433)}
-.zs .b{font-weight:600;fill:var(--encre,#0A1628)}
-.zs .g{font-size:13px;fill:var(--gris,#5A6474)}
-.zs .n{font-size:13px;font-weight:700;fill:var(--bleu,#1F5476)}</style>
+.zs .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.zs .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.zs .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.zs .t{font-size:15px;fill:var(--nuit,#14163F)}
+.zs .b{font-weight:600;fill:var(--royal,#1F2470)}
+.zs .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.zs .n{font-size:13px;font-weight:700;fill:var(--bleu,#3338A0)}</style>
 <rect class="fond" x="2" y="2" width="716" height="326" rx="4"/>
 <text class="t b" x="24" y="36" style="font-size:18px">États-Unis : trois niveaux à examiner, dans l&#x27;ordre</text>
 <rect class="boite" x="16.0" y="60" width="157.0" height="200" rx="6"/>

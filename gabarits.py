@@ -70,6 +70,7 @@ import html
 import json
 import os
 import re
+import importlib.util
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(ICI, "assets")
@@ -113,6 +114,23 @@ _Z = {z["slug"]: z for z in ZONES}
 
 def e(s):
     return html.escape(str(s), quote=True)
+
+
+def _composant(nom):
+    """Charge composants/<nom>.py par son chemin (build.py importe ce fichier sans modifier sys.path)."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), "composants", nom + ".py")
+    spec = importlib.util.spec_from_file_location("composants_" + nom, chemin)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+_MENU = _composant("menu")
+_FAQ = _composant("faq")
+_CARTE = _composant("carte")
+_SITUATION = _composant("situation")
+_FRISE = _composant("frise")
+_ONGLETS = _composant("onglets")
 
 
 def date_fr(iso):
@@ -193,6 +211,13 @@ def cartes(docs, contexte="theme"):
     return '<div class="cartes">' + "".join(carte_article(x, contexte) for x in docs) + "</div>"
 
 
+def cartes_limitees(docs, contexte="theme", n=4):
+    if len(docs) <= n:
+        return cartes(docs, contexte)
+    return (cartes(docs[:n], contexte) + f'<details class="reste"><summary>Voir les {len(docs) - n} autres</summary>'
+            + cartes(docs[n:], contexte) + "</details>")
+
+
 def bloc_figure(svg, legende, source="", large=False):
     src = f'<span class="source">Source : {e(source)}</span>' if source else ""
     return (f'<figure class="schema{" large" if large else ""}" tabindex="0">{svg}'
@@ -219,18 +244,16 @@ def bloc_etapes(items):
 
 
 def bloc_faq(items):
-    return '<div class="faq">' + "".join(
-        f'<details><summary>{q}</summary><div class="reponse">{r}</div></details>' for q, r in items) + "</div>"
+    return _FAQ.bloc_faq(items)
 
 
-def bloc_zones(lignes):
-    trs = ""
-    for slug, corps in lignes:
-        z = _Z.get(slug, {"libelle": slug})
-        trs += f'<tr><th scope="row"><a href="/{e(slug)}/">{e(z["libelle"])}</a></th><td>{corps}</td></tr>'
-    return ('<div class="table-wrap" tabindex="0"><table class="selon-zone"><caption>Ce qui change selon la zone</caption>'
-            '<thead><tr><th scope="col">Zone</th><th scope="col">Ce qui change</th></tr></thead>'
-            f"<tbody>{trs}</tbody></table></div>")
+def frise_retour():
+    return _FRISE.frise_retour()
+
+
+def bloc_zones(lignes, initial=0):
+    panneaux = [(_Z.get(slug, {"libelle": slug})["libelle"], corps) for slug, corps in lignes]
+    return _ONGLETS.onglets(panneaux, initial=initial, etiquette="Ce qui change selon la zone")
 
 
 def _case(c):
@@ -283,8 +306,8 @@ def entete_site():
     return f"""<header class="haut"><div class="conteneur barre">
 {logo()}
 <nav class="menu" aria-label="Principal"><ul>
-<li><details class="deroule"><summary>Thèmes</summary><ul>{_liens_theme()}</ul></details></li>
-<li><details class="deroule"><summary>Zones</summary><ul>{_liens_zone()}<li class="tout"><a href="/zones/">Carte des zones</a></li></ul></details></li>
+<li class="mega-li">{_MENU.menu_deroulant("Thèmes", _MENU.panneau_themes(THEMES, picto))}</li>
+<li class="mega-li">{_MENU.menu_deroulant("Zones", _MENU.panneau_zones(ZONES))}</li>
 <li><a href="/accompagnement/">Accompagnement</a></li>
 <li><a href="/a-propos/">À propos</a></li>
 </ul></nav>
@@ -339,7 +362,7 @@ def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None)
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}">
-<meta name="theme-color" content="#F6F3EC">
+<meta name="theme-color" content="#F7F7F7">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css{v}">
 {bloc_ld}</head>
@@ -361,6 +384,100 @@ def _ld(d, genre="WebPage"):
     return {"@context": "https://schema.org", "@type": genre, "headline": d["titre"], "description": d.get("desc", ""),
             "url": CONFIG["site_url"] + d["url"], "inLanguage": "fr-FR",
             **({"dateModified": d["maj"]} if d.get("maj") else {})}
+
+
+# Photos d'en-tête : nom de fichier -> (auteur, texte alternatif, largeur, hauteur)
+PHOTOS = {
+    "hub-epargne": ("Kate Kasiutich", "Image d'ouverture du thème épargne et investissement", 1600, 700),
+    "hub-protection": ("freddie marriage", "Image d'ouverture du thème protection et prévoyance", 1600, 800),
+    "hub-assurances": ("Johny Goerend", "Image d'ouverture du thème assurances et rapatriement", 1600, 800),
+    "hub-transmission": ("Victor Bouton", "Image d'ouverture du thème transmission et succession", 1600, 700),
+    "hub-fiscalite": ("Paulina Milde-Jachowska", "Image d'ouverture du thème fiscalité et résidence", 1600, 800),
+    "zone-europe": ("Luca Micheli", "Paysage européen, image d'ouverture de la zone Europe", 1600, 700),
+    "zone-amerique-latine": ("Raphael Nogueira", "Paysage d'Amérique latine, image d'ouverture de la zone", 1600, 800),
+    "zone-amerique-du-nord": ("Luca Bravo", "Paysage d'Amérique du Nord, image d'ouverture de la zone", 1600, 800),
+    "zone-afrique": ("Peter Burdon", "Paysage d'Afrique, image d'ouverture de la zone", 1600, 500),
+    "zone-asie-pacifique": ("Louie Martinez", "Paysage d'Asie-Pacifique, image d'ouverture de la zone", 1600, 800),
+    "zone-moyen-orient": ("David Rodrigo", "Paysage du Moyen-Orient, image d'ouverture de la zone", 1600, 800),
+    "article-rapatriement": ("Tasha Kostyuk", "Image d'ouverture de l'article sur le rapatriement sanitaire", 1600, 800),
+    "article-retour-france": ("Sugarman Joe", "Image d'ouverture de l'article sur le retour en France", 1600, 800),
+    "article-succession": ("Michael D Beckwith", "Image d'ouverture de l'article sur la succession", 1600, 600),
+}
+PHOTO_ARTICLES = {
+    "rapatriement-sanitaire-assistance": "article-rapatriement",
+    "retour-en-france-fiscal-patrimonial": "article-retour-france",
+    "droits-de-succession-et-de-donation": "article-succession",
+}
+
+
+# ----------------------------------------------------------------------------- médias Colombie (photos et vidéos du collègue sur place)
+
+LEGENDE_COLOMBIE = "Photo : collègue sur place, Colombie"
+PHOTOS_COLOMBIE = {
+    "zone": ("zone-amerique-latine", "Vue sur une grande ville au pied de montagnes boisées, avec ses immeubles et ses quartiers résidentiels", 1600, 700),
+    "cafe": ("cafe-travail", "Table ronde en bois sur une terrasse, avec un ordinateur portable ouvert et une tasse de thé sur sa soucoupe", 1600, 900),
+    "quartiers": ("quartiers-colline", "Quartiers de maisons en brique sur une colline, avec des montagnes et un ciel nuageux à l'horizon", 1600, 900),
+}
+# page (dernier segment de l'url) -> photo
+PHOTO_PAGES_COLOMBIE = {"colombie": "quartiers", "vivre-en-colombie-au-quotidien": "cafe"}
+
+VIDEOS_COLOMBIE = {
+    "etoile-ville-nuit": ("Une étoile décorative au-dessus des lumières de la ville",
+                          "Figures en habits colorés sous une grande étoile ornée de fanions, devant la ville illuminée la nuit.", 720, 1280),
+    "escalier-vue-nuit": ("Vue de nuit depuis un escalier couvert",
+                          "Au-dessus d'un escalier mécanique, une rue éclairée et une statue sur les hauteurs, de nuit.", 576, 1024),
+    "vallee-jour": ("La vallée de jour, depuis un sentier",
+                    "Collines, quartiers et immeubles dans la vallée, vus depuis un sentier en hauteur par temps nuageux.", 576, 1024),
+    "librairie-cafe": ("Un café-librairie",
+                       "Étagères de livres du sol au plafond et ambiance tamisée dans un café.", 352, 624),
+    "terrasse-cafe": ("Une salle de café sous verrière",
+                      "Grande salle de café avec une verrière bleutée, des plantes et des tableaux au mur.", 720, 405),
+    "cafe-lumieres": ("Un café aux lumières chaudes",
+                      "Plantes, bougies et petites lumières dans un café, vus depuis la mezzanine.", 720, 405),
+    "lanternes-cafe": ("Des lanternes colorées dans un café",
+                       "Lanternes en verre coloré, étagères et boule à facettes dans la salle d'un café.", 720, 405),
+    "escalier-vert": ("Un escalier de bar en bois",
+                      "Escalier en bois entouré de plantes et de guirlandes lumineuses, avec un drapeau jaune, bleu et rouge.", 720, 405),
+}
+VIDEOS_ZONE_COLOMBIE = ["etoile-ville-nuit", "escalier-vue-nuit", "vallee-jour"]
+VIDEOS_GALERIE_COLOMBIE = ["librairie-cafe", "terrasse-cafe", "cafe-lumieres", "lanternes-cafe", "escalier-vert"]
+GALERIE_PAGES_COLOMBIE = {"vivre-en-colombie-au-quotidien": VIDEOS_GALERIE_COLOMBIE}
+
+
+def photo_colombie(cle):
+    """Photo du collègue sur place, même gabarit que photo()."""
+    if cle not in PHOTOS_COLOMBIE:
+        return ""
+    nom, alt, w, h = PHOTOS_COLOMBIE[cle]
+    return (f'<figure class="photo"><img src="/assets/photos/colombie/{nom}.jpg" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy">'
+            f'<figcaption>{e(LEGENDE_COLOMBIE)}</figcaption></figure>')
+
+
+def video_colombie(cle):
+    """Vidéo lancée au clic seulement : controls, preload="none", sans autoplay, sans piste audio."""
+    if cle not in VIDEOS_COLOMBIE:
+        return ""
+    titre, legende, w, h = VIDEOS_COLOMBIE[cle]
+    src = f"/assets/video/colombie/{cle}"
+    return (f'<figure class="video-colombie"><video controls preload="none" playsinline poster="{src}.jpg" width="{w}" height="{h}" '
+            f'aria-label="{e(titre)}"><source src="{src}.mp4" type="video/mp4">'
+            f'Votre navigateur ne lit pas cette vidéo.</video>'
+            f'<figcaption><strong>{e(titre)}.</strong> {e(legende)} <span class="credit">Vidéo : collègue sur place, Colombie. Sans son.</span></figcaption></figure>')
+
+
+def bloc_videos_colombie(cles, titre, niveau=2):
+    items = "".join(video_colombie(c) for c in cles)
+    if not items:
+        return ""
+    return f'<section class="videos-colombie"><h{niveau}>{e(titre)}</h{niveau}><div class="videos-grille">{items}</div></section>'
+
+
+def photo(nom):
+    if nom not in PHOTOS:
+        return ""
+    auteur, alt, w, h = PHOTOS[nom]
+    return (f'<figure class="photo"><img src="/assets/photos/{nom}.jpg" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy">'
+            f'<figcaption>Photo : {e(auteur)}, Unsplash</figcaption></figure>')
 
 
 def _entete(d, picto_theme=None, extra=""):
@@ -408,7 +525,7 @@ def page_article(d, liens=None):
     marge = (f'{_sommaire(d)}<p class="lien-marge"><a href="/contact/#rendez-vous">Une question sur ce sujet ? Parlons-en en 30 minutes.</a></p>')
     resume = f'<div class="resume"><p class="etiquette">En bref</p>{d["resume_html"]}</div>' if d.get("resume_html") else ""
     corps = (f'<div class="conteneur"><div class="article"><div class="marge">{marge}</div>'
-             f'<div class="texte">{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
+             f'<div class="texte">{photo(PHOTO_ARTICLES.get(d["url"].strip("/").split("/")[-1], "")) or photo_colombie(PHOTO_PAGES_COLOMBIE.get(d["url"].strip("/").split("/")[-1], ""))}{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
     suite = ""
     lies = liens.get("lies") or []
     if lies or hub:
@@ -421,8 +538,10 @@ def page_article(d, liens=None):
 
 
 def page_simple(d):
+    _slug = d["url"].strip("/").split("/")[-1]
     corps = (f'{_entete(d)}<div class="conteneur"><div class="article"><div class="marge">{_sommaire(d)}</div>'
-             f'<div class="texte"><div class="prose">{d.get("corps_html", "")}</div></div></div></div>'
+             f'<div class="texte">{photo_colombie(PHOTO_PAGES_COLOMBIE.get(_slug, ""))}<div class="prose">{d.get("corps_html", "")}</div>'
+             f'{bloc_videos_colombie(GALERIE_PAGES_COLOMBIE.get(_slug, []), "Galerie : quelques lieux en vidéo", 2)}</div></div></div>'
              f'<div class="conteneur">{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-simple", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -439,12 +558,13 @@ def page_hub(d, sections, faq_html=""):
     for n, s in enumerate(sections, 1):
         intro = f'<div class="intro">{s["intro"]}</div>' if s.get("intro") else ""
         blocs += (f'<section class="rubrique" id="r{n}"><h2><span class="num">{n:02d}</span>{e(s["titre"])}</h2>{intro}'
-                  f'{cartes(s.get("docs", []), "theme")}</section>')
+                  f'{cartes_limitees(s.get("docs", []), "theme", 4)}</section>')
     bande = ('<section class="bande-zones"><h2>Selon votre zone</h2><p>Les règles varient d\'un pays à l\'autre : '
              'retrouvez ce thème dans votre zone.</p><ul>'
              + "".join(f'<li><a href="/{z["slug"]}/#{e(t)}">{e(z["libelle"])}</a></li>' for z in ZONES) + "</ul></section>")
     faq = f'<section class="faq-theme"><h2>Questions fréquentes</h2>{faq_html}</section>' if faq_html else ""
-    corps = (f'{_entete(d, t)}<div class="conteneur hub t-{t or "neutre"}"><div class="prose intro-hub">{d.get("corps_html", "")}</div>'
+    ph = photo("hub-" + {"epargne-investissement": "epargne", "protection-prevoyance": "protection", "assurances-rapatriement": "assurances", "transmission-succession": "transmission", "fiscalite-residence": "fiscalite"}.get(t, ""))
+    corps = (f'{_entete(d, t)}<div class="conteneur">{ph}</div><div class="conteneur hub t-{t or "neutre"}"><div class="prose intro-hub">{d.get("corps_html", "")}</div>'
              f'{blocs}{bande}{faq}{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, f"page-hub t-{t or 'neutre'}", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -453,9 +573,9 @@ def page_zones(d, zones_docs):
     cartes_z = "".join(
         f'<li><a href="/{z["slug"]}/"><strong>{e(z["libelle"])}</strong>'
         f'<span>{e((zones_docs.get(z["slug"]) or {}).get("desc", ""))}</span></a></li>' for z in ZONES)
-    corps = (f'{_entete(d)}<div class="conteneur"><div class="zones-index"><figure class="carte-wrap">{carte_zones()}'
+    corps = (f'{_entete(d)}<div class="conteneur"><div class="zones-index"><figure class="carte-wrap">{_CARTE.carte_interactive()}'
              f'<figcaption>Carte simplifiée : six zones, aucune n\'est placée avant les autres.</figcaption></figure>'
-             f'<ul class="liste-zones">{cartes_z}</ul></div>'
+             f'</div>'
              f'<div class="prose">{d.get("corps_html", "")}</div>{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-zones", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -467,10 +587,13 @@ def page_zone(d, par_theme, pays_docs):
         docs = par_theme.get(t["slug"]) or []
         rubriques += (f'<section class="rubrique t-{t["slug"]}" id="{t["slug"]}"><h2><span class="picto-s">{picto(t["slug"])}</span>'
                       f'{e(t["libelle"])}</h2>'
-                      + (cartes(docs, "zone") if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
+                      + (cartes(docs[:3], "zone") + (f'<p class="tout-voir"><a href="/{t["slug"]}/">Tout voir</a></p>' if len(docs) > 3 else "")
+                         if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
                          f'Voir le <a href="/{t["slug"]}/">thème général</a>.</p>') + "</section>")
     pays = f'<section class="rubrique" id="pays"><h2>Guides pays</h2>{cartes(pays_docs, "zone")}</section>' if pays_docs else ""
-    corps = (f'{_entete(d)}<div class="conteneur"><div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
+    if z == "amerique-latine":
+        pays += bloc_videos_colombie(VIDEOS_ZONE_COLOMBIE, "Sur place, en Colombie")
+    corps = (f'{_entete(d)}<div class="conteneur">{(photo_colombie("zone") if z == "amerique-latine" else "") or photo("zone-" + z)}<div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
              f'<figure class="carte-wrap petite">{carte_zones(z)}</figure></div>{pays}{rubriques}{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-zone", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -484,10 +607,8 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
             f'<p class="chapo">{e(d.get("desc", ""))}</p>'
             f'<p><a class="bouton" href="/contact/#rendez-vous">Réserver un appel de 30 minutes</a> '
             f'<a class="lien-sec" href="/accompagnement/">Voir comment nous travaillons</a></p></div>'
-            f'<p class="annot" aria-hidden="true">six zones,<br>cinq thèmes,<br>un seul interlocuteur</p></div></section>')
-    ou = ('<section class="conteneur bloc"><h2>Où en êtes-vous ?</h2><ul class="parcours">'
-          + "".join(f'<li><a href="{e(u)}"><span class="n">{i}</span><strong>{e(t)}</strong><span>{e(p)}</span></a></li>'
-                    for i, (t, p, u) in enumerate(parcours, 1)) + "</ul></section>")
+            f'</div></section>')
+    ou = _SITUATION.situation_selecteur()
     intro = f'<section class="conteneur bloc"><div class="prose">{d["corps_html"]}</div></section>' if d.get("corps_html") else ""
     th = ""
     for t in THEMES:
@@ -501,7 +622,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
     lz = "".join(f'<li><a href="/{z["slug"]}/"><strong>{e(z["libelle"])}</strong></a></li>' for z in ZONES)
     zones = ('<section class="bloc fond-2"><div class="conteneur zones-index"><div><h2>Six zones, à égalité</h2>'
              "<p>Les règles changent d'un pays à l'autre, la méthode non. Choisissez votre zone.</p>"
-             f'<ul class="liste-zones">{lz}</ul></div><figure class="carte-wrap">{carte_zones()}</figure></div></section>')
+             f'<ul class="liste-zones">{lz}</ul></div><figure class="carte-wrap">{_CARTE.carte_interactive()}</figure></div></section>')
     etapes = [("Appel de 30 minutes", "Vous exposez votre situation. Nous disons si, et comment, nous pouvons aider."),
               ("Bilan", "Vos contrats, vos garanties et vos impôts, pays par pays, sur une page."),
               ("Plan d'action écrit", "Chaque action a une date, un responsable et un coût."),
@@ -510,7 +631,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
              f'{bloc_frise([(t, f"<p>{e(c)}</p>") for t, c in etapes])}'
              f'<p><a class="lien-sec" href="/accompagnement/">Détail de l\'offre et tarifs</a></p></section>')
     prio = (f'<section class="conteneur bloc"><h2>À lire en premier</h2>{cartes(prioritaires[:6], "accueil")}</section>' if prioritaires else "")
-    corps = hero + ou + intro + themes + zones + frise + prio + f'<div class="conteneur">{bloc_cta()}</div>'
+    corps = hero + ou + intro + zones + f'<div class="conteneur">{bloc_cta()}</div>'
     ld = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": CONFIG["nom"],
           "description": d.get("desc", ""), "url": CONFIG["site_url"] + "/", "knowsLanguage": "fr"}
     return gabarit(d["titre"], d.get("desc", ""), "/", corps, "page-accueil", ld, None, d.get("noindex"))

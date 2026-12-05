@@ -3,15 +3,15 @@
 <desc id="tv4-d">Arbre de décision : si le défunt ou le donateur est domicilié fiscalement en France, tous les biens sont visés ; sinon, la France taxe tous les biens reçus par un héritier ou donataire domicilié en France depuis au moins six des dix dernières années, et seulement les biens situés en France dans les autres cas. Un autre pays peut aussi taxer, et une convention peut intervenir.</desc>
 <style>
 .tv4{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.tv4 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.tv4 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv4 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.tv4 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
-.tv4 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.tv4 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.tv4 .b{font-weight:600;fill:var(--encre,#0A1628)}
-.tv4 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.tv4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.tv4 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.tv4 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .neutre{fill:var(--papier-2,#E3E3E3);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .alerte{fill:var(--clair,#F7F7F7);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linejoin:round}
+.tv4 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv4 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.tv4 .b{font-weight:600;fill:var(--royal,#1F2470)}
+.tv4 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.tv4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
 </style>
 <rect class="fond" x="2" y="2" width="716" height="452" rx="4"/>
 <text class="t b" x="24" y="36" style="font-size:18px">La France taxe-t-elle ? Arbre de décision (article 750 ter du CGI)</text>

@@ -3,21 +3,21 @@
 <desc id="pp4-d">Arbre de décision : tant que vous décidez, une procuration permet à un mandataire d'agir sur votre demande. Si vous ne pouvez plus décider, un mandat de protection future signé à l'avance désigne la personne qui agit ; sans mandat, le juge des tutelles ouvre une mesure judiciaire.</desc>
 <style>
 .pp4{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.pp4 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.pp4 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp4 .vide{fill:url(#pp4h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
-.pp4 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp4 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp4 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp4 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.pp4 .b{font-weight:700;fill:var(--encre,#0A1628)}
-.pp4 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.pp4 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
-.pp4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
-.pp4 .pt{fill:var(--encre,#0A1628)}
-.pp4 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+.pp4 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.pp4 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp4 .vide{fill:url(#pp4h);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp4 .neutre{fill:var(--blanc,#FFFFFF);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp4 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp4 .ac{fill:none;stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp4 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.pp4 .b{font-weight:700;fill:var(--royal,#1F2470)}
+.pp4 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.pp4 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--bleu,#3338A0)}
+.pp4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
+.pp4 .pt{fill:var(--royal,#1F2470)}
+.pp4 .po{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75}
 </style>
-<defs><pattern id="pp4h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<defs><pattern id="pp4h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#3338A0" stroke-width="1" opacity=".45"/></pattern></defs>
 <rect class="fond" x="2" y="2" width="716" height="406" rx="4"/>
 <path class="neutre" d="M241.1 20.8Q360.0 20.7 479.9 19.1Q480.8 45.0 479.5 70.8Q360.0 71.3 239.7 69.7Q241.3 45.0 240.6 19.1Z"/>
 <text class="t b" x="360" y="50" text-anchor="middle">Quelqu'un doit agir pour vous</text>

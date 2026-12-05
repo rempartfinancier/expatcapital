@@ -1,5 +1,5 @@
 ---
-title: Six zones, un seul interlocuteur : la carte des zones
+title: Six zones, un interlocuteur unique par zone : la carte
 description: Europe, Amérique latine, Amérique du Nord, Afrique, Asie-Pacifique, Moyen-Orient : six zones présentées de la même façon, avec leurs guides pays.
 url: /zones/
 type: page

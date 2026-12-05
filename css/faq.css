@@ -1,0 +1,11 @@
+/* Lot D : accordéons FAQ, charte bleu nuit / jaune. Titres Archivo Black, pas d'animation. */
+.faq{margin:1.5rem 0;border-top:2px solid var(--royal)}
+.faq .qr{border-bottom:1px solid var(--bord)}
+.faq .qr>summary{display:flex;align-items:center;gap:1rem;min-height:56px;padding:.5rem 0;font:400 1.05rem/1.35 var(--titre);color:var(--royal)}
+.faq .qr>summary::after{content:"+";margin-left:auto;flex:none;width:2rem;height:2rem;display:grid;place-items:center;border-radius:50%;background:var(--jaune);color:var(--brun);font:700 1.25rem var(--sans)}
+.faq .qr[open]>summary::after{content:"\2212"}
+.faq .qr>summary:focus-visible{outline:3px solid var(--encre);outline-offset:2px}
+.faq .qr:target>summary{background:var(--clair)}
+.faq-outil{margin:0 0 .75rem;text-align:right}
+.faq-tout{min-height:44px;padding:0 1rem;border:1.5px solid var(--bleu);border-radius:var(--r);background:var(--blanc);color:var(--bleu);font:600 .95rem var(--sans);cursor:pointer}
+.faq-tout:focus-visible{outline:3px solid var(--encre);outline-offset:2px}

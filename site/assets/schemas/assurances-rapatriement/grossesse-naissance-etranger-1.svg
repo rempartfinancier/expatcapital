@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="gne-t gne-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="gne-t gne-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--royal,#1F2470)">
 <title id="gne-t">Frise : de la souscription à la naissance, cinq repères pour la maternité à l'étranger</title>
 <desc id="gne-d">Cinq étapes dans l'ordre : lire le délai d'attente avant de souscrire, prévenir l'assureur à la grossesse, suivre les remboursements, déclarer la naissance, puis transcrire l'acte et couvrir l'enfant.</desc>
-<path d="M24 171 C150 165 260 175 380 170 S600 166 692 171" stroke="var(--bleu)"/>
-<path d="M684 164 L694 171 L684 178" stroke="var(--bleu)"/>
-<circle cx="70" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="67" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">1</text>
+<path d="M24 171 C150 165 260 175 380 170 S600 166 692 171" stroke="var(--bleu,#3338A0)"/>
+<path d="M684 164 L694 171 L684 178" stroke="var(--bleu,#3338A0)"/>
+<circle cx="70" cy="170" r="9" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="67" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--royal,#1F2470)" text-anchor="middle" style="display:none">1</text>
 <path d="M70 161 C73 140 67 125 70 110" stroke="var(--bleu-2)"/>
-<text x="70" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Avant de souscrire</text>
-<text x="70" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Lire le délai d'attente</text>
-<text x="70" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">et la définition maternité</text>
-<circle cx="215" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="212" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">2</text>
+<text x="70" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--royal,#1F2470)">Avant de souscrire</text>
+<text x="70" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Lire le délai d'attente</text>
+<text x="70" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">et la définition maternité</text>
+<circle cx="215" cy="170" r="9" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="212" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--royal,#1F2470)" text-anchor="middle" style="display:none">2</text>
 <path d="M215 179 C212 200 218 215 215 230" stroke="var(--bleu-2)"/>
-<text x="215" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Grossesse connue</text>
-<text x="215" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Prévenir l'assureur si exigé</text>
-<text x="215" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Demander l'accord préalable</text>
-<circle cx="360" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="357" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">3</text>
+<text x="215" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--royal,#1F2470)">Grossesse connue</text>
+<text x="215" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Prévenir l'assureur si exigé</text>
+<text x="215" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Demander l'accord préalable</text>
+<circle cx="360" cy="170" r="9" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="357" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--royal,#1F2470)" text-anchor="middle" style="display:none">3</text>
 <path d="M360 161 C363 140 357 125 360 110" stroke="var(--bleu-2)"/>
-<text x="360" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Pendant le suivi</text>
-<text x="360" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Garder factures et comptes</text>
-<text x="360" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">rendus, vérifier la clinique</text>
-<circle cx="505" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="502" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">4</text>
+<text x="360" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--royal,#1F2470)">Pendant le suivi</text>
+<text x="360" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Garder factures et comptes</text>
+<text x="360" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">rendus, vérifier la clinique</text>
+<circle cx="505" cy="170" r="9" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="502" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--royal,#1F2470)" text-anchor="middle" style="display:none">4</text>
 <path d="M505 179 C502 200 508 215 505 230" stroke="var(--bleu-2)"/>
-<text x="505" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Naissance</text>
-<text x="505" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Déclarer l'enfant à l'assureur</text>
-<text x="505" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">dans le délai du contrat</text>
-<circle cx="650" cy="170" r="9" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
-<text x="647" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--encre)" text-anchor="middle" style="display:none">5</text>
+<text x="505" y="254" text-anchor="middle" font-weight="700" stroke="none" fill="var(--royal,#1F2470)">Naissance</text>
+<text x="505" y="274" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Déclarer l'enfant à l'assureur</text>
+<text x="505" y="292" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">dans le délai du contrat</text>
+<circle cx="650" cy="170" r="9" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="647" y="175" font-size="13" font-weight="700" stroke="none" fill="var(--royal,#1F2470)" text-anchor="middle" style="display:none">5</text>
 <path d="M650 161 C653 140 647 125 650 110" stroke="var(--bleu-2)"/>
-<text x="650" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--encre)">Après la naissance</text>
-<text x="650" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">Acte local, transcription,</text>
-<text x="650" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">couverture de l'enfant</text>
+<text x="650" y="90" text-anchor="middle" font-weight="700" stroke="none" fill="var(--royal,#1F2470)">Après la naissance</text>
+<text x="650" y="110" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">Acte local, transcription,</text>
+<text x="650" y="128" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">couverture de l'enfant</text>
 </svg>

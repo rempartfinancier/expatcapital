@@ -194,7 +194,7 @@ Le registre consulaire comptait 11 498 inscrits au 31 décembre 2025, d'après l
 
 **La prochaine étape.** Faites d'abord l'inventaire de vos comptes, contrats et assurances avec le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/). Ensuite, mettez vos couvertures en regard avec [comparer des devis d'assurance expatrié](/assurances-rapatriement/comparer-devis-assurance-expatrie/).
 
-**Où nous intervenons.** Expat Capital accompagne les expatriés, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Sur l'épargne locale, lisez aussi [CPF, MPF et épargne retraite locale](/asie-pacifique/singapour/cpf-mpf-epargne-retraite-locale/). Les autres pays de la zone sont réunis sur la page [Asie-Pacifique](/asie-pacifique/).
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="pt-fiscalite-residence-t pt-fiscalite-residence-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<title id="pt-fiscalite-residence-t">Fiscalité et résidence</title>
-<desc id="pt-fiscalite-residence-d">Une maison surmontée d'une étiquette de pourcentage : la résidence fiscale qui détermine où et comment on est imposé.</desc>
-<path d="M8 32L30 13l22 19"/><path d="M14 27v27h32V27" fill="#DCEFF9"/><path d="M26 54V42h10v12"/><circle cx="48" cy="15" r="9" fill="#F4E1DA" stroke="#A8402A"/><path d="M44 19l8-8" stroke="#A8402A"/><circle cx="44.500" cy="12.500" r="1.600" stroke="#A8402A"/><circle cx="51.500" cy="18.500" r="1.600" stroke="#A8402A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>Fiscalité et résidence</title>
+<desc>Une maison surmontée d'une étiquette de pourcentage : la résidence fiscale qui détermine où et comment on est imposé.</desc>
+<path d="M8 32L30 13l22 19"/><path d="M14 27v27h32V27" fill="#F7F7F7"/><path d="M26 54V42h10v12"/><circle cx="48" cy="15" r="9" fill="#F7F7F7" stroke="#3338A0"/><path d="M44 19l8-8" stroke="#3338A0"/><circle cx="44.500" cy="12.500" r="1.600" stroke="#3338A0"/><circle cx="51.500" cy="18.500" r="1.600" stroke="#3338A0"/>
 </svg>
