@@ -546,6 +546,122 @@ def page_simple(d):
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-simple", _ld(d), d.get("fil"), d.get("noindex"))
 
 
+CARTE_LANDING = (
+    '<div class="carte-panneau"><svg viewBox="0 0 560 440" role="img" aria-label="Carte stylisée du monde : un trait pointillé d\'avion part de Paris, '
+    'avec un tampon « Plan écrit, validé avec vous » et une pastille « 30 minutes en visio »">'
+    '<rect width="560" height="440" rx="20" fill="#BFD8FB"/>'
+    '<g fill="#fff"><path d="M60 120C60 70 150 50 195 80 215 120 150 190 115 215 80 200 60 160 60 120Z"/>'
+    '<ellipse cx="300" cy="105" rx="42" ry="30"/><ellipse cx="420" cy="115" rx="105" ry="55"/>'
+    '<path d="M285 180C320 165 355 180 345 230 335 290 310 320 290 300 270 270 265 200 285 180Z"/>'
+    '<path d="M120 270C150 255 185 280 175 330 165 375 140 390 120 370 105 340 100 290 120 270Z"/>'
+    '<ellipse cx="470" cy="300" rx="40" ry="26"/></g>'
+    '<path d="M130 215C170 120 260 80 330 98 380 98 420 112 440 125" fill="none" stroke="#FF5B3A" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>'
+    '<g fill="#1F4FD8"><circle cx="122" cy="120" r="6"/><circle cx="315" cy="215" r="6"/><circle cx="148" cy="315" r="6"/><circle cx="395" cy="170" r="6"/><circle cx="478" cy="296" r="6"/></g>'
+    '<circle cx="300" cy="100" r="14" fill="none" stroke="#1F4FD8" stroke-width="3"/><circle cx="300" cy="100" r="5" fill="#1F4FD8"/>'
+    '<text x="300" y="62" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="17" fill="#0F1B3D">Paris</text>'
+    '<path d="M322 97l26 4-26 5 3-5z M338 101l-8-14 5 0 9 13z M338 101l-8 14 5 0 9-13z" fill="#0F1B3D"/>'
+    '<g transform="rotate(-10 440 360)"><rect x="370" y="330" width="150" height="62" rx="8" fill="#fff" fill-opacity=".6" stroke="#FF5B3A" stroke-width="3"/>'
+    '<text x="445" y="356" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="20" fill="#FF5B3A">PLAN ÉCRIT</text>'
+    '<text x="445" y="378" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="13" fill="#FF5B3A">validé avec vous</text></g>'
+    '<circle cx="85" cy="370" r="44" fill="#fff" stroke="#1F4FD8" stroke-width="3"/>'
+    '<text x="85" y="372" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#1F4FD8">30 min</text>'
+    '<text x="85" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="13" fill="#1F4FD8">en visio</text>'
+    '</svg></div>')
+
+
+def page_landing(d):
+    """Page de campagne /diagnostic-colombie/ : noindex, sans en-tête ni pied de site, sans script. CSS dédié assets/landing.css."""
+    v = f"?v={CONFIG['version']}" if CONFIG["version"] else ""
+    titre = d.get("meta", {}).get("h1") or d["titre"]
+    intro, _, reste = d.get("corps_html", "").partition("<h2")
+    reste = "<h2" + reste if reste else ""
+    bouton = ('<p class="action"><a class="bouton" href="/contact/#rendez-vous">Réserver mon diagnostic de 30 minutes</a></p>'
+              '<p class="sous-bouton">En visio ou par téléphone.</p>')
+
+    def img(src, alt, w, h, cls, eager=False):
+        lazy = "" if eager else 'loading="lazy" '
+        return (f'<img class="{cls}" src="/assets/{src}" alt="{e(alt)}" width="{w}" height="{h}" '
+                f'{lazy}decoding="async">')
+
+    def photo_l(cle, cls, eager=False):
+        n, alt, w, h = PHOTOS_COLOMBIE[cle]
+        return (f'<figure class="{cls}">{img("photos/colombie/" + n + ".jpg", alt, w, h, "ph", eager)}'
+                f'<figcaption>{e(LEGENDE_COLOMBIE)}</figcaption></figure>')
+
+    def dessin(nom, alt, w, h, cls="dessin"):
+        return f'<div class="planche">{img("illustrations/" + nom + ".svg", alt, w, h, cls)}</div>'
+
+    morceaux = reste.split("<h2")[1:]
+    # section 1 : un grand dessin par sujet (démarches, assurances, patrimoine)
+    dessins = [
+        ("s1", "Schéma en quatre étapes sur la fiscalité et la résidence : résidence, revenus, convention, déclaration", 720, 220),
+        ("s3", "Schéma sur les assurances et le rapatriement : santé, assistance et protection à l'étranger", 720, 220),
+        ("s2", "Schéma sur l'épargne et l'investissement : l'organisation du patrimoine", 720, 220),
+    ]
+    parts = morceaux[0].split("<h3>")
+    morceaux[0] = parts[0] + '<div class="trois">' + "".join(
+        f'<div class="bloc">{dessin(*d_)}<h3>{p_}</div>' for d_, p_ in zip(dessins, parts[1:])) + "</div>"
+    # section 2 : photo pleine largeur puis les deux listes
+    h2_fin = morceaux[1].index("</h2>") + 5
+    morceaux[1] = morceaux[1][:h2_fin] + photo_l("quartiers", "photo-large") + '<div class="listes">' + "".join(f'<div class="liste"><h3>{x}</div>' for x in morceaux[1][h2_fin:].split("<h3>")[1:]) + "</div>"
+    # section 3 : schéma des trois temps, puis photo
+    h2_fin = morceaux[2].index("</h2>") + 5
+    morceaux[2] = (morceaux[2][:h2_fin]
+                   + dessin("s9", "Schéma des trois temps : appel de 30 minutes, plan écrit avec les coûts estimés, mise en œuvre si vous le décidez", 720, 160, "dessin large")
+                   + morceaux[2][h2_fin:] + photo_l("cafe", "photo-large"))
+    # section 4 : boussole
+    h2_fin = morceaux[3].index("</h2>") + 5
+    morceaux[3] = (morceaux[3][:h2_fin]
+                   + '<div class="faq-tete">' + dessin("s14", "Illustration d'une boussole, pour s'orienter avant le départ", 320, 240) + "</div>"
+                   + morceaux[3][h2_fin:])
+    classes = [("s-blanc", "sujets"), ("s-blanc", "pour-qui"), ("s-blanc", "parcours"), ("s-blanc", "questions")]
+    sections = "".join(f'<section class="{c}" id="{i}"><div class="colonne"><h2{m}</div></section>' for (c, i), m in zip(classes, morceaux))
+    pastilles = ('<div class="choix"><p class="choix-titre">Où en êtes-vous ?</p><div class="pastilles">'
+                 '<a class="pastille actif" href="#sujets" aria-current="true">Je prépare mon départ</a>'
+                 '<a class="pastille" href="#pour-qui">Je suis déjà installé</a>'
+                 '<a class="pastille" href="#parcours">Je veux savoir comment ça se passe</a></div></div>')
+    carte = CARTE_LANDING
+    video = ('<figure class="video"><video controls preload="none" playsinline poster="/assets/video/colombie/escalier-vue-nuit.jpg" '
+             'width="576" height="1024" aria-label="Vue de nuit depuis un escalier couvert, en Colombie">'
+             '<source src="/assets/video/colombie/escalier-vue-nuit.mp4" type="video/mp4">Votre navigateur ne lit pas cette vidéo.</video>'
+             '<figcaption>Une rue éclairée et une statue sur les hauteurs, de nuit. Vidéo sans son, lancée au clic. '
+             + e(LEGENDE_COLOMBIE.replace("Photo", "Prise de vue")) + '.</figcaption></figure>')
+    mentions = (
+        '<div class="mentions"><p>' + e(CONFIG["nom"]) + ', cabinet de conseil en gestion de patrimoine. '
+        'Numéro ORIAS : [numéro ORIAS d\'Expat Capital : à fournir]. Statut de Hugo : [statut de Hugo : à fournir].</p>'
+        '<p>' + e(CONFIG["nom"]) + ' est rémunéré par [honoraires / commissions : à préciser].</p>'
+        '<p>Médiateur : [médiateur : à fournir]. Cette page est informative et ne constitue pas un conseil personnalisé : toute décision '
+        'est prise après examen de votre cas.</p>'
+        '<p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a></p></div>')
+    return f"""<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(d["titre"])}</title>
+<meta name="description" content="{e(d.get("desc", ""))}">
+<link rel="canonical" href="{e(CONFIG["site_url"] + d["url"])}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#DCEBFD">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/landing.css{v}">
+</head>
+<body class="landing">
+<main id="contenu">
+<div class="hero"><div class="colonne duo-hero"><div class="texte-hero"><p class="marque"><span class="point"></span>{e(CONFIG["nom"])}</p><h1>{e(titre)}</h1>
+{intro}{bouton.replace("</p><p class=", '</p><p class="secondaire"><a class="bouton contour" href="#parcours">Voir comment ça se passe</a></p><p class=', 1)}</div>{carte}</div></div>
+{photo_l("zone", "photo-tete", True)}
+<section class="s-blanc choix-bloc"><div class="colonne">{pastilles}</div></section>
+{sections}
+<section class="s-blanc video-bloc"><div class="colonne"><h2>Un aperçu sur place</h2>{video}</div></section>
+<section class="s-final final"><div class="colonne"><h2 id="reserver">Réserver votre diagnostic</h2>{dessin("s13", "Planisphère et carnet de voyage ouvert, pour préparer un départ à l'étranger", 560, 360, "dessin carte")}{bouton}</div></section>
+</main>
+<div class="s-blanc"><div class="colonne">{mentions}</div></div>
+</body>
+</html>
+"""
+
+
 def page_contact(d):
     corps = (f'{_entete(d)}<div class="conteneur"><div class="article"><div class="marge"></div><div class="texte">'
              f'<div class="prose">{d.get("corps_html", "")}</div>{bloc_rendez_vous()}</div></div></div>')

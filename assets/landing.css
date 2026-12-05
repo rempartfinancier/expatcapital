@@ -1,0 +1,76 @@
+/* Page de campagne /diagnostic-colombie/ : une famille système, trois tailles (titre, texte, note). Aucune police téléchargée. */
+:root{--ciel:#DCEBFD;--nuit:#0F1B3D;--bleu:#1F4FD8;--corail:#FF5B3A;--jaune:#FCC61D;--brun:#3A2C02;--blanc:#fff;--doux:#47506B;--filet:#D5DEEE;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--t-titre:clamp(1.9rem,5vw,2.5rem);--t-texte:1.0625rem;--t-note:.875rem;--haut:52px;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+body.landing{margin:0;background:var(--blanc);color:var(--nuit);font:400 var(--t-texte)/1.65 var(--sans);-webkit-text-size-adjust:100%}
+.landing h1,.landing h2,.landing h3{font-family:var(--sans);font-weight:700;color:var(--nuit);line-height:1.15;letter-spacing:-.02em;margin:0 0 .6em}
+.landing h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+.landing h2{font-size:var(--t-titre)}
+.landing h2::before{content:"";display:block;width:40px;height:3px;background:var(--bleu);margin-bottom:1rem}
+.landing h3{font-size:var(--t-texte);font-weight:700;letter-spacing:0;line-height:1.35}
+.landing p{margin:0 0 1em}
+.landing a{color:var(--bleu);text-underline-offset:.2em}
+.landing :focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+.colonne{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+.landing section{padding:4.5rem 0;border-top:1px solid var(--filet)}
+.s-blanc{background:var(--blanc)}
+.s-final{background:var(--bleu);color:#fff;border-top:0!important}
+.s-final h2{color:#fff}
+.s-final h2::before{background:var(--jaune)}
+.landing figure{margin:0}
+.landing figcaption{font-size:var(--t-note);line-height:1.4;color:var(--doux);padding-top:.5rem}
+.ph,.dessin{display:block;max-width:100%;height:auto}
+.hero{background:var(--ciel);padding:3rem 0 4rem}
+.duo-hero{display:grid;gap:2.5rem;align-items:center}
+.marque{display:inline-flex;align-items:center;gap:.6rem;background:#fff;border-radius:999px;padding:.4rem 1rem;font-weight:700;font-size:var(--t-note);margin:0 0 1.5rem}
+.point{width:8px;height:8px;border-radius:50%;background:var(--bleu)}
+.texte-hero>p:not(.marque):not(.action):not(.secondaire):not(.sous-bouton){max-width:60ch;color:var(--doux)}
+.action,.secondaire{margin:1.5rem 0 0}
+.secondaire{margin-top:.75rem}
+.bouton,.pastille{display:inline-flex;align-items:center;justify-content:center;min-height:var(--haut);padding:0 1.6rem;border-radius:999px;font:700 var(--t-texte)/1.2 var(--sans);text-decoration:none}
+.bouton{background:var(--jaune);color:var(--brun)!important;border:2px solid var(--jaune)}
+.bouton:hover{background:var(--bleu);border-color:var(--bleu);color:#fff!important}
+.bouton.contour{background:transparent;color:var(--nuit)!important;border-color:var(--nuit)}
+.bouton.contour:hover{background:var(--nuit);border-color:var(--nuit);color:#fff!important}
+.sous-bouton{font-size:var(--t-note);color:var(--doux);margin-top:.75rem}
+.s-final .sous-bouton{color:#fff}
+.s-final .bouton{border-color:#fff}
+.s-final .bouton:hover{background:var(--nuit);border-color:#fff}
+.carte-panneau svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:16px}
+.photo-tete .ph{width:100%;height:min(40vh,380px);object-fit:cover}
+.photo-tete figcaption{max-width:1040px;margin:0 auto;padding:.5rem 20px 0}
+.choix-bloc{padding:3rem 0!important;border-top:0!important}
+.choix-titre{font-weight:700;font-size:var(--t-titre);letter-spacing:-.02em;line-height:1.15;margin:0 0 1.25rem}
+.pastilles{display:flex;flex-wrap:wrap;gap:.75rem}
+.pastille{border:2px solid var(--filet);background:#fff;color:var(--nuit)!important;font-weight:600}
+.pastille.actif{background:var(--bleu);border-color:var(--bleu);color:#fff!important}
+.pastille:hover{border-color:var(--bleu)}
+.landing ul,.landing ol{padding-left:1.25em;margin:0 0 1em}
+.landing li{margin-bottom:.5em}
+.planche{background:#fff;border:1px solid var(--filet);border-radius:12px;padding:.75rem;max-width:280px}
+.planche .dessin{width:100%}
+.trois{display:grid;gap:1.25rem;margin-top:2rem}
+.bloc,.liste{background:#fff;border:1px solid var(--filet);border-radius:20px;padding:1.5rem}
+.bloc .planche{margin-bottom:1rem}
+.photo-large{margin:1.5rem 0 2rem}
+.photo-large .ph{width:100%;height:min(36vh,340px);object-fit:cover;border-radius:20px}
+.listes{display:grid;gap:1.25rem}
+.liste h3{margin-top:0}
+.dessin.large{margin:0 auto}
+.s-blanc .planche{margin:1rem 0 1.5rem}
+.bloc .planche{margin:0 0 1rem}
+.s-blanc h3{margin-top:1.25rem}
+.bloc h3,.liste h3{margin-top:0}
+.video video{width:100%;max-width:300px;height:auto;background:#000;border-radius:20px}
+.final .planche{max-width:300px;margin:1rem 0 1.5rem}
+.mentions{font-size:var(--t-note);line-height:1.55;color:var(--doux);padding:2rem 0 3rem;border-top:1px solid var(--filet)}
+.mentions p{margin:0 0 .6em}
+@media (min-width:860px){
+.duo-hero{grid-template-columns:55fr 40fr;gap:5%}
+.trois{grid-template-columns:1fr;gap:1.25rem}
+.bloc{display:grid;grid-template-columns:260px 1fr;column-gap:2rem;align-items:start}
+.bloc .planche{grid-column:1;grid-row:1/span 12;margin:0}
+.bloc>*:not(.planche){grid-column:2}
+.listes{grid-template-columns:1fr 1fr}
+.landing section{padding:5.5rem 0}
+}
