@@ -45,6 +45,8 @@ hr{border:0;height:8px;margin:2.5rem 0;background:url("data:image/svg+xml,%3Csvg
 .bouton.petit{min-height:44px;padding:.5rem 1rem;font-size:.9rem}
 .lien-sec{display:inline-flex;align-items:center;min-height:44px;margin-right:.75rem;font:600 1rem var(--sans)}
 .bouton+.lien-sec{margin-left:.25rem}
+p:has(> .bouton){display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.75rem 1.25rem}
+.bouton+.lien-sec{margin-left:0}
 
 /* ---------- en-tête ---------- */
 .haut{position:relative;background:var(--papier);border-top:4px solid var(--encre);z-index:20}
