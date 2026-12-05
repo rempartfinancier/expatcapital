@@ -346,7 +346,7 @@ def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None)
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}">
-<meta name="theme-color" content="#F6F3EC">
+<meta name="theme-color" content="#F7F7F7">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css{v}">
 {bloc_ld}</head>
