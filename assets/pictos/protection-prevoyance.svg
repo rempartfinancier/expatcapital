@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="pt-protection-prevoyance-t pt-protection-prevoyance-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<title id="pt-protection-prevoyance-t">Protection et prévoyance</title>
-<desc id="pt-protection-prevoyance-d">Un parapluie ouvert au-dessus d'un petit trait de pluie : la protection qui couvre avant que l'orage n'arrive.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<title>Protection et prévoyance</title>
+<desc>Un parapluie ouvert au-dessus d'un petit trait de pluie : la protection qui couvre avant que l'orage n'arrive.</desc>
 <path d="M8 34C8 21 18 12 32 12s24 9 24 22c-4-4-8-4-11.2 0-3.200-4-8.800-4-12.800 0-4-4-9.600-4-12.800 0C16 30 12 30 8 34Z" fill="#F7F7F7"/><path d="M32 12V7"/><path d="M32 34v16a6 6 0 0 1-12 0"/><path d="M50 44l-2 5M56 40l-2 5M44 50l-2 5" stroke="#3338A0"/>
 </svg>
