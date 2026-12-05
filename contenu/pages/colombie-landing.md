@@ -8,7 +8,7 @@ h1: Vous partez vivre en Colombie ? Faites le point en 30 minutes : démarches, 
 zones: toutes
 ---
 
-Hugo vit en Colombie. Il est votre premier interlocuteur si vous êtes Français et que vous voulez savoir par où commencer : démarches, assurances, prévoyance et patrimoine. Pour la partie patrimoniale, il travaille avec un cabinet de gestion de patrimoine spécialisé dans l'expatriation et l'Amérique latine. Dans cette page, « nous » désigne Hugo et ce cabinet.
+Hugo vit en Colombie. Hugo vous accompagne sur les démarches d'installation et les assurances, si vous êtes Français et que vous voulez savoir par où commencer. Pour la partie patrimoniale, il travaille avec un cabinet de gestion de patrimoine spécialisé dans l'expatriation et l'Amérique latine. Dans cette page, « nous » désigne Hugo et ce cabinet.
 
 ## Trois sujets à traiter avant le départ
 

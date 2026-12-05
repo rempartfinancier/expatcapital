@@ -603,7 +603,7 @@ def page_landing(d):
         f'<div class="bloc">{dessin(*d_)}<h3>{p_}</div>' for d_, p_ in zip(dessins, parts[1:])) + "</div>"
     # section 2 : photo pleine largeur puis les deux listes
     h2_fin = morceaux[1].index("</h2>") + 5
-    morceaux[1] = morceaux[1][:h2_fin] + photo_l("quartiers", "photo-large") + '<div class="listes">' + morceaux[1][h2_fin:] + "</div>"
+    morceaux[1] = morceaux[1][:h2_fin] + photo_l("quartiers", "photo-large") + '<div class="listes">' + "".join(f'<div class="liste"><h3>{x}</div>' for x in morceaux[1][h2_fin:].split("<h3>")[1:]) + "</div>"
     # section 3 : schéma des trois temps, puis photo
     h2_fin = morceaux[2].index("</h2>") + 5
     morceaux[2] = (morceaux[2][:h2_fin]
@@ -614,7 +614,7 @@ def page_landing(d):
     morceaux[3] = (morceaux[3][:h2_fin]
                    + '<div class="faq-tete">' + dessin("s14", "Illustration d'une boussole, pour s'orienter avant le départ", 320, 240) + "</div>"
                    + morceaux[3][h2_fin:])
-    classes = [("s-blanc", "sujets"), ("s-bleu", "pour-qui"), ("s-blanc", "parcours"), ("s-bleu", "questions")]
+    classes = [("s-blanc", "sujets"), ("s-blanc", "pour-qui"), ("s-blanc", "parcours"), ("s-blanc", "questions")]
     sections = "".join(f'<section class="{c}" id="{i}"><div class="colonne"><h2{m}</div></section>' for (c, i), m in zip(classes, morceaux))
     pastilles = ('<div class="choix"><p class="choix-titre">Où en êtes-vous ?</p><div class="pastilles">'
                  '<a class="pastille actif" href="#sujets" aria-current="true">Je prépare mon départ</a>'
