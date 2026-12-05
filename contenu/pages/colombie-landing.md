@@ -62,11 +62,11 @@ Avec Expat Capital, nous regardons l'ensemble selon vos besoins : épargne, retr
 
 ### Combien cela coûte-t-il ?
 
-Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission. Frais du diagnostic : [frais du diagnostic : à fournir].
+Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission.
 
 ### Qui est Hugo, et quel est son statut ?
 
-Hugo intervient pour Expat Capital, cabinet de conseil en gestion de patrimoine réglementé en France. Son statut : [statut de Hugo : à fournir]. Numéro ORIAS : [numéro ORIAS d'Expat Capital : à fournir]. Expat Capital est rémunéré par [honoraires / commissions : à préciser].
+Hugo intervient pour Expat Capital, cabinet de conseil en gestion de patrimoine réglementé en France. La rémunération d'Expat Capital, honoraires, commissions ou les deux, vous est indiquée par écrit avant toute mission.
 
 ### Qu'est-ce qui n'est pas couvert ?
 
