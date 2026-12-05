@@ -410,6 +410,68 @@ PHOTO_ARTICLES = {
 }
 
 
+# ----------------------------------------------------------------------------- médias Colombie (photos et vidéos du collègue sur place)
+
+LEGENDE_COLOMBIE = "Photo : collègue sur place, Colombie"
+PHOTOS_COLOMBIE = {
+    "zone": ("zone-amerique-latine", "Vue sur une grande ville au pied de montagnes boisées, avec ses immeubles et ses quartiers résidentiels", 1600, 700),
+    "cafe": ("cafe-travail", "Table ronde en bois sur une terrasse, avec un ordinateur portable ouvert et une tasse de thé sur sa soucoupe", 1600, 900),
+    "quartiers": ("quartiers-colline", "Quartiers de maisons en brique sur une colline, avec des montagnes et un ciel nuageux à l'horizon", 1600, 900),
+}
+# page (dernier segment de l'url) -> photo
+PHOTO_PAGES_COLOMBIE = {"colombie": "quartiers", "vivre-en-colombie-au-quotidien": "cafe"}
+
+VIDEOS_COLOMBIE = {
+    "etoile-ville-nuit": ("Une étoile décorative au-dessus des lumières de la ville",
+                          "Figures en habits colorés sous une grande étoile ornée de fanions, devant la ville illuminée la nuit.", 720, 1280),
+    "escalier-vue-nuit": ("Vue de nuit depuis un escalier couvert",
+                          "Au-dessus d'un escalier mécanique, une rue éclairée et une statue sur les hauteurs, de nuit.", 576, 1024),
+    "vallee-jour": ("La vallée de jour, depuis un sentier",
+                    "Collines, quartiers et immeubles dans la vallée, vus depuis un sentier en hauteur par temps nuageux.", 576, 1024),
+    "librairie-cafe": ("Un café-librairie",
+                       "Étagères de livres du sol au plafond et ambiance tamisée dans un café.", 352, 624),
+    "terrasse-cafe": ("Une salle de café sous verrière",
+                      "Grande salle de café avec une verrière bleutée, des plantes et des tableaux au mur.", 720, 405),
+    "cafe-lumieres": ("Un café aux lumières chaudes",
+                      "Plantes, bougies et petites lumières dans un café, vus depuis la mezzanine.", 720, 405),
+    "lanternes-cafe": ("Des lanternes colorées dans un café",
+                       "Lanternes en verre coloré, étagères et boule à facettes dans la salle d'un café.", 720, 405),
+    "escalier-vert": ("Un escalier de bar en bois",
+                      "Escalier en bois entouré de plantes et de guirlandes lumineuses, avec un drapeau jaune, bleu et rouge.", 720, 405),
+}
+VIDEOS_ZONE_COLOMBIE = ["etoile-ville-nuit", "escalier-vue-nuit", "vallee-jour"]
+VIDEOS_GALERIE_COLOMBIE = ["librairie-cafe", "terrasse-cafe", "cafe-lumieres", "lanternes-cafe", "escalier-vert"]
+GALERIE_PAGES_COLOMBIE = {"vivre-en-colombie-au-quotidien": VIDEOS_GALERIE_COLOMBIE}
+
+
+def photo_colombie(cle):
+    """Photo du collègue sur place, même gabarit que photo()."""
+    if cle not in PHOTOS_COLOMBIE:
+        return ""
+    nom, alt, w, h = PHOTOS_COLOMBIE[cle]
+    return (f'<figure class="photo"><img src="/assets/photos/colombie/{nom}.jpg" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy">'
+            f'<figcaption>{e(LEGENDE_COLOMBIE)}</figcaption></figure>')
+
+
+def video_colombie(cle):
+    """Vidéo lancée au clic seulement : controls, preload="none", sans autoplay, sans piste audio."""
+    if cle not in VIDEOS_COLOMBIE:
+        return ""
+    titre, legende, w, h = VIDEOS_COLOMBIE[cle]
+    src = f"/assets/video/colombie/{cle}"
+    return (f'<figure class="video-colombie"><video controls preload="none" playsinline poster="{src}.jpg" width="{w}" height="{h}" '
+            f'aria-label="{e(titre)}"><source src="{src}.mp4" type="video/mp4">'
+            f'Votre navigateur ne lit pas cette vidéo.</video>'
+            f'<figcaption><strong>{e(titre)}.</strong> {e(legende)} <span class="credit">Vidéo : collègue sur place, Colombie. Sans son.</span></figcaption></figure>')
+
+
+def bloc_videos_colombie(cles, titre, niveau=2):
+    items = "".join(video_colombie(c) for c in cles)
+    if not items:
+        return ""
+    return f'<section class="videos-colombie"><h{niveau}>{e(titre)}</h{niveau}><div class="videos-grille">{items}</div></section>'
+
+
 def photo(nom):
     if nom not in PHOTOS:
         return ""
@@ -463,7 +525,7 @@ def page_article(d, liens=None):
     marge = (f'{_sommaire(d)}<p class="lien-marge"><a href="/contact/#rendez-vous">Une question sur ce sujet ? Parlons-en en 30 minutes.</a></p>')
     resume = f'<div class="resume"><p class="etiquette">En bref</p>{d["resume_html"]}</div>' if d.get("resume_html") else ""
     corps = (f'<div class="conteneur"><div class="article"><div class="marge">{marge}</div>'
-             f'<div class="texte">{photo(PHOTO_ARTICLES.get(d["url"].strip("/").split("/")[-1], ""))}{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
+             f'<div class="texte">{photo(PHOTO_ARTICLES.get(d["url"].strip("/").split("/")[-1], "")) or photo_colombie(PHOTO_PAGES_COLOMBIE.get(d["url"].strip("/").split("/")[-1], ""))}{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
     suite = ""
     lies = liens.get("lies") or []
     if lies or hub:
@@ -476,8 +538,10 @@ def page_article(d, liens=None):
 
 
 def page_simple(d):
+    _slug = d["url"].strip("/").split("/")[-1]
     corps = (f'{_entete(d)}<div class="conteneur"><div class="article"><div class="marge">{_sommaire(d)}</div>'
-             f'<div class="texte"><div class="prose">{d.get("corps_html", "")}</div></div></div></div>'
+             f'<div class="texte">{photo_colombie(PHOTO_PAGES_COLOMBIE.get(_slug, ""))}<div class="prose">{d.get("corps_html", "")}</div>'
+             f'{bloc_videos_colombie(GALERIE_PAGES_COLOMBIE.get(_slug, []), "Galerie : quelques lieux en vidéo", 2)}</div></div></div>'
              f'<div class="conteneur">{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-simple", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -527,7 +591,9 @@ def page_zone(d, par_theme, pays_docs):
                          if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
                          f'Voir le <a href="/{t["slug"]}/">thème général</a>.</p>') + "</section>")
     pays = f'<section class="rubrique" id="pays"><h2>Guides pays</h2>{cartes(pays_docs, "zone")}</section>' if pays_docs else ""
-    corps = (f'{_entete(d)}<div class="conteneur">{photo("zone-" + z)}<div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
+    if z == "amerique-latine":
+        pays += bloc_videos_colombie(VIDEOS_ZONE_COLOMBIE, "Sur place, en Colombie")
+    corps = (f'{_entete(d)}<div class="conteneur">{(photo_colombie("zone") if z == "amerique-latine" else "") or photo("zone-" + z)}<div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
              f'<figure class="carte-wrap petite">{carte_zones(z)}</figure></div>{pays}{rubriques}{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-zone", _ld(d), d.get("fil"), d.get("noindex"))
 

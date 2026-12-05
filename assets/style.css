@@ -323,3 +323,9 @@ figcaption{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--filet)
 .photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:0}
 .photo figcaption{margin:.35rem 0 0;padding:0;border:0;font-size:.75rem;color:var(--gris)}
 @media (min-width:700px){.photo img{aspect-ratio:16/7}}
+.videos-colombie{margin:2.5rem 0}
+.videos-grille{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.video-colombie{margin:0}
+.video-colombie video{display:block;width:100%;height:auto;max-height:28rem;background:#000;object-fit:contain}
+.video-colombie figcaption{margin:.35rem 0 0;padding:0;border:0;font-size:.85rem;color:var(--gris)}
+.video-colombie .credit{display:block;font-size:.75rem}

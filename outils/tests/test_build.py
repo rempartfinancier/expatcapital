@@ -129,6 +129,11 @@ class Site:
         for nom in os.listdir(racine_photos):
             if nom.endswith(".jpg"):
                 self.ecrire_brut(os.path.join(self.assets, "photos", nom), "x")
+        racine_assets = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets")
+        for sous in ("photos/colombie", "video/colombie"):
+            os.makedirs(os.path.join(self.assets, sous), exist_ok=True)
+            for nom in os.listdir(os.path.join(racine_assets, sous)):
+                self.ecrire_brut(os.path.join(self.assets, sous, nom), "x")
         self.ecrire_brut(self.redirections, "ancienne_url,nouvelle_url\n/ancien-article/,/epargne-investissement/article-test/\n")
         self.fabriquer()
 

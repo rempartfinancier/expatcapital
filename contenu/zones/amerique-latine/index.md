@@ -44,7 +44,7 @@ Tableau : Ce qu'il faut savoir en premier, pays par pays (à vérifier à la dat
 | Panama | Régime en général territorial : seuls les revenus de source panaméenne sont imposés localement, ce qui ne dit rien de vos obligations en France | [Guide Panama](/amerique-latine/panama/) |
 | Équateur | Le dollar américain est la monnaie depuis 2000 : pas de risque de change sur les dépenses locales, mais des contraintes bancaires ; convention fiscale France-Équateur de 1989 | [Guide Équateur](/amerique-latine/equateur/) |
 
-Le guide du [Costa Rica](/amerique-latine/costa-rica/) complète la liste des dix guides de la zone.
+Le guide du [Costa Rica](/amerique-latine/costa-rica/) complète la liste des dix guides de la zone. Pour une vue de la vie sur place, voir [Vivre en Colombie au quotidien](/amerique-latine/vivre-en-colombie-au-quotidien/).
 
 :::encadre verifier
 Les règles de retraite, de retrait et de change de ces pays ont été modifiées à plusieurs reprises : vérifiez-les à la date de publication auprès de l'autorité locale avant toute décision.
