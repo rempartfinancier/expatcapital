@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" class="pp3" role="img" aria-labelledby="pp3-t pp3-d">
+<title id="pp3-t">Qui protège qui dans une famille expatriée</title>
+<desc id="pp3-d">Exemple où seul le parent qui travaille est assuré. Matrice de huit protections (capital décès, rente éducation, invalidité et arrêt de travail, assurance de prêt, tuteur désigné, santé et assistance, droits propres du conjoint, capital décès sur la tête du conjoint) croisées avec trois personnes : le conjoint, les enfants et le parent qui travaille. Point plein : protection directe ; point creux : indirecte ou fragile. Le capital décès sur la tête du conjoint manque.</desc>
+<style>
+.pp3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pp3 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pp3 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp3 .vide{fill:url(#pp3h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp3 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp3 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp3 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp3 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.pp3 .b{font-weight:700;fill:var(--encre,#0A1628)}
+.pp3 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.pp3 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.pp3 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.pp3 .pt{fill:var(--encre,#0A1628)}
+.pp3 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+</style>
+<defs><pattern id="pp3h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<rect class="fond" x="2" y="2" width="716" height="472" rx="4"/>
+<text class="h" x="30" y="38">EXEMPLE : SEUL LE PARENT QUI TRAVAILLE EST ASSURÉ</text>
+<text class="t b" x="470" y="66" text-anchor="middle">Conjoint</text>
+<text class="t b" x="570" y="66" text-anchor="middle">Enfants</text>
+<text class="t b" x="660" y="66" text-anchor="middle">Vous</text>
+<path class="trait" d="M30 114L690 114" opacity=".35"/>
+<text class="t" x="30" y="104">Capital décès</text>
+<circle class="pt" cx="470" cy="98" r="7"/>
+<circle class="pt" cx="570" cy="98" r="7"/>
+<text class="g" x="660" y="103" text-anchor="middle">-</text>
+<path class="trait" d="M30 154L690 154" opacity=".35"/>
+<text class="t" x="30" y="144">Rente éducation</text>
+<circle class="po" cx="470" cy="138" r="7"/>
+<circle class="pt" cx="570" cy="138" r="7"/>
+<text class="g" x="660" y="143" text-anchor="middle">-</text>
+<path class="trait" d="M30 194L690 194" opacity=".35"/>
+<text class="t" x="30" y="184">Invalidité, arrêt de travail</text>
+<circle class="po" cx="470" cy="178" r="7"/>
+<circle class="po" cx="570" cy="178" r="7"/>
+<circle class="pt" cx="660" cy="178" r="7"/>
+<path class="trait" d="M30 234L690 234" opacity=".35"/>
+<text class="t" x="30" y="224">Assurance de prêt</text>
+<circle class="pt" cx="470" cy="218" r="7"/>
+<circle class="po" cx="570" cy="218" r="7"/>
+<circle class="po" cx="660" cy="218" r="7"/>
+<path class="trait" d="M30 274L690 274" opacity=".35"/>
+<text class="t" x="30" y="264">Tuteur désigné</text>
+<text class="g" x="470" y="263" text-anchor="middle">-</text>
+<circle class="pt" cx="570" cy="258" r="7"/>
+<text class="g" x="660" y="263" text-anchor="middle">-</text>
+<path class="trait" d="M30 314L690 314" opacity=".35"/>
+<text class="t" x="30" y="304">Santé et assistance de chacun</text>
+<circle class="pt" cx="470" cy="298" r="7"/>
+<circle class="pt" cx="570" cy="298" r="7"/>
+<circle class="pt" cx="660" cy="298" r="7"/>
+<path class="trait" d="M30 354L690 354" opacity=".35"/>
+<text class="t" x="30" y="344">Droits propres du conjoint</text>
+<circle class="po" cx="470" cy="338" r="7"/>
+<text class="g" x="570" y="343" text-anchor="middle">-</text>
+<text class="g" x="660" y="343" text-anchor="middle">-</text>
+<path class="trait" d="M30 394L690 394" opacity=".35"/>
+<text class="t" x="30" y="384">Capital décès sur la tête du conjoint</text>
+<text class="g" x="470" y="383" text-anchor="middle">-</text>
+<text class="g" x="570" y="383" text-anchor="middle">-</text>
+<text class="g" x="660" y="383" text-anchor="middle">-</text>
+<circle class="pt" cx="40" cy="420" r="6"/>
+<text class="g" x="54" y="425">protège directement</text>
+<circle class="po" cx="210" cy="420" r="6"/>
+<text class="g" x="224" y="425">indirecte ou fragile (perdue sans revenu)</text>
+<text class="a" x="30" y="454">Une case vide là où la personne dépend de la protection est un trou à combler.</text>
+</svg>

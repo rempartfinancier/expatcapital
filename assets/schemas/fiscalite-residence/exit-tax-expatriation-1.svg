@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="ex1-t ex1-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+  <title id="ex1-t">Les conditions de l'exit tax</title>
+  <desc id="ex1-d">Deux conditions se cumulent : avoir été domicilié en France au moins six des dix dernières années, et détenir des titres représentant au moins la moitié des bénéfices d'une société ou valant plus de 800 000 euros. Si les deux sont remplies, le départ déclenche le calcul de l'impôt, avec un sursis de paiement possible.</desc>
+  <g stroke="var(--encre)">
+    <path d="M180 132 C196 131 210 133 226 132"/>
+    <path d="M494 132 C508 133 520 131 536 132" stroke-dasharray="1 0"/>
+    <path d="M360 210 C361 222 359 232 360 246"/>
+    <path d="M360 326 C361 334 359 340 360 350"/>
+  </g>
+  <g fill="var(--blanc)" stroke="var(--encre)">
+    <rect x="10" y="60" width="170" height="144" rx="4"/>
+    <rect x="226" y="40" width="268" height="170" rx="4"/>
+    <rect x="536" y="60" width="174" height="144" rx="4"/>
+  </g>
+  <g fill="var(--texte)" stroke="none">
+    <text x="26" y="92" font-weight="600" fill="var(--encre)">Condition 1</text>
+    <text x="26" y="118">Domicilié fiscalement</text>
+    <text x="26" y="138">en France au moins</text>
+    <text x="26" y="158">6 années sur les 10</text>
+    <text x="26" y="178">précédant le départ</text>
+    <text x="242" y="72" font-weight="600" fill="var(--encre)">Condition 2 : l'un des deux seuils</text>
+    <text x="242" y="104">Titres du foyer fiscal : au moins</text>
+    <text x="242" y="124">50 % des bénéfices d'une société</text>
+    <text x="360" y="150" text-anchor="middle" fill="var(--crayon)" font-weight="600">ou</text>
+    <text x="242" y="176">Valeur globale des titres supérieure</text>
+    <text x="242" y="196">à 800 000 euros au départ</text>
+    <text x="552" y="92" font-weight="600" fill="var(--encre)">Montants</text>
+    <text x="552" y="118">Seuils à vérifier à la</text>
+    <text x="552" y="138">date de publication</text>
+    <text x="552" y="158">(article 167 bis du CGI)</text>
+  </g>
+  <rect x="190" y="246" width="340" height="80" rx="4" fill="var(--crayon-pale)" stroke="var(--crayon)"/>
+  <text x="360" y="276" text-anchor="middle" fill="var(--crayon)" stroke="none" font-weight="600">Les deux conditions sont remplies</text>
+  <text x="360" y="298" text-anchor="middle" fill="var(--texte)" stroke="none">Plus-values latentes imposées</text>
+  <text x="360" y="316" text-anchor="middle" fill="var(--texte)" stroke="none">au départ, même sans vente</text>
+  <rect x="190" y="350" width="340" height="80" rx="4" fill="var(--ciel-pale)" stroke="var(--encre)"/>
+  <text x="360" y="380" text-anchor="middle" fill="var(--encre)" stroke="none" font-weight="600">Sursis de paiement possible</text>
+  <text x="360" y="402" text-anchor="middle" fill="var(--texte)" stroke="none">De plein droit dans l'UE ou l'EEE ;</text>
+  <text x="360" y="420" text-anchor="middle" fill="var(--texte)" stroke="none">sur demande, avec garanties, ailleurs</text>
+</svg>

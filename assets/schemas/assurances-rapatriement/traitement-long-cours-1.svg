@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="tlc-t tlc-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<title id="tlc-t">Liste de contrôle : partir sans rupture de soins</title>
+<desc id="tlc-d">Sept points à régler avant le départ avec une pathologie chronique : rendez-vous médical, compte rendu, ordonnance par substance, disponibilité locale, règles de transport, questionnaire de santé et suivi sur place.</desc>
+<path d="M20 20 C200 16 520 24 700 19 L702 374 C500 380 200 370 18 376 Z" fill="var(--blanc)" stroke="var(--filet)"/>
+<text x="44" y="52" font-weight="700" font-size="16" stroke="none" fill="var(--encre)">Avant le départ : sept points à cocher</text>
+<path d="M44 62 C200 59 400 65 676 61" stroke="var(--bleu-2)"/>
+<path d="M46 82 L68 81 L67 103 L45 104 Z" stroke="var(--bleu)"/>
+<path d="M50 93 L56 99 L66 82" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="94" font-weight="700" stroke="none" fill="var(--encre)">Rendez-vous dédié avec le médecin</text>
+<text x="84" y="111" font-size="13" stroke="none" fill="var(--gris)">principe actif, alternatives, suivi à prévoir</text>
+<path d="M46 128 L68 127 L67 149 L45 150 Z" stroke="var(--bleu)"/>
+<path d="M50 139 L56 145 L66 128" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="140" font-weight="700" stroke="none" fill="var(--encre)">Compte rendu médical récent</text>
+<text x="84" y="157" font-size="13" stroke="none" fill="var(--gris)">traduit ou bilingue si possible</text>
+<path d="M46 174 L68 173 L67 195 L45 196 Z" stroke="var(--bleu)"/>
+<path d="M50 185 L56 191 L66 174" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="186" font-weight="700" stroke="none" fill="var(--encre)">Ordonnance par substance active</text>
+<text x="84" y="203" font-size="13" stroke="none" fill="var(--gris)">pas seulement par nom commercial</text>
+<path d="M46 220 L68 219 L67 241 L45 242 Z" stroke="var(--bleu)"/>
+<path d="M50 231 L56 237 L66 220" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="232" font-weight="700" stroke="none" fill="var(--encre)">Disponibilité du médicament sur place</text>
+<text x="84" y="249" font-size="13" stroke="none" fill="var(--gris)">pharmacien local, autorités sanitaires</text>
+<path d="M46 266 L68 265 L67 287 L45 288 Z" stroke="var(--bleu)"/>
+<path d="M50 277 L56 283 L66 266" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="278" font-weight="700" stroke="none" fill="var(--encre)">Règles de transport et de douane</text>
+<text x="84" y="295" font-size="13" stroke="none" fill="var(--gris)">certificat pour les stupéfiants, à vérifier</text>
+<path d="M46 312 L68 311 L67 333 L45 334 Z" stroke="var(--bleu)"/>
+<path d="M50 323 L56 329 L66 312" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="324" font-weight="700" stroke="none" fill="var(--encre)">Questionnaire de santé de l'assureur</text>
+<text x="84" y="341" font-size="13" stroke="none" fill="var(--gris)">répondre avec exactitude, garder une copie</text>
+<path d="M46 358 L68 357 L67 379 L45 380 Z" stroke="var(--bleu)"/>
+<path d="M50 369 L56 375 L66 358" stroke="var(--vert)" stroke-width="2.5"/>
+<text x="84" y="370" font-weight="700" stroke="none" fill="var(--encre)">Médecin référent trouvé sur place</text>
+<text x="84" y="387" font-size="13" stroke="none" fill="var(--gris)">avant la première rupture possible</text>
+</svg>

@@ -1,4 +1,4511 @@
 {
   "outputDirectory": "site",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/accompagnement-colombie/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/",
+      "destination": "/afrique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/afrique-du-sud/",
+      "destination": "/afrique/afrique-du-sud/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/angola/",
+      "destination": "/afrique/angola/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/benin/",
+      "destination": "/afrique/benin/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/cote-d-ivoire/",
+      "destination": "/afrique/cote-d-ivoire/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/egypte/",
+      "destination": "/afrique/egypte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/gabon/",
+      "destination": "/afrique/gabon/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/kenya/",
+      "destination": "/afrique/kenya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/maurice/",
+      "destination": "/afrique/maurice/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/nigeria/",
+      "destination": "/afrique/nigeria/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/rwanda/",
+      "destination": "/afrique/rwanda/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/s-installer-au-maroc/",
+      "destination": "/afrique/maroc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/senegal/",
+      "destination": "/afrique/senegal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/afrique/guides/tunisie/",
+      "destination": "/afrique/tunisie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/californie/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/floride/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/",
+      "destination": "/amerique-du-nord/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/californie/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/etats-unis/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/floride/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/new-york/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/guides/s-installer-au-canada/",
+      "destination": "/amerique-du-nord/canada/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-du-nord/new-york/",
+      "destination": "/amerique-du-nord/etats-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-auto-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-dependance/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-emprunteur/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-expatriation/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-habitation/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-vie-expatrie/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/assurance-voyage/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/per-expatrie/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/prevoyance/",
+      "destination": "/protection-prevoyance/prevoyance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/protection-juridique/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/rapatriement-sanitaire/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/responsabilite-civile/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/assurances/sante-internationale/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/acheter-immobilier-colombie-etrangers/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/afore-mexique-retraite-expatrie/",
+      "destination": "/amerique-latine/mexique/afore-mexique-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/afp-chili-retraite-expatrie/",
+      "destination": "/amerique-latine/chili/afp-chili-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/afp-perou-retraite-expatrie/",
+      "destination": "/amerique-latine/perou/afp-perou-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/ahorro-previsional-voluntario-chili/",
+      "destination": "/amerique-latine/chili/ahorro-previsional-voluntario-chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/allocations-familiales-expatrie-enfants/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/annulation-voyage-assurance-expatrie-billets/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/argentine-compte-change-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/argentine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/argentine-epargne-inflation-expatrie/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-banque-premier-compte-depart/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-bibliotheque-documents-traduits/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-compte-epargne-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-declarer-adresse-residence/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-demander-attestation-residence/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-erreurs-administratives-courantes/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-inscription-consulat-france-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-numero-fiscal-rut/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/arrivee-premiere-semaine-checklist/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-accident-expatrie/",
+      "destination": "/assurances-rapatriement/accident-sports-a-risque/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-animal-compagnie-expatrie/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-auto-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-auto-equateur-expatrie/",
+      "destination": "/amerique-latine/equateur/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-auto-mexique-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-auto-vehicule-expatrie/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-chomage-perte-emploi-expatrie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-deces-famille-expatrie/",
+      "destination": "/protection-prevoyance/capital-deces-calcul/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-dependance-expatrie/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-emprunteur-expatrie/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-habitation-biens-colombie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-habitation-bresil-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-habitation-chili-auto-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-habitation-costa-rica-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-habitation-mexique-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-independant-expatrie-responsabilite-pro/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-moto-deux-roues-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-protection-patrimoine-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-retour-en-france-expatrie/",
+      "destination": "/assurances-rapatriement/retour-en-france-reaffiliation-sante/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-salarie-detache/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-sante-colombie-prive-ou-eps/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-sante-panama-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-sante-senior-expatrie-plus-60-ans/",
+      "destination": "/assurances-rapatriement/assurance-sante-apres-60-ans/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-scolaire-enfants-expatries/",
+      "destination": "/assurances-rapatriement/enfants-scolarises-assurance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-changement-residence/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-expatrie-fiscalite/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-luxembourg-ou-epargne-bresil/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-luxembourg-ou-epargne-colombie/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-luxembourg-ou-epargne-cone-sud/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-luxembourg-ou-epargne-mexique/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-vie-mexique-beneficiaires/",
+      "destination": "/transmission-succession/clause-beneficiaire-assurance-vie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-voyage-famille-expatrie/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurance-voyage-ou-expatriation/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-accident-sport-colombie/",
+      "destination": "/assurances-rapatriement/accident-sports-a-risque/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-assistance-voyage-urgences/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-chirurgie-programmee/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-choisir-courtier-conseil/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-comparer-devis-methode/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-deces-rapatriement-depouille/",
+      "destination": "/assurances-rapatriement/deces-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-declaration-sinistre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-degats-eaux-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-franchise-comprendre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-garantie-decouverte-comprendre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-habitation-locataire-colombie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-invalidite-independant/",
+      "destination": "/protection-prevoyance/garantie-invalidite/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-maternite-expatriee/",
+      "destination": "/assurances-rapatriement/grossesse-naissance-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-medicaments-chroniques/",
+      "destination": "/assurances-rapatriement/traitement-long-cours/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-mutualiste-avantages-limites/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-prevoyance-salarie-france/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-protection-juridique-colombie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-resiliation-contrat-expatrie/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-responsabilite-civile-famille/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-sante-enfant-expatrie/",
+      "destination": "/assurances-rapatriement/enfants-scolarises-assurance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/assurances-vol-domicile-france-vacant/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/bagages-vol-assurance-expatrie-declarer/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/banque-compte-bresil-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/banque-compte-mexique-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/banque-epargne-mexique-ou-france/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/bilan-expatriation-avant-decision/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/bourse-colombie-acces-expatrie/",
+      "destination": "/amerique-latine/colombie/bourse-colombie-acces-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/budget-premiere-annee-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/calendrier-realiste-depart-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/carte-vitale-cpam-expatrie-droits/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cartes-bancaires-retraits-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cdb-lci-lca-bresil-comparatif/",
+      "destination": "/amerique-latine/bresil/cdb-lci-lca-bresil-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cedula-de-extranjeria-guide/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cetes-mexique-epargne-expatrie/",
+      "destination": "/amerique-latine/mexique/cetes-mexique-epargne-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/change-devises-expatrie-gestion/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/changer-categorie-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/checklist-assurances-avant-depart/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/checklist-depart-expatriation-france/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/checklist-documents-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/comment-nous-travaillons-pas-a-pas/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/comparatif-cdt-colombie-depot-terme/",
+      "destination": "/amerique-latine/colombie/comparatif-cdt-colombie-depot-terme/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/comparer-mexique-bresil-chili-expatrie/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/comparer-pays-amerique-latine-projet/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/compte-professionnel-colombie-entreprise/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/compte-titres-depuis-letranger/",
+      "destination": "/epargne-investissement/compte-titres-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/contrat-cdi-france-expatrie-conge-sans-solde/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/convention-fiscale-france-colombie/",
+      "destination": "/fiscalite-residence/lire-convention-fiscale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cout-accompagnement-expatriation-colombie/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cout-de-la-vie-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cout-sante-amerique-latine-expatrie-comparer/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/couts-erreurs-expatriation-mal-preparee/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/creer-entreprise-sas-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/creer-structure-juridique-colombie-vs-france/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cryptoactifs-expatrie-declaration/",
+      "destination": "/epargne-investissement/crypto-actifs-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/cumul-retraite-cotisations-etranger/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/declaration-revenus-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/declaration-revenus-etranger-france/",
+      "destination": "/fiscalite-residence/annee-du-depart-declarations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/demenagement-international-france-colombie-conteneur/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/demenager-avec-enfants-adolescents-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/demenager-quitter-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/dollarisation-equateur-vivre-au-quotidien/",
+      "destination": "/amerique-latine/equateur/dollarisation-equateur-vivre-au-quotidien/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/donation-biens-amerique-latine-anticipation/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/employee-maison-colombie-contrat/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/employeur-francais-expatrie-salarie-contrat/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/epargne-banque-francaise-expatrie/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/epargne-de-precaution-expatrie/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/eps-affiliation-sante-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/erreurs-assurances-expatrie-a-eviter/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/erreurs-entrepreneur-colombie-premiere-annee/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/erreurs-premier-mois-expatrie-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/erreurs-visa-colombie-refus-motifs/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/expatriation-en-famille-accompagnement/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/expatriation-famille-premiere-annee/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/facturer-clients-france-depuis-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/faire-seul-ou-accompagne-expatriation-colombie/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fii-fonds-immobiliers-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/fii-fonds-immobiliers-bresil-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-assurance-credit-epargne/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-banque-france-fermeture-compte/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-budget-famille-expatriee/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-cautionnement-garant-france/",
+      "destination": "/epargne-investissement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-change-taux-marge/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-compte-france-cartes-etranger/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-compte-joint-conjoint/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-credit-consommation-expatrie/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-deces-compte-etranger/",
+      "destination": "/transmission-succession/comptes-contrats-defunt-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-declaration-patrimoine-etranger/",
+      "destination": "/fiscalite-residence/declarer-comptes-contrats-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-documents-a-conserver/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-donation-immobilier-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-dons-famille-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-epargne-retraite-expatrie/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-factures-euros-pesos/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-fonds-euro-expatrie/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-ifi-expatrie/",
+      "destination": "/fiscalite-residence/ifi-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-impot-revenu-conjoint-colombien/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-impots-locaux-france-bien/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-investissement-progressif/",
+      "destination": "/epargne-investissement/investir-versements-reguliers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-numerique-securite-comptes/",
+      "destination": "/transmission-succession/actifs-numeriques-succession/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-plus-value-titres-expatrie/",
+      "destination": "/epargne-investissement/compte-titres-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-risques-pays-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-taxe-habitation-residence-secondaire/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/finances-virements-internationaux-comparatif/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-expatrie-colombie/",
+      "destination": "/amerique-latine/colombie/fiscalite-expatrie-colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-francais-resident-bresil/",
+      "destination": "/amerique-latine/bresil/fiscalite-placements-bresil-residence-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-francais-resident-chili/",
+      "destination": "/amerique-latine/chili/fiscalite-francais-resident-chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-francais-resident-mexique/",
+      "destination": "/amerique-latine/mexique/fiscalite-francais-resident-mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-panama-revenus-etrangers-expatrie/",
+      "destination": "/amerique-latine/panama/fiscalite-panama-revenus-etrangers-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-placements-bresil-residence-france/",
+      "destination": "/amerique-latine/bresil/fiscalite-placements-bresil-residence-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fiscalite-residence-amerique-latine-comparer/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fonds-collectifs-colombie-comparatif/",
+      "destination": "/amerique-latine/colombie/fonds-collectifs-colombie-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/fonds-inversion-mexique-comparatif/",
+      "destination": "/amerique-latine/mexique/fonds-inversion-mexique-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/franchises-plafonds-lire-contrat-expatrie/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/freelance-colombie-clients-locaux/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/garant-codeudor-bail-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/garantie-invalidite-expatrie/",
+      "destination": "/protection-prevoyance/garantie-invalidite/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/gerer-son-budget-depuis-letranger/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/heritage-et-mineurs-expatrie/",
+      "destination": "/transmission-succession/enfants-mineurs-tutelle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/immobilier-france-gerer-depuis-letranger/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/immobilier-mexique-achat-etrangers/",
+      "destination": "/amerique-latine/mexique/immobilier-mexique-achat-etrangers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/immobilier-panama-achat-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/immobilier-uruguay-achat-expatrie/",
+      "destination": "/amerique-latine/uruguay/immobilier-uruguay-achat-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/import-export-colombie-france/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/inscription-ecole-internationale-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/installation-colombie-logement-banque/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/investir-depuis-letranger-expatrie/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/litige-proprietaire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/logement-entretien-reparations/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/logement-etat-des-lieux-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/logement-resilier-bail-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/louer-appartement-colombie-bail/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/medecin-generaliste-colombie-premiere-consultation/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/micro-entreprise-france-depuis-letranger/",
+      "destination": "/fiscalite-residence/micro-entreprise-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/mutuelle-francaise-expatrie-maintenir-couverture/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/naissance-a-letranger-declarer-enfant-assurance/",
+      "destination": "/assurances-rapatriement/grossesse-naissance-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/optimiser-cotisations-retraite-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/ouvrir-compte-bancaire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-actifs-numeriques-deces/",
+      "destination": "/transmission-succession/actifs-numeriques-succession/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-actions-gratuites-expatrie/",
+      "destination": "/epargne-investissement/actions-gratuites-stock-options/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-anniversaire-bilan/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-assurance-vie-beneficiaire/",
+      "destination": "/transmission-succession/clause-beneficiaire-assurance-vie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-cabinet-questions-avant-engagement/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-coffre-documents/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-conjoints-regime-matrimonial/",
+      "destination": "/transmission-succession/regime-matrimonial-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-conseil-independant-comparer/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-diagnostic-annuel/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-diversification-geographique/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-divorce-expatrie/",
+      "destination": "/transmission-succession/divorce-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-dons-manuels-anticipation/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-epargne-enfants-etude/",
+      "destination": "/epargne-investissement/epargne-etudes-enfants/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-erreurs-frequentes/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-expatrie-guide/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-fonds-investissement-expatrie/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-heritage-colombie-francais/",
+      "destination": "/transmission-succession/succession-hors-union-europeenne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-inventaire-actifs/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-lettre-intention/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-liquidites-pilotage/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-mandat-protection-future/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-objectifs-clarifier/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-pacs-expatrie/",
+      "destination": "/protection-prevoyance/couple-pacse-non-marie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-protection-famille-revenu/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-resume-decisions/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-retour-anticipe/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-succession-biens-colombie/",
+      "destination": "/amerique-latine/colombie/patrimoine-succession-biens-colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-testament-international/",
+      "destination": "/transmission-succession/testament-international/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-tutelle-enfants-mineurs/",
+      "destination": "/transmission-succession/enfants-mineurs-tutelle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-usufruit-nue-propriete/",
+      "destination": "/transmission-succession/demembrement-propriete/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/patrimoine-vie-apres-expatriation/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/pea-expatrie-conserver-depuis-letranger/",
+      "destination": "/epargne-investissement/pea-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/pension-volontaire-colombie-expatrie/",
+      "destination": "/amerique-latine/colombie/pension-volontaire-colombie-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/permis-de-conduire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/perte-emploi-expatrie-colombie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/pharmacies-medicaments-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/preparer-premier-appel-expatriation/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/preparer-son-retour-patrimoine/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/pret-immobilier-expatrie-financement/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/previdencia-privee-pgbl-vgbl-bresil/",
+      "destination": "/amerique-latine/bresil/previdencia-privee-pgbl-vgbl-bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/procuration-mandataire-gestion-depuis-etranger/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/protection-juridique-expatrie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/quand-appeler-accompagnateur-deja-sur-place/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/questions-avant-choisir-accompagnateur-expatriation/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/rapatriement-cout-reel/",
+      "destination": "/assurances-rapatriement/cout-rapatriement-sanitaire/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/renouveler-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/residence-fiscale-francais-expatrie/",
+      "destination": "/fiscalite-residence/residence-fiscale-cesser-residence-francaise/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/responsabilite-civile-expatrie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/retour-en-france-fiscalite/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/retraite-complementaire-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/retraite-francaise-pays-amerique-latine-comparer/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/retraite-mexique-cotisations-francaises-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-bresil-sus-assurance-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-chili-fonasa-isapre-expatrie/",
+      "destination": "/amerique-latine/chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-costa-rica-ccss-assurance-expatrie/",
+      "destination": "/amerique-latine/costa-rica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-expatries-colombie-assurance/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-mexique-imss-assurance-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sante-uruguay-mutualistas-expatrie/",
+      "destination": "/amerique-latine/uruguay/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/sci-immobilier-expatrie-structure/",
+      "destination": "/epargne-investissement/sci-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/scolariser-enfants-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/soins-medicaux-prive-colombie-cliniques/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/statut-non-resident-france-consequences/",
+      "destination": "/fiscalite-residence/non-resident-fiscal-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/succession-argentine-francais-expatrie/",
+      "destination": "/amerique-latine/argentine/succession-argentine-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/succession-bresil-inventario-expatrie/",
+      "destination": "/amerique-latine/bresil/succession-bresil-inventario-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/succession-chili-francais-expatrie/",
+      "destination": "/amerique-latine/chili/succession-chili-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/succession-expatrie/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/succession-mexique-francais-expatrie/",
+      "destination": "/amerique-latine/mexique/succession-mexique-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/teletravail-salarie-depuis-colombie/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/tesouro-direto-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/tesouro-direto-bresil-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/testament-amerique-latine-francais/",
+      "destination": "/transmission-succession/testament-international/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/titres-tes-uvr-colombie-inflation/",
+      "destination": "/amerique-latine/colombie/titres-tes-uvr-colombie-inflation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/traduction-apostille-documents-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/transmission-patrimoine-donation-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-business-plan-expatrie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-chomage-independant/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-clauses-mobilite/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-conges-maternite-independant/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-cotisations-independant-france/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-facture-electronique-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-fiscalite-activite-bilingue/",
+      "destination": "/fiscalite-residence/micro-entreprise-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-freelance-contrats-clients/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-negociation-contrat-expatriation/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-pension-retraite-colombie/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-reconnaissance-experience-etranger/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-retraite-anticipee-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-teletravail-contrat-avenant/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travail-tresorerie-activite-latam/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/travailler-en-colombie-statut/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/udibonos-mexique-protection-inflation/",
+      "destination": "/amerique-latine/mexique/udibonos-mexique-protection-inflation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/urgences-medicales-colombie-reflexes/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/uruguay-placements-expatrie-comparatif/",
+      "destination": "/amerique-latine/uruguay/uruguay-placements-expatrie-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/vendre-bien-immobilier-france-expatrie-plus-value/",
+      "destination": "/fiscalite-residence/vendre-bien-france-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-colombie-guide-complet/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-investisseur-entrepreneur-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-nomade-numerique-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-rentier-pensionne-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-argentine-expatrie/",
+      "destination": "/amerique-latine/argentine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-chili-expatrie/",
+      "destination": "/amerique-latine/chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-costa-rica-expatrie/",
+      "destination": "/amerique-latine/costa-rica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-equateur-expatrie/",
+      "destination": "/amerique-latine/equateur/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-mexique-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-panama-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-paraguay-expatrie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-perou-expatrie/",
+      "destination": "/amerique-latine/perou/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/blog/visa-residence-uruguay-expatrie/",
+      "destination": "/amerique-latine/uruguay/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/bresil/fiscalite-francais-resident-bresil/",
+      "destination": "/amerique-latine/bresil/fiscalite-placements-bresil-residence-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amerique-latine/paraguay/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/",
+      "destination": "/asie-pacifique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/australie/",
+      "destination": "/asie-pacifique/australie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/coree-du-sud/",
+      "destination": "/asie-pacifique/coree-du-sud/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/hong-kong/",
+      "destination": "/asie-pacifique/hong-kong/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/japon/",
+      "destination": "/asie-pacifique/japon/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/malaisie/",
+      "destination": "/asie-pacifique/malaisie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/nouvelle-zelande/",
+      "destination": "/asie-pacifique/nouvelle-zelande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/singapour/",
+      "destination": "/asie-pacifique/singapour/",
+      "statusCode": 301
+    },
+    {
+      "source": "/asie-pacifique/guides/thailande/",
+      "destination": "/asie-pacifique/thailande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances-expatries/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-auto-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-dependance/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-emprunteur/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-expatriation/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-habitation/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-vie-expatrie/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/assurance-voyage/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/per-expatrie/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/prevoyance/",
+      "destination": "/protection-prevoyance/prevoyance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/protection-juridique/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/rapatriement-sanitaire/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/responsabilite-civile/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assurances/sante-internationale/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/achat-voiture-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/acheter-immobilier-colombie-etrangers/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/afore-mexique-retraite-expatrie/",
+      "destination": "/amerique-latine/mexique/afore-mexique-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/afp-chili-retraite-expatrie/",
+      "destination": "/amerique-latine/chili/afp-chili-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/afp-perou-retraite-expatrie/",
+      "destination": "/amerique-latine/perou/afp-perou-retraite-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ahorro-previsional-voluntario-chili/",
+      "destination": "/amerique-latine/chili/ahorro-previsional-voluntario-chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/allers-retours-france-colombie-organisation/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/allocations-familiales-expatrie-enfants/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/annulation-voyage-assurance-expatrie-billets/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/argent-liquide-pesos-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/argentine-compte-change-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/argentine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/argentine-epargne-inflation-expatrie/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-banque-premier-compte-depart/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-bibliotheque-documents-traduits/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-carte-sim-numero-local/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-compte-epargne-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-declarer-adresse-residence/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-demander-attestation-residence/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-erreurs-administratives-courantes/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-inscription-consulat-france-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-numero-fiscal-rut/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arrivee-premiere-semaine-checklist/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/association-francaise-etablie-colombie-statut/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-accident-expatrie/",
+      "destination": "/assurances-rapatriement/accident-sports-a-risque/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-animal-compagnie-expatrie/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-auto-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-auto-equateur-expatrie/",
+      "destination": "/amerique-latine/equateur/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-auto-mexique-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-auto-vehicule-expatrie/",
+      "destination": "/assurances-rapatriement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-chomage-perte-emploi-expatrie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-deces-famille-expatrie/",
+      "destination": "/protection-prevoyance/capital-deces-calcul/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-dependance-expatrie/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-emprunteur-expatrie/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-habitation-biens-colombie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-habitation-bresil-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-habitation-chili-auto-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-habitation-costa-rica-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-habitation-mexique-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-independant-expatrie-responsabilite-pro/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-moto-deux-roues-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-protection-patrimoine-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-retour-en-france-expatrie/",
+      "destination": "/assurances-rapatriement/retour-en-france-reaffiliation-sante/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-salarie-detache/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-sante-colombie-prive-ou-eps/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-sante-panama-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-sante-senior-expatrie-plus-60-ans/",
+      "destination": "/assurances-rapatriement/assurance-sante-apres-60-ans/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-scolaire-enfants-expatries/",
+      "destination": "/assurances-rapatriement/enfants-scolarises-assurance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-apres-expatriation/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-changement-residence/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-expatrie-fiscalite/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-luxembourg-ou-epargne-bresil/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-luxembourg-ou-epargne-colombie/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-luxembourg-ou-epargne-cone-sud/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-luxembourg-ou-epargne-mexique/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-vie-mexique-beneficiaires/",
+      "destination": "/transmission-succession/clause-beneficiaire-assurance-vie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-voyage-famille-expatrie/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurance-voyage-ou-expatriation/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-accident-sport-colombie/",
+      "destination": "/assurances-rapatriement/accident-sports-a-risque/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-assistance-voyage-urgences/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-chirurgie-programmee/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-choisir-courtier-conseil/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-comparer-devis-methode/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-deces-rapatriement-depouille/",
+      "destination": "/assurances-rapatriement/deces-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-declaration-sinistre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-degats-eaux-expatrie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-franchise-comprendre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-garantie-decouverte-comprendre/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-habitation-locataire-colombie/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-invalidite-independant/",
+      "destination": "/protection-prevoyance/garantie-invalidite/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-maternite-expatriee/",
+      "destination": "/assurances-rapatriement/grossesse-naissance-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-medicaments-chroniques/",
+      "destination": "/assurances-rapatriement/traitement-long-cours/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-mutualiste-avantages-limites/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-prevoyance-salarie-france/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-protection-juridique-colombie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-resiliation-contrat-expatrie/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-responsabilite-civile-famille/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-sante-enfant-expatrie/",
+      "destination": "/assurances-rapatriement/enfants-scolarises-assurance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/assurances-vol-domicile-france-vacant/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bagages-vol-assurance-expatrie-declarer/",
+      "destination": "/assurances-rapatriement/assurance-voyage-ou-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/banque-compte-bresil-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/banque-compte-mexique-expatrie-premiers-pas/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/banque-epargne-mexique-ou-france/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bilan-expatriation-avant-decision/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bilan-patrimonial-avant-expatriation/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bogota-medellin-cartagena-comparatif/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bourse-colombie-acces-expatrie/",
+      "destination": "/amerique-latine/colombie/bourse-colombie-acces-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/budget-premiere-annee-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/bus-interurbain-colombie-voyager-entre-villes/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cafe-region-eje-cafetero-visiter/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/calendrier-realiste-depart-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cartagena-vivre-expatrie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/carte-vitale-cpam-expatrie-droits/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cartes-bancaires-retraits-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cdb-lci-lca-bresil-comparatif/",
+      "destination": "/amerique-latine/bresil/cdb-lci-lca-bresil-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cedula-de-extranjeria-guide/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cetes-mexique-epargne-expatrie/",
+      "destination": "/amerique-latine/mexique/cetes-mexique-epargne-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/change-devises-expatrie-gestion/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/changer-categorie-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/changer-de-residence-fiscale/",
+      "destination": "/fiscalite-residence/residence-fiscale-cesser-residence-francaise/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/changer-de-ville-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/checklist-assurances-avant-depart/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/checklist-depart-expatriation-france/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/checklist-documents-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comment-nous-travaillons-pas-a-pas/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/communaute-francaise-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comparatif-cdt-colombie-depot-terme/",
+      "destination": "/amerique-latine/colombie/comparatif-cdt-colombie-depot-terme/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comparer-deux-pays-fiscalite-protection/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comparer-devis-assurance-expatrie/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comparer-mexique-bresil-chili-expatrie/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/comparer-pays-amerique-latine-projet/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/compte-bancaire-depuis-letranger/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/compte-professionnel-colombie-entreprise/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/compte-titres-depuis-letranger/",
+      "destination": "/epargne-investissement/compte-titres-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/contrat-cdi-france-expatrie-conge-sans-solde/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/convention-fiscale-france-colombie/",
+      "destination": "/fiscalite-residence/lire-convention-fiscale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cout-accompagnement-expatriation-colombie/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cout-de-la-vie-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cout-sante-amerique-latine-expatrie-comparer/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/couts-erreurs-expatriation-mal-preparee/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/couverture-sante-quitter-securite-sociale/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/credit-immobilier-depuis-l-etranger/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/creer-entreprise-sas-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/creer-structure-juridique-colombie-vs-france/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/crypto-actifs-a-l-etranger/",
+      "destination": "/epargne-investissement/crypto-actifs-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cryptoactifs-expatrie-declaration/",
+      "destination": "/epargne-investissement/crypto-actifs-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/culture-savoir-vivre-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cumul-retraite-cotisations-etranger/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/deces-expatrie-premiers-gestes/",
+      "destination": "/assurances-rapatriement/deces-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/declaration-revenus-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/declaration-revenus-etranger-france/",
+      "destination": "/fiscalite-residence/annee-du-depart-declarations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/declarer-comptes-contrats-etranger/",
+      "destination": "/fiscalite-residence/declarer-comptes-contrats-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/demenagement-international-france-colombie-conteneur/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/demenager-animal-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/demenager-avec-enfants-adolescents-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/demenager-quitter-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/dollarisation-equateur-vivre-au-quotidien/",
+      "destination": "/amerique-latine/equateur/dollarisation-equateur-vivre-au-quotidien/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/donation-biens-amerique-latine-anticipation/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/dossier-medical-expatrie-transfert/",
+      "destination": "/assurances-rapatriement/traitement-long-cours/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/employee-maison-colombie-contrat/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/employeur-francais-expatrie-salarie-contrat/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/enfants-garde-pension-apres-depart/",
+      "destination": "/protection-prevoyance/enfants-garde-pension-alimentaire/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/epargne-banque-francaise-expatrie/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/epargne-de-precaution-expatrie/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/eps-affiliation-sante-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/equipements-electriques-colombie-voltage/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/erreurs-assurances-expatrie-a-eviter/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/erreurs-entrepreneur-colombie-premiere-annee/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/erreurs-premier-mois-expatrie-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/erreurs-visa-colombie-refus-motifs/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/espagnol-colombien-apprendre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/etudiant-francais-a-l-etranger/",
+      "destination": "/assurances-rapatriement/etudiant-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/expatriation-en-famille-accompagnement/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/expatriation-famille-premiere-annee/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/expatriee-seule-colombie-conseils/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/facturer-clients-france-depuis-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/faire-seul-ou-accompagne-expatriation-colombie/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/famille-expatriee-protection-enfants/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fii-fonds-immobiliers-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/fii-fonds-immobiliers-bresil-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-assurance-credit-epargne/",
+      "destination": "/protection-prevoyance/assurance-emprunteur-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-banque-france-fermeture-compte/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-budget-famille-expatriee/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-cautionnement-garant-france/",
+      "destination": "/epargne-investissement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-change-taux-marge/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-compte-france-cartes-etranger/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-compte-joint-conjoint/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-credit-consommation-expatrie/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-deces-compte-etranger/",
+      "destination": "/transmission-succession/comptes-contrats-defunt-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-declaration-patrimoine-etranger/",
+      "destination": "/fiscalite-residence/declarer-comptes-contrats-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-documents-a-conserver/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-donation-immobilier-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-dons-famille-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-epargne-retraite-expatrie/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-factures-euros-pesos/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-fonds-euro-expatrie/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-ifi-expatrie/",
+      "destination": "/fiscalite-residence/ifi-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-impot-revenu-conjoint-colombien/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-impots-locaux-france-bien/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-investissement-progressif/",
+      "destination": "/epargne-investissement/investir-versements-reguliers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-numerique-securite-comptes/",
+      "destination": "/transmission-succession/actifs-numeriques-succession/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-plus-value-titres-expatrie/",
+      "destination": "/epargne-investissement/compte-titres-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-risques-pays-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-taxe-habitation-residence-secondaire/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/finances-virements-internationaux-comparatif/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-expatrie-colombie/",
+      "destination": "/amerique-latine/colombie/fiscalite-expatrie-colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-francais-resident-bresil/",
+      "destination": "/amerique-latine/bresil/fiscalite-placements-bresil-residence-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-francais-resident-chili/",
+      "destination": "/amerique-latine/chili/fiscalite-francais-resident-chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-francais-resident-mexique/",
+      "destination": "/amerique-latine/mexique/fiscalite-francais-resident-mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-panama-revenus-etrangers-expatrie/",
+      "destination": "/amerique-latine/panama/fiscalite-panama-revenus-etrangers-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-placements-bresil-residence-france/",
+      "destination": "/amerique-latine/bresil/fiscalite-placements-bresil-residence-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fiscalite-residence-amerique-latine-comparer/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fonds-collectifs-colombie-comparatif/",
+      "destination": "/amerique-latine/colombie/fonds-collectifs-colombie-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/fonds-inversion-mexique-comparatif/",
+      "destination": "/amerique-latine/mexique/fonds-inversion-mexique-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/franchises-plafonds-lire-contrat-expatrie/",
+      "destination": "/assurances-rapatriement/lire-tableau-de-garanties/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelance-colombie-clients-locaux/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/garant-codeudor-bail-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/garantie-invalidite-expatrie/",
+      "destination": "/protection-prevoyance/garantie-invalidite/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gastronomie-colombie-decouvrir/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/gerer-son-budget-depuis-letranger/",
+      "destination": "/epargne-investissement/virements-internationaux-cout-reel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/heritage-et-mineurs-expatrie/",
+      "destination": "/transmission-succession/enfants-mineurs-tutelle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/histoire-colombie-reperes-comprendre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/immobilier-france-gerer-depuis-letranger/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/immobilier-mexique-achat-etrangers/",
+      "destination": "/amerique-latine/mexique/immobilier-mexique-achat-etrangers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/immobilier-panama-achat-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/immobilier-uruguay-achat-expatrie/",
+      "destination": "/amerique-latine/uruguay/immobilier-uruguay-achat-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/import-export-colombie-france/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/independant-expatrie-protection/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/inscription-ecole-internationale-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/installation-colombie-logement-banque/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/installation-lima-logement-quartiers/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/installation-mexico-logement-premiers-mois/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/installation-santiago-logement-premiers-mois/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/installation-sao-paulo-rio-logement/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/investir-depuis-letranger-expatrie/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/jours-feries-colombie-calendrier/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/litige-proprietaire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/locations-temporaires-avant-bail-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-charges-factures-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-colocation-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-entretien-reparations/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-etat-des-lieux-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-gaz-eau-electricite/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-immeuble-regles-copropriete/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-internet-fibre-installation/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-resilier-bail-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-securite-appartement/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/logement-voisinage-relations/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/louer-appartement-colombie-bail/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/louer-ou-garder-son-bien-en-france/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/medecin-generaliste-colombie-premiere-consultation/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/meubler-appartement-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/micro-entreprise-france-depuis-letranger/",
+      "destination": "/fiscalite-residence/micro-entreprise-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/musees-culture-bogota-medellin/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/musique-salsa-cumbia-decouvrir/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mutuelle-francaise-expatrie-maintenir-couverture/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/naissance-a-letranger-declarer-enfant-assurance/",
+      "destination": "/assurances-rapatriement/grossesse-naissance-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nature-parcs-colombie-randonnee/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/optimiser-cotisations-retraite-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ouvrir-compte-bancaire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/paiements-numeriques-colombie-nequi-daviplata/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-actifs-numeriques-deces/",
+      "destination": "/transmission-succession/actifs-numeriques-succession/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-actions-gratuites-expatrie/",
+      "destination": "/epargne-investissement/actions-gratuites-stock-options/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-anniversaire-bilan/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-assurance-vie-beneficiaire/",
+      "destination": "/transmission-succession/clause-beneficiaire-assurance-vie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-cabinet-questions-avant-engagement/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-coffre-documents/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-conjoints-regime-matrimonial/",
+      "destination": "/transmission-succession/regime-matrimonial-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-conseil-independant-comparer/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-diagnostic-annuel/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-diversification-geographique/",
+      "destination": "/epargne-investissement/placement-local-ou-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-divorce-expatrie/",
+      "destination": "/transmission-succession/divorce-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-dons-manuels-anticipation/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-epargne-enfants-etude/",
+      "destination": "/epargne-investissement/epargne-etudes-enfants/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-erreurs-frequentes/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-expatrie-guide/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-fonds-investissement-expatrie/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-heritage-colombie-francais/",
+      "destination": "/transmission-succession/succession-hors-union-europeenne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-inventaire-actifs/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-lettre-intention/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-liquidites-pilotage/",
+      "destination": "/epargne-investissement/epargne-de-precaution-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-mandat-protection-future/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-objectifs-clarifier/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-pacs-expatrie/",
+      "destination": "/protection-prevoyance/couple-pacse-non-marie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-protection-famille-revenu/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-resume-decisions/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-retour-anticipe/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-succession-biens-colombie/",
+      "destination": "/amerique-latine/colombie/patrimoine-succession-biens-colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-testament-international/",
+      "destination": "/transmission-succession/testament-international/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-tutelle-enfants-mineurs/",
+      "destination": "/transmission-succession/enfants-mineurs-tutelle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-usufruit-nue-propriete/",
+      "destination": "/transmission-succession/demembrement-propriete/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/patrimoine-vie-apres-expatriation/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pays-voisins-depuis-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pea-apres-depart-etranger/",
+      "destination": "/epargne-investissement/pea-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pea-expatrie-conserver-depuis-letranger/",
+      "destination": "/epargne-investissement/pea-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pension-volontaire-colombie-expatrie/",
+      "destination": "/amerique-latine/colombie/pension-volontaire-colombie-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/per-epargne-retraite-apres-depart/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/permis-de-conduire-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/perte-emploi-expatrie-colombie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/perte-emploi-expatrie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pharmacies-medicaments-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/preparer-premier-appel-expatriation/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/preparer-son-retour-patrimoine/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pret-immobilier-expatrie-financement/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/previdencia-privee-pgbl-vgbl-bresil/",
+      "destination": "/amerique-latine/bresil/previdencia-privee-pgbl-vgbl-bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/procuration-mandataire-gestion-depuis-etranger/",
+      "destination": "/protection-prevoyance/mandat-protection-future-procurations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/protection-juridique-expatrie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/quand-appeler-accompagnateur-deja-sur-place/",
+      "destination": "/accompagnement/deja-installe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/quartiers-bogota-guide/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/quartiers-medellin-guide/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/questions-avant-choisir-accompagnateur-expatriation/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/rapatriement-cout-reel/",
+      "destination": "/assurances-rapatriement/cout-rapatriement-sanitaire/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/reconversion-professionnelle-expatriation-formations/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/renouveler-visa-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/residence-fiscale-francais-expatrie/",
+      "destination": "/fiscalite-residence/residence-fiscale-cesser-residence-francaise/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/responsabilite-civile-expatrie/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retour-en-europe-patrimoine/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retour-en-france-fiscalite/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retraite-complementaire-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retraite-francaise-pays-amerique-latine-comparer/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retraite-francaise-versee-a-l-etranger/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/retraite-mexique-cotisations-francaises-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ruta-arrivee-aeroport-bogota-premiers-jours/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-a-chypre/",
+      "destination": "/europe/chypre/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-a-malte/",
+      "destination": "/europe/malte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-canada/",
+      "destination": "/amerique-du-nord/canada/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-danemark/",
+      "destination": "/europe/danemark/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-luxembourg/",
+      "destination": "/europe/luxembourg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-maroc/",
+      "destination": "/afrique/maroc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-portugal/",
+      "destination": "/europe/portugal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-au-royaume-uni/",
+      "destination": "/europe/royaume-uni/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-aux-emirats-arabes-unis/",
+      "destination": "/moyen-orient/emirats-arabes-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-aux-pays-bas/",
+      "destination": "/europe/pays-bas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-allemagne/",
+      "destination": "/europe/allemagne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-autriche/",
+      "destination": "/europe/autriche/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-belgique/",
+      "destination": "/europe/belgique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-bulgarie/",
+      "destination": "/europe/bulgarie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-croatie/",
+      "destination": "/europe/croatie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-espagne/",
+      "destination": "/europe/espagne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-estonie/",
+      "destination": "/europe/estonie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-finlande/",
+      "destination": "/europe/finlande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-france/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-grece/",
+      "destination": "/europe/grece/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-hongrie/",
+      "destination": "/europe/hongrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-irlande/",
+      "destination": "/europe/irlande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-italie/",
+      "destination": "/europe/italie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-lettonie/",
+      "destination": "/europe/lettonie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-lituanie/",
+      "destination": "/europe/lituanie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-norvege/",
+      "destination": "/europe/norvege/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-pologne/",
+      "destination": "/europe/pologne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-roumanie/",
+      "destination": "/europe/roumanie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-slovaquie/",
+      "destination": "/europe/slovaquie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-slovenie/",
+      "destination": "/europe/slovenie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-suede/",
+      "destination": "/europe/suede/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-suisse/",
+      "destination": "/europe/suisse/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/s-installer-en-tchequie/",
+      "destination": "/europe/tchequie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saison-des-pluies-colombie-guide/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/salarie-detache-ou-expatrie-contrat/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-bresil-sus-assurance-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-chili-fonasa-isapre-expatrie/",
+      "destination": "/amerique-latine/chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-costa-rica-ccss-assurance-expatrie/",
+      "destination": "/amerique-latine/costa-rica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-expatries-colombie-assurance/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-mentale-expatrie-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-mexique-imss-assurance-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sante-uruguay-mutualistas-expatrie/",
+      "destination": "/amerique-latine/uruguay/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sci-immobilier-expatrie-structure/",
+      "destination": "/epargne-investissement/sci-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/scolariser-enfants-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/securite-expatrie-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/soins-dentaires-colombie-bien-choisir/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/soins-medicaux-prive-colombie-cliniques/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/statut-non-resident-france-consequences/",
+      "destination": "/fiscalite-residence/non-resident-fiscal-france/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-argentine-francais-expatrie/",
+      "destination": "/amerique-latine/argentine/succession-argentine-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-bresil-inventario-expatrie/",
+      "destination": "/amerique-latine/bresil/succession-bresil-inventario-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-chili-francais-expatrie/",
+      "destination": "/amerique-latine/chili/succession-chili-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-expatrie-reglement-europeen/",
+      "destination": "/transmission-succession/succession-union-europeenne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-expatrie/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/succession-mexique-francais-expatrie/",
+      "destination": "/amerique-latine/mexique/succession-mexique-francais-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/telephonie-internet-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/teletravail-depuis-l-etranger/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/teletravail-salarie-depuis-colombie/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tesouro-direto-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/tesouro-direto-bresil-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/testament-amerique-latine-francais/",
+      "destination": "/transmission-succession/testament-international/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/titres-tes-uvr-colombie-inflation/",
+      "destination": "/amerique-latine/colombie/titres-tes-uvr-colombie-inflation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/traduction-apostille-documents-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/transmission-patrimoine-donation-expatrie/",
+      "destination": "/transmission-succession/donation-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/transports-colombie-taxi-securite/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-business-plan-expatrie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-chomage-independant/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-clauses-mobilite/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-conges-maternite-independant/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-cotisations-independant-france/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-cv-format-colombien/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-entretien-embauche-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-equilibre-vie-pro/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-facture-electronique-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-fiscalite-activite-bilingue/",
+      "destination": "/fiscalite-residence/micro-entreprise-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-freelance-contrats-clients/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-freelance-plateformes/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-langue-anglais-espagnol/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-negociation-contrat-expatriation/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-pension-retraite-colombie/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-recherche-emploi-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-reconnaissance-experience-etranger/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-reseau-professionnel-expatrie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-retour-emploi-france/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-retraite-anticipee-expatrie/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-stage-jeunes-expatries/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-startup-colombie-ecosysteme/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-teletravail-contrat-avenant/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travail-tresorerie-activite-latam/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travailler-en-colombie-statut/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/travailleur-frontalier-suisse-luxembourg/",
+      "destination": "/fiscalite-residence/frontalier-suisse-luxembourg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tva-iva-colombie-achats-taxes-quotidiennes/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/udibonos-mexique-protection-inflation/",
+      "destination": "/amerique-latine/mexique/udibonos-mexique-protection-inflation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/urgences-medicales-colombie-reflexes/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/uruguay-placements-expatrie-comparatif/",
+      "destination": "/amerique-latine/uruguay/uruguay-placements-expatrie-comparatif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vendre-bien-immobilier-france-expatrie-plus-value/",
+      "destination": "/fiscalite-residence/vendre-bien-france-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-animaux-domestiques/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-budget-hebdo/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-climat-maison/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-clubs-sport/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-courses-marches-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-eau-potable-hygiene/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-famille-visite/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-jardin-balcon/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-pharmacie-achats/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-supermarche-colombie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vie-quotidienne-transport-securite-nuit/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-altitude-climat-comparer/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-barranquilla-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-bogota-quartiers-chapinero/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-bogota-teusaquillo/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-bogota-usaquen/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-bogota-vs-medellin-travail/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-bucaramanga-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-cali-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-cartagena-centro-historico/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-ecoles-hopitaux-proximite/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-manizales-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-medellin-el-poblado/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-medellin-envigado/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-medellin-laureles/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-pereira-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-petites-villes-comparer/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-santa-marta-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-securite-quartiers-methode/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-transport-public-metro/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/villes-tunja-vivre/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-colombie-guide-complet/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-investisseur-entrepreneur-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-nomade-numerique-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-rentier-pensionne-colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-argentine-expatrie/",
+      "destination": "/amerique-latine/argentine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-bresil-expatrie/",
+      "destination": "/amerique-latine/bresil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-chili-expatrie/",
+      "destination": "/amerique-latine/chili/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-costa-rica-expatrie/",
+      "destination": "/amerique-latine/costa-rica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-equateur-expatrie/",
+      "destination": "/amerique-latine/equateur/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-mexique-expatrie/",
+      "destination": "/amerique-latine/mexique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-panama-expatrie/",
+      "destination": "/amerique-latine/panama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-paraguay-expatrie/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-perou-expatrie/",
+      "destination": "/amerique-latine/perou/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visa-residence-uruguay-expatrie/",
+      "destination": "/amerique-latine/uruguay/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vivre-en-altitude-bogota-sante/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vivre-seul-retraite-colombie-pensionne-quotidien/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/voter-depuis-letranger-elections-francaises/",
+      "destination": "/amerique-latine/",
+      "statusCode": 301
+    },
+    {
+      "source": "/colombie/",
+      "destination": "/amerique-latine/colombie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/deja-sur-place/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/",
+      "destination": "/europe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/assurance-vie-apres-expatriation/",
+      "destination": "/epargne-investissement/assurance-vie-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/bilan-patrimonial-avant-expatriation/",
+      "destination": "/accompagnement/avant-le-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/changer-de-residence-fiscale/",
+      "destination": "/fiscalite-residence/residence-fiscale-cesser-residence-francaise/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/comparer-deux-pays-fiscalite-protection/",
+      "destination": "/fiscalite-residence/comparer-deux-pays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/comparer-devis-assurance-expatrie/",
+      "destination": "/assurances-rapatriement/comparer-devis-assurance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/compte-bancaire-depuis-letranger/",
+      "destination": "/epargne-investissement/banque-francaise-non-resident/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/couverture-sante-quitter-securite-sociale/",
+      "destination": "/assurances-rapatriement/quitter-securite-sociale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/credit-immobilier-depuis-l-etranger/",
+      "destination": "/epargne-investissement/credit-immobilier-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/crypto-actifs-a-l-etranger/",
+      "destination": "/epargne-investissement/crypto-actifs-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/deces-expatrie-premiers-gestes/",
+      "destination": "/assurances-rapatriement/deces-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/declarer-comptes-contrats-etranger/",
+      "destination": "/fiscalite-residence/declarer-comptes-contrats-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/dossier-medical-expatrie-transfert/",
+      "destination": "/assurances-rapatriement/traitement-long-cours/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/enfants-garde-pension-apres-depart/",
+      "destination": "/protection-prevoyance/enfants-garde-pension-alimentaire/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/etudiant-francais-a-l-etranger/",
+      "destination": "/assurances-rapatriement/etudiant-a-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/famille-expatriee-protection-enfants/",
+      "destination": "/protection-prevoyance/famille-expatriee-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/independant-expatrie-protection/",
+      "destination": "/protection-prevoyance/independant-expatrie-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/louer-ou-garder-son-bien-en-france/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/pea-apres-depart-etranger/",
+      "destination": "/epargne-investissement/pea-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/per-epargne-retraite-apres-depart/",
+      "destination": "/epargne-investissement/per-apres-depart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/perte-emploi-expatrie/",
+      "destination": "/protection-prevoyance/perte-emploi-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/retour-en-europe-patrimoine/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/retraite-francaise-versee-a-l-etranger/",
+      "destination": "/epargne-investissement/retraite-francaise-versee-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-a-chypre/",
+      "destination": "/europe/chypre/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-a-malte/",
+      "destination": "/europe/malte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-au-danemark/",
+      "destination": "/europe/danemark/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-au-luxembourg/",
+      "destination": "/europe/luxembourg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-au-portugal/",
+      "destination": "/europe/portugal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-au-royaume-uni/",
+      "destination": "/europe/royaume-uni/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-aux-pays-bas/",
+      "destination": "/europe/pays-bas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-allemagne/",
+      "destination": "/europe/allemagne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-autriche/",
+      "destination": "/europe/autriche/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-belgique/",
+      "destination": "/europe/belgique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-bulgarie/",
+      "destination": "/europe/bulgarie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-croatie/",
+      "destination": "/europe/croatie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-espagne/",
+      "destination": "/europe/espagne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-estonie/",
+      "destination": "/europe/estonie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-finlande/",
+      "destination": "/europe/finlande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-france/",
+      "destination": "/fiscalite-residence/retour-en-france-fiscal-patrimonial/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-grece/",
+      "destination": "/europe/grece/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-hongrie/",
+      "destination": "/europe/hongrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-irlande/",
+      "destination": "/europe/irlande/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-italie/",
+      "destination": "/europe/italie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-lettonie/",
+      "destination": "/europe/lettonie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-lituanie/",
+      "destination": "/europe/lituanie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-norvege/",
+      "destination": "/europe/norvege/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-pologne/",
+      "destination": "/europe/pologne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-roumanie/",
+      "destination": "/europe/roumanie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-slovaquie/",
+      "destination": "/europe/slovaquie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-slovenie/",
+      "destination": "/europe/slovenie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-suede/",
+      "destination": "/europe/suede/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-suisse/",
+      "destination": "/europe/suisse/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/s-installer-en-tchequie/",
+      "destination": "/europe/tchequie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/salarie-detache-ou-expatrie-contrat/",
+      "destination": "/protection-prevoyance/prevoyance-employeur-contrat-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/succession-expatrie-reglement-europeen/",
+      "destination": "/transmission-succession/succession-union-europeenne/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/teletravail-depuis-l-etranger/",
+      "destination": "/fiscalite-residence/teletravail-depuis-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/guides/travailleur-frontalier-suisse-luxembourg/",
+      "destination": "/fiscalite-residence/frontalier-suisse-luxembourg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/",
+      "destination": "/epargne-investissement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/devises-et-revenus-etrangers/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/epargne-et-placements/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/fiscalite-multi-pays/",
+      "destination": "/fiscalite-residence/lire-convention-fiscale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/immobilier-et-biens-en-europe/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/retraite-et-epargne-retraite/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/patrimoine/transmission-et-succession/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/",
+      "destination": "/protection-prevoyance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/dependance/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/habitation-et-biens/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/prevoyance-invalidite-deces/",
+      "destination": "/protection-prevoyance/prevoyance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/rapatriement-et-assistance/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/responsabilite-civile-et-juridique/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/europe/protection/sante-internationale/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/",
+      "destination": "/questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gestion-de-patrimoine-expatries/",
+      "destination": "/epargne-investissement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/",
+      "destination": "/moyen-orient/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-a-bahrein/",
+      "destination": "/moyen-orient/bahrein/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-a-oman/",
+      "destination": "/moyen-orient/oman/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-au-koweit/",
+      "destination": "/moyen-orient/koweit/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-au-qatar/",
+      "destination": "/moyen-orient/qatar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-aux-emirats-arabes-unis/",
+      "destination": "/moyen-orient/emirats-arabes-unis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-en-arabie-saoudite/",
+      "destination": "/moyen-orient/arabie-saoudite/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-en-israel/",
+      "destination": "/moyen-orient/israel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-en-jordanie/",
+      "destination": "/moyen-orient/jordanie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moyen-orient/guides/s-installer-en-turquie/",
+      "destination": "/moyen-orient/turquie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/",
+      "destination": "/epargne-investissement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/devises-et-revenus-etrangers/",
+      "destination": "/epargne-investissement/risque-de-change-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/epargne-et-placements/",
+      "destination": "/epargne-investissement/plan-epargne-investissement-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/fiscalite-multi-pays/",
+      "destination": "/fiscalite-residence/lire-convention-fiscale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/immobilier-et-biens-en-europe/",
+      "destination": "/epargne-investissement/bien-immobilier-france-expatriation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/retraite-et-epargne-retraite/",
+      "destination": "/epargne-investissement/retraite-francaise-cotiser-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patrimoine/transmission-et-succession/",
+      "destination": "/transmission-succession/transmission-expatrie-vue-densemble/",
+      "statusCode": 301
+    },
+    {
+      "source": "/pour-qui/",
+      "destination": "/accompagnement/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/",
+      "destination": "/protection-prevoyance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/dependance/",
+      "destination": "/protection-prevoyance/dependance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/habitation-et-biens/",
+      "destination": "/protection-prevoyance/assurance-habitation-etranger/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/prevoyance-invalidite-deces/",
+      "destination": "/protection-prevoyance/prevoyance-expatrie/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/rapatriement-et-assistance/",
+      "destination": "/assurances-rapatriement/rapatriement-sanitaire-assistance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/responsabilite-civile-et-juridique/",
+      "destination": "/protection-prevoyance/responsabilite-civile-protection-juridique/",
+      "statusCode": 301
+    },
+    {
+      "source": "/protection/sante-internationale/",
+      "destination": "/assurances-rapatriement/assurance-sante-internationale/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tarifs/",
+      "destination": "/accompagnement/#tarifs",
+      "statusCode": 301
+    }
+  ]
 }

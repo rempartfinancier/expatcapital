@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="a10-t a10-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<title id="a10-t">Décomposition du coût d'un virement de 10 000 euros, exemple fictif</title>
+<desc id="a10-d">Deux offres fictives pour envoyer 10 000 euros vers le Mexique. L'offre A affiche 15 euros de frais mais cache environ 300 euros de marge sur le taux, soit un coût total d'environ 325 euros. L'offre B affiche 25 euros de frais, avec une marge d'environ 50 euros, soit un coût total d'environ 75 euros.</desc>
+<text x="130" y="90" text-anchor="end" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Offre A</text>
+<path d="M140 64 C148 61 156 66 164 63 L164 104 C156 107 148 102 140 105 Z" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<path d="M164 64 C321 61 478 66 636 63 L636 104 C478 107 321 102 164 105 Z" fill="var(--crayon-pale)" stroke="var(--bleu)"/>
+<path d="M636 64 C641 61 646 66 651 63 L651 104 C646 107 641 102 636 105 Z" fill="var(--papier-2)" stroke="var(--bleu)"/>
+<text x="661.4121212121212" y="90" text-anchor="start" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">≈ 325 €</text>
+<text x="130" y="180" text-anchor="end" font-weight="700" font-size="14" stroke="none" fill="var(--encre)">Offre B</text>
+<path d="M140 154 C153 151 166 156 179 153 L179 194 C166 197 153 192 140 195 Z" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<path d="M179 154 C206 151 232 156 258 153 L258 194 C232 197 206 192 179 195 Z" fill="var(--crayon-pale)" stroke="var(--bleu)"/>
+<text x="268.0242424242424" y="180" text-anchor="start" font-weight="700" font-size="13" stroke="none" fill="var(--encre)">≈ 75 €</text>
+<rect x="140" y="236" width="16" height="16" fill="var(--ciel-pale)" stroke="var(--bleu)"/>
+<text x="164" y="249" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Frais affichés</text>
+<rect x="325" y="236" width="16" height="16" fill="var(--crayon-pale)" stroke="var(--bleu)"/>
+<text x="349" y="249" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Marge sur le taux</text>
+<rect x="510" y="236" width="16" height="16" fill="var(--papier-2)" stroke="var(--bleu)"/>
+<text x="534" y="249" text-anchor="start" font-size="13" stroke="none" fill="var(--texte)">Banque intermédiaire</text>
+<text x="140" y="282" text-anchor="start" font-size="12" stroke="none" fill="var(--gris)">Exemple fictif, chiffres inventés pour illustrer. Axe à zéro, même échelle pour les deux barres.</text>
+</svg>

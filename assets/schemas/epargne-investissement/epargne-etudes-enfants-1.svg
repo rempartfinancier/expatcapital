@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" class="et17" role="img" aria-labelledby="et17-t et17-d">
+<title id="et17-t">Frise de 0 à 24 ans : les besoins d'argent d'un enfant et l'horizon de l'épargne</title>
+<desc id="et17-d">Frise de la naissance à 24 ans en trois périodes : de 0 à 11 ans peu de dépenses et un horizon long, de 12 à 17 ans le lycée et la préparation du choix d'études, de 18 à 22 ans les études supérieures avec le besoin le plus fort et la monnaie du pays d'études. Plus l'enfant approche des études, plus l'horizon se raccourcit.</desc>
+<style>
+.et17{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.et17 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.et17 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.et17 .papier{fill:var(--papier,#F6F3EC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.et17 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.et17 .vide{fill:#fff;stroke:var(--gris,#5A6474);stroke-width:1.5;stroke-dasharray:5 4;stroke-linejoin:round}
+.et17 .barre{fill:var(--bleu,#1F5476);stroke:none}
+.et17 .barre2{fill:var(--ciel,#8BCFF2);stroke:var(--bleu,#1F5476);stroke-width:1.5}
+.et17 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.et17 .crayon{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.et17 .fil{stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.et17 .t{font-size:14px;fill:var(--texte,#1C2433)}
+.et17 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.et17 .w{font-size:14px;font-weight:600;fill:#fff}
+.et17 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.et17 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.et17 .a{font:italic 14px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.et17 .ti{font-size:17px;font-weight:600;fill:var(--encre,#0A1628)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="426" rx="4"/>
+<text class="ti" x="24" y="36">De la naissance aux études supérieures</text>
+<text class="g" x="24" y="58">Les besoins montent, l'horizon de placement se raccourcit.</text>
+<path class="boite" d="M43.0 90.6 Q200.0 89.1 357.0 90.4 Q360.8 90.6 360.0 93 Q360.9 123.0 359.7 153 Q360.0 156 357.0 155.6 Q200.0 157 43.0 156 Q39.2 155.7 40.0 153 Q39.1 123.0 40.3 93 Q40.0 90 43.0 90.6Z"/>
+<text class="t b" x="200.0" y="118" text-anchor="middle">Petite enfance et école</text>
+<text class="g" x="200.0" y="142" text-anchor="middle">Peu de dépenses de scolarité</text>
+<path class="papier" d="M363.0 90.6 Q440.0 89.1 517.0 90.4 Q520.8 90.6 520.0 93 Q520.9 123.0 519.7 153 Q520.0 156 517.0 155.6 Q440.0 157 363.0 156 Q359.2 155.7 360.0 153 Q359.1 123.0 360.3 93 Q360.0 90 363.0 90.6Z"/>
+<text class="t b" x="440.0" y="118" text-anchor="middle">Collège et lycée</text>
+<text class="g" x="440.0" y="142" text-anchor="middle">Choix du pays d'études</text>
+<path class="alerte" d="M523.0 90.6 Q586.6666666666667 89.1 650.3333333333334 90.4 Q654.1333333333333 90.6 653.3333333333334 93 Q654.2333333333333 123.0 653.0333333333334 153 Q653.3333333333334 156 650.3333333333334 155.6 Q586.6666666666667 157 523.0 156 Q519.2 155.7 520.0 153 Q519.1 123.0 520.3 93 Q520.0 90 523.0 90.6Z"/>
+<text class="t b" x="586.6666666666667" y="112" text-anchor="middle">Études</text>
+<text class="t b" x="586.6666666666667" y="128" text-anchor="middle">supérieures</text>
+<text class="g" x="586.6666666666667" y="148" text-anchor="middle">Besoin maximal</text>
+<path class="trait" d="M40 190 Q360.0 190.0 680 190"/>
+<path class="trait" d="M40.0 184 Q40.0 190.0 40.0 196"/>
+<text class="g" x="40.0" y="214" text-anchor="middle">0 ans</text>
+<path class="trait" d="M200.0 184 Q200.0 190.0 200.0 196"/>
+<text class="g" x="200.0" y="214" text-anchor="middle">6 ans</text>
+<path class="trait" d="M360.0 184 Q360.0 190.0 360.0 196"/>
+<text class="g" x="360.0" y="214" text-anchor="middle">12 ans</text>
+<path class="trait" d="M520.0 184 Q520.0 190.0 520.0 196"/>
+<text class="g" x="520.0" y="214" text-anchor="middle">18 ans</text>
+<path class="trait" d="M680.0 184 Q680.0 190.0 680.0 196"/>
+<text class="g" x="680.0" y="214" text-anchor="middle">24 ans</text>
+<text class="h" x="24" y="252">Horizon avant le besoin</text>
+<path class="crayon" d="M40 276 Q363.0 273.0 680 276"/>
+<path class="crayon" d="M680 276 L671.9 279.8"/>
+<path class="crayon" d="M680 276 L671.9 272.2"/>
+<text class="g" x="40" y="300">long : plus de 10 ans</text>
+<text class="g" x="280" y="300">moyen : 3 à 10 ans</text>
+<text class="g" x="520" y="300">court : moins de 3 ans</text>
+<text class="h" x="24" y="342">Ce que l'horizon suggère de vérifier (sans promesse de rendement)</text>
+<text class="t" x="24" y="366">Long : la part de l'épargne qui peut supporter des variations de valeur, et les frais du contrat.</text>
+<text class="t" x="24" y="388">Court : la monnaie du pays d'études, et des fonds disponibles à la date de la première échéance.</text>
+<text class="a" x="24" y="414">Exemple d'illustration : les âges sont des repères, pas des règles.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" class="pp1" role="img" aria-labelledby="pp1-t pp1-d">
+<title id="pp1-t">Avant et après le départ : ce qui peut tomber</title>
+<desc id="pp1-d">Trois protections d'un salarié en France (régime de base, prévoyance de l'employeur, contrat personnel) et ce qu'elles deviennent après un départ à l'étranger : chacune peut s'interrompre ou se réduire et doit être vérifiée par écrit.</desc>
+<style>
+.pp1{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pp1 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pp1 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp1 .vide{fill:url(#pp1h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp1 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp1 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp1 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp1 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.pp1 .b{font-weight:700;fill:var(--encre,#0A1628)}
+.pp1 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.pp1 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.pp1 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.pp1 .pt{fill:var(--encre,#0A1628)}
+.pp1 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+</style>
+<defs><pattern id="pp1h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<rect class="fond" x="2" y="2" width="716" height="396" rx="4"/>
+<text class="h" x="30" y="38">AVANT LE DÉPART : vous résidez en France</text>
+<text class="h" x="390" y="38">APRÈS LE DÉPART : à l'étranger</text>
+<path class="boite" d="M29.5 61.0Q180.0 62.4 328.8 62.1Q329.6 100.0 328.8 138.0Q180.0 136.7 29.8 136.8Q28.9 100.0 29.8 62.9Z"/>
+<text class="t b" x="46" y="92">Régime de base</text>
+<text class="g" x="46" y="116">indemnités, pension, capital décès</text>
+<path class="trait" d="M338 100Q357.5 98.9 380 100M371.9 103.9L380 100L372.3 95.3"/>
+<path class="vide" d="M390.4 63.3Q540.0 62.2 689.7 63.3Q688.7 100.0 691.0 137.4Q540.0 137.0 388.9 137.5Q390.9 100.0 389.1 62.2Z"/>
+<text class="t b" x="406" y="92">Selon l'affiliation conservée</text>
+<text class="g" x="406" y="116">à confirmer auprès de la caisse</text>
+<path class="boite" d="M30.4 157.6Q180.0 158.1 328.8 156.8Q329.2 196.0 330.5 233.8Q180.0 233.5 30.2 233.9Q29.4 196.0 30.8 158.6Z"/>
+<text class="t b" x="46" y="188">Prévoyance de l'employeur</text>
+<text class="g" x="46" y="212">contrat collectif, selon l'entreprise</text>
+<path class="trait" d="M338 196Q358.0 196.3 380 196M372.2 200.4L380 196L372.0 191.8"/>
+<path class="vide" d="M390.1 159.1Q540.0 158.6 689.4 159.3Q688.9 196.0 689.8 234.7Q540.0 233.0 390.0 232.7Q390.5 196.0 390.7 158.2Z"/>
+<text class="t b" x="406" y="188">Prend souvent fin avec le contrat</text>
+<text class="g" x="406" y="212">ou ne couvre pas le territoire</text>
+<path class="boite" d="M31.1 253.5Q180.0 254.5 330.3 254.2Q329.9 292.0 331.0 331.2Q180.0 329.9 30.5 328.8Q30.6 292.0 30.4 255.4Z"/>
+<text class="t b" x="46" y="284">Contrat personnel</text>
+<text class="g" x="46" y="308">garanties choisies pour le foyer</text>
+<path class="trait" d="M338 292Q360.3 291.1 380 292M371.9 296.0L380 292L372.3 287.3"/>
+<path class="vide" d="M389.7 254.5Q540.0 252.7 689.9 253.1Q688.9 292.0 688.8 330.8Q540.0 329.0 389.3 329.7Q391.0 292.0 388.8 253.9Z"/>
+<text class="t b" x="406" y="284">Valable si le pays est déclaré</text>
+<text class="g" x="406" y="308">exclusions et résidence à relire</text>
+<text class="a" x="30" y="356">Hachures : protection qui peut s'interrompre ou se réduire.</text>
+<text class="g" x="30" y="380">Chaque ligne se vérifie par écrit, auprès de l'organisme concerné.</text>
+</svg>

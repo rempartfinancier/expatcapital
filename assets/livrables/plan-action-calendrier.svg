@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" class="lv" role="img" aria-labelledby="lv3-t lv3-d">
+<title id="lv3-t">Plan d'action daté et calendrier des échéances (exemple fictif)</title>
+<desc id="lv3-d">Maquette d'un livrable : quatre actions classées par ordre avec leur date cible et leur responsable, puis une frise des douze mois de l'année avec les échéances à ne pas manquer, dont les déclarations de revenus en mai et juin.</desc>
+<style>
+.lv{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.lv .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.lv .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.5;stroke-linejoin:round}
+.lv .vide{fill:#fff;stroke:var(--gris,#5A6474);stroke-width:1.5;stroke-dasharray:5 4}
+.lv .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.lv .fil{stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.lv .t{font-size:15px;fill:var(--texte,#1C2433)}
+.lv .b{font-weight:600;fill:var(--encre,#0A1628)}
+.lv .g{font-size:13px;fill:var(--gris,#5A6474)}
+.lv .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.lv .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.lv .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.lv .ok{fill:var(--vert,#2F6B4F)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="446" rx="4"/>
+<text class="t b" x="24" y="38" style="font-size:18px">Plan d'action et échéances</text>
+<text class="a" x="540" y="38">exemple, dates inventées</text>
+<text class="h" x="24" y="76">DATE</text><text class="h" x="120" y="76">ACTION</text><text class="h" x="540" y="76">QUI</text>
+<line x1="24" y1="88" x2="696" y2="88" stroke="var(--encre,#0A1628)" stroke-width="1.75"/>
+<text class="t b" x="24" y="118">15 janv.</text><text class="t" x="120" y="118">Mettre à jour le bénéficiaire</text><text class="t" x="540" y="118">Vous</text>
+<line class="fil" x1="24" y1="134" x2="696" y2="134"/>
+<text class="t b" x="24" y="164">28 févr.</text><text class="t" x="120" y="164">Comparer trois contrats d'invalidité</text><text class="t" x="540" y="164">Expat Capital</text>
+<line class="fil" x1="24" y1="180" x2="696" y2="180"/>
+<text class="t b" x="24" y="210">31 mars</text><text class="t" x="120" y="210">Rédiger le testament local</text><text class="t" x="540" y="210">Notaire local</text>
+<line class="fil" x1="24" y1="226" x2="696" y2="226"/>
+<text class="t b" x="24" y="256">30 avr.</text><text class="t" x="120" y="256">Réunir les justificatifs fiscaux</text><text class="t" x="540" y="256">Vous</text>
+<line x1="24" y1="272" x2="696" y2="272" stroke="var(--encre,#0A1628)" stroke-width="1.75"/>
+<text class="t b" x="24" y="312" style="font-size:18px">Calendrier des échéances</text>
+<line class="trait" x1="36" y1="400" x2="684" y2="400"/>
+<g class="g" text-anchor="middle" style="font-size:13px">
+<text x="54" y="428">Jan</text><text x="108" y="428">Fév</text><text x="162" y="428">Mar</text><text x="216" y="428">Avr</text><text x="270" y="428">Mai</text><text x="324" y="428">Juin</text><text x="378" y="428">Juil</text><text x="432" y="428">Août</text><text x="486" y="428">Sep</text><text x="540" y="428">Oct</text><text x="594" y="428">Nov</text><text x="648" y="428">Déc</text></g>
+<g stroke="var(--encre,#0A1628)" stroke-width="1.5" stroke-linecap="round"><path d="M54 394v12M108 394v12M162 394v12M216 394v12M270 394v12M324 394v12M378 394v12M432 394v12M486 394v12M540 394v12M594 394v12M648 394v12"/></g>
+<circle cx="270" cy="400" r="6" fill="var(--crayon,#A8402A)"/><path class="ac" d="M270 394V346"/><text class="t b" x="276" y="338" text-anchor="end" style="font-size:14px">Déclaration FR</text>
+<circle cx="324" cy="400" r="6" fill="var(--crayon,#A8402A)"/><path class="ac" d="M324 394V346"/><text class="t b" x="318" y="338" style="font-size:14px">Déclaration locale</text>
+<circle cx="486" cy="400" r="6" fill="var(--bleu,#1F5476)"/><path d="M486 394V372" stroke="var(--bleu,#1F5476)" stroke-width="1.75" stroke-linecap="round"/><text class="t b" x="486" y="364" text-anchor="middle" style="font-size:14px">Renouvellement santé</text>
+<circle cx="648" cy="400" r="6" fill="var(--bleu,#1F5476)"/><path d="M648 394V346" stroke="var(--bleu,#1F5476)" stroke-width="1.75" stroke-linecap="round"/><text class="t b" x="654" y="338" text-anchor="end" style="font-size:14px">Versement retraite</text>
+</svg>

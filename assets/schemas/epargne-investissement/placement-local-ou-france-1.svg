@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 524" class="pl19" role="img" aria-labelledby="pl19-t pl19-d">
+<title id="pl19-t">Grille de comparaison en six critères : placement local ou placement en France</title>
+<desc id="pl19-d">Grille à remplir pour comparer un placement local et un placement en France sur six critères : devise, fiscalité, liquidité, garantie des dépôts, transmission et sortie. Chaque critère s'accompagne de la question à poser et de deux cases vides, une par placement.</desc>
+<style>
+.pl19{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pl19 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pl19 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.pl19 .papier{fill:var(--papier,#F6F3EC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.pl19 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.pl19 .vide{fill:#fff;stroke:var(--gris,#5A6474);stroke-width:1.5;stroke-dasharray:5 4;stroke-linejoin:round}
+.pl19 .barre{fill:var(--bleu,#1F5476);stroke:none}
+.pl19 .barre2{fill:var(--ciel,#8BCFF2);stroke:var(--bleu,#1F5476);stroke-width:1.5}
+.pl19 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pl19 .crayon{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pl19 .fil{stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pl19 .t{font-size:14px;fill:var(--texte,#1C2433)}
+.pl19 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.pl19 .w{font-size:14px;font-weight:600;fill:#fff}
+.pl19 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.pl19 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.pl19 .a{font:italic 14px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.pl19 .ti{font-size:17px;font-weight:600;fill:var(--encre,#0A1628)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="520" rx="4"/>
+<text class="ti" x="24" y="36">Six critères, une question chacun</text>
+<text class="g" x="24" y="58">Remplissez une ligne par placement envisagé, avec des éléments écrits et datés.</text>
+<text class="h" x="468" y="92" text-anchor="middle">Local</text>
+<text class="h" x="556" y="92" text-anchor="middle">France</text>
+<text class="h" x="644" y="92" text-anchor="middle">Autre</text>
+<path class="papier" d="M27 104.6 Q366.0 103.1 705 104.4 Q708.8 104.6 708 107 Q708.9 133.0 707.7 159 Q708 162 705 161.6 Q366.0 163 27 162 Q23.2 161.7 24 159 Q23.1 133.0 24.3 107 Q24 104 27 104.6Z"/>
+<text class="t b" x="40" y="129">1  Devise</text>
+<text class="g" x="40" y="149">Dans quelle monnaie dépenserez-vous cet argent ?</text>
+<path class="vide" d="M455 118.6 Q468.0 117.1 481 118.4 Q486.8 118.6 486 123 Q486.9 133.0 485.7 143 Q486 148 481 147.6 Q468.0 149 455 148 Q449.2 147.7 450 143 Q449.1 133.0 450.3 123 Q450 118 455 118.6Z"/>
+<path class="vide" d="M543 118.6 Q556.0 117.1 569 118.4 Q574.8 118.6 574 123 Q574.9 133.0 573.7 143 Q574 148 569 147.6 Q556.0 149 543 148 Q537.2 147.7 538 143 Q537.1 133.0 538.3 123 Q538 118 543 118.6Z"/>
+<path class="vide" d="M631 118.6 Q644.0 117.1 657 118.4 Q662.8 118.6 662 123 Q662.9 133.0 661.7 143 Q662 148 657 147.6 Q644.0 149 631 148 Q625.2 147.7 626 143 Q625.1 133.0 626.3 123 Q626 118 631 118.6Z"/>
+<path class="boite" d="M27 168.6 Q366.0 167.1 705 168.4 Q708.8 168.6 708 171 Q708.9 197.0 707.7 223 Q708 226 705 225.6 Q366.0 227 27 226 Q23.2 225.7 24 223 Q23.1 197.0 24.3 171 Q24 168 27 168.6Z"/>
+<text class="t b" x="40" y="193">2  Fiscalité</text>
+<text class="g" x="40" y="213">Qui taxe les revenus, les gains et la sortie ?</text>
+<path class="vide" d="M455 182.6 Q468.0 181.1 481 182.4 Q486.8 182.6 486 187 Q486.9 197.0 485.7 207 Q486 212 481 211.6 Q468.0 213 455 212 Q449.2 211.7 450 207 Q449.1 197.0 450.3 187 Q450 182 455 182.6Z"/>
+<path class="vide" d="M543 182.6 Q556.0 181.1 569 182.4 Q574.8 182.6 574 187 Q574.9 197.0 573.7 207 Q574 212 569 211.6 Q556.0 213 543 212 Q537.2 211.7 538 207 Q537.1 197.0 538.3 187 Q538 182 543 182.6Z"/>
+<path class="vide" d="M631 182.6 Q644.0 181.1 657 182.4 Q662.8 182.6 662 187 Q662.9 197.0 661.7 207 Q662 212 657 211.6 Q644.0 213 631 212 Q625.2 211.7 626 207 Q625.1 197.0 626.3 187 Q626 182 631 182.6Z"/>
+<path class="papier" d="M27 232.6 Q366.0 231.1 705 232.4 Q708.8 232.6 708 235 Q708.9 261.0 707.7 287 Q708 290 705 289.6 Q366.0 291 27 290 Q23.2 289.7 24 287 Q23.1 261.0 24.3 235 Q24 232 27 232.6Z"/>
+<text class="t b" x="40" y="257">3  Liquidité</text>
+<text class="g" x="40" y="277">En combien de temps récupérez-vous les fonds ?</text>
+<path class="vide" d="M455 246.6 Q468.0 245.1 481 246.4 Q486.8 246.6 486 251 Q486.9 261.0 485.7 271 Q486 276 481 275.6 Q468.0 277 455 276 Q449.2 275.7 450 271 Q449.1 261.0 450.3 251 Q450 246 455 246.6Z"/>
+<path class="vide" d="M543 246.6 Q556.0 245.1 569 246.4 Q574.8 246.6 574 251 Q574.9 261.0 573.7 271 Q574 276 569 275.6 Q556.0 277 543 276 Q537.2 275.7 538 271 Q537.1 261.0 538.3 251 Q538 246 543 246.6Z"/>
+<path class="vide" d="M631 246.6 Q644.0 245.1 657 246.4 Q662.8 246.6 662 251 Q662.9 261.0 661.7 271 Q662 276 657 275.6 Q644.0 277 631 276 Q625.2 275.7 626 271 Q625.1 261.0 626.3 251 Q626 246 631 246.6Z"/>
+<path class="boite" d="M27 296.6 Q366.0 295.1 705 296.4 Q708.8 296.6 708 299 Q708.9 325.0 707.7 351 Q708 354 705 353.6 Q366.0 355 27 354 Q23.2 353.7 24 351 Q23.1 325.0 24.3 299 Q24 296 27 296.6Z"/>
+<text class="t b" x="40" y="321">4  Garantie</text>
+<text class="g" x="40" y="341">Qui garantit les dépôts ou le contrat, et jusqu'où ?</text>
+<path class="vide" d="M455 310.6 Q468.0 309.1 481 310.4 Q486.8 310.6 486 315 Q486.9 325.0 485.7 335 Q486 340 481 339.6 Q468.0 341 455 340 Q449.2 339.7 450 335 Q449.1 325.0 450.3 315 Q450 310 455 310.6Z"/>
+<path class="vide" d="M543 310.6 Q556.0 309.1 569 310.4 Q574.8 310.6 574 315 Q574.9 325.0 573.7 335 Q574 340 569 339.6 Q556.0 341 543 340 Q537.2 339.7 538 335 Q537.1 325.0 538.3 315 Q538 310 543 310.6Z"/>
+<path class="vide" d="M631 310.6 Q644.0 309.1 657 310.4 Q662.8 310.6 662 315 Q662.9 325.0 661.7 335 Q662 340 657 339.6 Q644.0 341 631 340 Q625.2 339.7 626 335 Q625.1 325.0 626.3 315 Q626 310 631 310.6Z"/>
+<path class="papier" d="M27 360.6 Q366.0 359.1 705 360.4 Q708.8 360.6 708 363 Q708.9 389.0 707.7 415 Q708 418 705 417.6 Q366.0 419 27 418 Q23.2 417.7 24 415 Q23.1 389.0 24.3 363 Q24 360 27 360.6Z"/>
+<text class="t b" x="40" y="385">5  Transmission</text>
+<text class="g" x="40" y="405">Vos héritiers pourront-ils le recevoir sans blocage ?</text>
+<path class="vide" d="M455 374.6 Q468.0 373.1 481 374.4 Q486.8 374.6 486 379 Q486.9 389.0 485.7 399 Q486 404 481 403.6 Q468.0 405 455 404 Q449.2 403.7 450 399 Q449.1 389.0 450.3 379 Q450 374 455 374.6Z"/>
+<path class="vide" d="M543 374.6 Q556.0 373.1 569 374.4 Q574.8 374.6 574 379 Q574.9 389.0 573.7 399 Q574 404 569 403.6 Q556.0 405 543 404 Q537.2 403.7 538 399 Q537.1 389.0 538.3 379 Q538 374 543 374.6Z"/>
+<path class="vide" d="M631 374.6 Q644.0 373.1 657 374.4 Q662.8 374.6 662 379 Q662.9 389.0 661.7 399 Q662 404 657 403.6 Q644.0 405 631 404 Q625.2 403.7 626 399 Q625.1 389.0 626.3 379 Q626 374 631 374.6Z"/>
+<path class="boite" d="M27 424.6 Q366.0 423.1 705 424.4 Q708.8 424.6 708 427 Q708.9 453.0 707.7 479 Q708 482 705 481.6 Q366.0 483 27 482 Q23.2 481.7 24 479 Q23.1 453.0 24.3 427 Q24 424 27 424.6Z"/>
+<text class="t b" x="40" y="449">6  Sortie</text>
+<text class="g" x="40" y="469">Que coûte et que permet un départ du pays ou un retour ?</text>
+<path class="vide" d="M455 438.6 Q468.0 437.1 481 438.4 Q486.8 438.6 486 443 Q486.9 453.0 485.7 463 Q486 468 481 467.6 Q468.0 469 455 468 Q449.2 467.7 450 463 Q449.1 453.0 450.3 443 Q450 438 455 438.6Z"/>
+<path class="vide" d="M543 438.6 Q556.0 437.1 569 438.4 Q574.8 438.6 574 443 Q574.9 453.0 573.7 463 Q574 468 569 467.6 Q556.0 469 543 468 Q537.2 467.7 538 463 Q537.1 453.0 538.3 443 Q538 438 543 438.6Z"/>
+<path class="vide" d="M631 438.6 Q644.0 437.1 657 438.4 Q662.8 438.6 662 443 Q662.9 453.0 661.7 463 Q662 468 657 467.6 Q644.0 469 631 468 Q625.2 467.7 626 463 Q625.1 453.0 626.3 443 Q626 438 631 438.6Z"/>
+<text class="a" x="24" y="510">Une case vide est une information manquante : demandez-la par écrit avant de décider.</text>
+</svg>

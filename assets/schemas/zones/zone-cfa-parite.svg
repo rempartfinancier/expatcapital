@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" class="zs" role="img" aria-labelledby="zs-cfa-t zs-cfa-d">
+<title id="zs-cfa-t">Franc CFA et euro : une parité fixe, par opposition à une devise flottante</title>
+<desc id="zs-cfa-d">Un trait épais horizontal représente la parité fixe entre le franc CFA et l'euro, soit 655,957 francs CFA pour un euro. Une courbe en pointillés irrégulière, inventée à titre d'illustration, représente la valeur variable d'une devise flottante face à l'euro.</desc>
+<style>
+.zs{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.zs .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.zs .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.zs .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.zs .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.zs .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.zs .trait2{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 5}
+.zs .t{font-size:15px;fill:var(--texte,#1C2433)}
+.zs .b{font-weight:600;fill:var(--encre,#0A1628)}
+.zs .g{font-size:13px;fill:var(--gris,#5A6474)}
+.zs .n{font-size:13px;font-weight:700;fill:var(--bleu,#1F5476)}
+.zs .a{font:italic 14px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="336" rx="4"/>
+<text class="t b" x="24" y="38" style="font-size:18px">Franc CFA et euro : une parité fixe</text><text class="a" x="24" y="60">Illustration : la courbe « autre devise » est inventée, elle ne reproduit aucune donnée</text><path class="trait" d="M70,290 L690,290"/><path class="trait" d="M70,90 L70,290"/><text class="g" x="70" y="316">Temps (années, graduation volontairement absente)</text><text class="g" x="24" y="84">Valeur en euros</text><path class="trait" style="stroke-width:3" d="M70,135 Q380,133 690,135"/><text class="t b" x="690" y="123" text-anchor="end">1 franc CFA = valeur fixe en euros</text><text class="g" x="690" y="155" text-anchor="end">1 euro = 655,957 francs CFA, parité fixe</text><path class="trait2" d="M70,200 Q100,226.0 130,250 Q160,242.5 190,215 Q220,237.5 250,270 Q280,242.5 310,225 Q340,210.5 370,190 Q400,210.0 430,240 Q460,248.5 490,275 Q520,251.5 550,220 Q585,235.5 620,255 Q655,230.0 690,205"/><text class="a" x="76" y="186">une devise flottante : valeur variable (exemple fictif)</text>
+</svg>

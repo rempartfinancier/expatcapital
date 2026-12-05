@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" class="zs" role="img" aria-labelledby="es-t es-d">
+<title id="es-t">Espagne : ordre des démarches pour un Français</title>
+<desc id="es-d">Quatre cases : certificat d&#x27;enregistrement et NIE dans les trois mois, rattachement santé, résidence fiscale et modèle 720, puis succession et impôts régionaux.</desc>
+<style>.zs{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.zs .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.zs .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.zs .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.zs .t{font-size:15px;fill:var(--texte,#1C2433)}
+.zs .b{font-weight:600;fill:var(--encre,#0A1628)}
+.zs .g{font-size:13px;fill:var(--gris,#5A6474)}
+.zs .n{font-size:13px;font-weight:700;fill:var(--bleu,#1F5476)}</style>
+<rect class="fond" x="2" y="2" width="716" height="326" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">Espagne : ordre des démarches pour un Français</text>
+<rect class="boite" x="16.0" y="60" width="157.0" height="200" rx="6"/>
+<text class="n" x="26.0" y="82">1</text>
+<text class="t b" x="94.5" y="108" text-anchor="middle">Enregistrement</text>
+<text class="t" x="94.5" y="140" text-anchor="middle" style="font-size:14px">Certificat de citoyen</text>
+<text class="t" x="94.5" y="160" text-anchor="middle" style="font-size:14px">de l&#x27;Union et NIE,</text>
+<text class="t" x="94.5" y="180" text-anchor="middle" style="font-size:14px">en personne, sous</text>
+<text class="t" x="94.5" y="200" text-anchor="middle" style="font-size:14px">trois mois</text>
+<path class="trait" d="M176.0,160 L190.0,160 M184.0,154 L190.0,160 L184.0,166"/>
+<rect class="boite" x="193.0" y="60" width="157.0" height="200" rx="6"/>
+<text class="n" x="203.0" y="82">2</text>
+<text class="t b" x="271.5" y="108" text-anchor="middle">Santé</text>
+<text class="t" x="271.5" y="140" text-anchor="middle" style="font-size:14px">Sécurité sociale</text>
+<text class="t" x="271.5" y="160" text-anchor="middle" style="font-size:14px">espagnole ou</text>
+<text class="t" x="271.5" y="180" text-anchor="middle" style="font-size:14px">formulaire S1</text>
+<text class="t" x="271.5" y="200" text-anchor="middle" style="font-size:14px">pour un retraité</text>
+<path class="trait" d="M353.0,160 L367.0,160 M361.0,154 L367.0,160 L361.0,166"/>
+<rect class="boite" x="370.0" y="60" width="157.0" height="200" rx="6"/>
+<text class="n" x="380.0" y="82">3</text>
+<text class="t b" x="448.5" y="108" text-anchor="middle">Résidence fiscale</text>
+<text class="t" x="448.5" y="140" text-anchor="middle" style="font-size:14px">183 jours ou centre</text>
+<text class="t" x="448.5" y="160" text-anchor="middle" style="font-size:14px">des intérêts</text>
+<text class="t" x="448.5" y="180" text-anchor="middle" style="font-size:14px">économiques,</text>
+<text class="t" x="448.5" y="200" text-anchor="middle" style="font-size:14px">modèle 720</text>
+<path class="trait" d="M530.0,160 L544.0,160 M538.0,154 L544.0,160 L538.0,166"/>
+<rect class="boite" x="547.0" y="60" width="157.0" height="200" rx="6"/>
+<text class="n" x="557.0" y="82">4</text>
+<text class="t b" x="625.5" y="108" text-anchor="middle">Succession</text>
+<text class="t" x="625.5" y="140" text-anchor="middle" style="font-size:14px">Droits régionaux,</text>
+<text class="t" x="625.5" y="160" text-anchor="middle" style="font-size:14px">impôt sur la</text>
+<text class="t" x="625.5" y="180" text-anchor="middle" style="font-size:14px">fortune, règlement</text>
+<text class="t" x="625.5" y="200" text-anchor="middle" style="font-size:14px">européen</text>
+<text class="g" x="24" y="290">Le NIE ouvre la banque, le bail et la plupart des démarches fiscales.</text>
+<text class="g" x="24" y="312">Seuils, barèmes et délais : à vérifier à la date de publication.</text></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" class="tv2" role="img" aria-labelledby="tv2-t tv2-d">
+<title id="tv2-t">Schéma de rattachement du règlement européen sur les successions</title>
+<desc id="tv2-d">Arbre en deux niveaux : pour un décès intervenu depuis le 17 août 2015, la loi applicable est celle de la résidence habituelle du défunt au décès, sauf choix de la loi de sa nationalité par testament ; deux limites sont signalées, la clause d'exception du lien manifestement plus étroit et les pays qui n'appliquent pas le règlement.</desc>
+<style>
+.tv2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tv2 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.tv2 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
+.tv2 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv2 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.tv2 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.tv2 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.tv2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="440" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">Quelle loi pour la succession ? Le rattachement du règlement 650/2012</text>
+<path class="neutre" d="M193 59L528 58Q530 58 530 61L529 113Q529 116 526 116L193 115Q190 115 190 112L191 61Q191 59 193 59Z"/>
+<text class="t b" x="202" y="82">Décès à compter du 17 août 2015</text>
+<text class="g" x="202" y="102">Autorité d'un État membre saisie.</text>
+<path class="trait" d="M360 118Q363 129 360 144M358 134L360 144L366 136"/>
+<path class="boite" d="M153 147L568 146Q570 146 570 149L569 201Q569 204 566 204L153 203Q150 203 150 200L151 149Q151 147 153 147Z"/>
+<text class="t b" x="162" y="170">Où le défunt avait-il sa résidence habituelle ?</text>
+<text class="g" x="162" y="190">Au moment du décès (article 21).</text>
+<path class="trait" d="M280 206Q233 220 180 238M187 231L180 238L190 239"/>
+<path class="trait" d="M440 206Q493 220 540 238M530 239L540 238L533 231"/>
+<path class="boite" d="M27 241L332 240Q334 240 334 243L333 315Q333 318 330 318L27 317Q24 317 24 314L25 243Q25 241 27 241Z"/>
+<text class="t b" x="36" y="264">Loi de la résidence habituelle</text>
+<text class="g" x="36" y="284">Elle régit toute la succession :</text>
+<text class="g" x="36" y="304">meubles et immeubles, sans scission.</text>
+<path class="neutre" d="M389 241L694 240Q696 240 696 243L695 315Q695 318 692 318L389 317Q386 317 386 314L387 243Q387 241 389 241Z"/>
+<text class="t b" x="398" y="264">Option : la loi de la nationalité</text>
+<text class="g" x="398" y="284">Possible par testament (article 22),</text>
+<text class="g" x="398" y="304">pour une nationalité détenue.</text>
+<path class="trait" d="M179 320Q182 332 179 348M176 338L179 348L185 340"/>
+<path class="trait" d="M541 320Q544 332 541 348M538 338L541 348L547 340"/>
+<path class="alerte" d="M27 351L332 350Q334 350 334 353L333 425Q333 428 330 428L27 427Q24 427 24 424L25 353Q25 351 27 351Z"/>
+<text class="t b" x="36" y="374">Exception de l'article 21</text>
+<text class="g" x="36" y="394">Lien manifestement plus étroit avec</text>
+<text class="g" x="36" y="414">un autre État : sa loi s'applique.</text>
+<path class="alerte" d="M389 351L694 350Q696 350 696 353L695 425Q695 428 692 428L389 427Q386 427 386 424L387 353Q387 351 389 351Z"/>
+<text class="t b" x="398" y="374">Pays qui n'appliquent pas le texte</text>
+<text class="g" x="398" y="394">Leurs autorités appliquent leur propre</text>
+<text class="g" x="398" y="414">droit international privé.</text>
+</svg>

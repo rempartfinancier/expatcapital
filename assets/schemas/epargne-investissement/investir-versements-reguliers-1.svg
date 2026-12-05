@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" class="vr16" role="img" aria-labelledby="vr16-t vr16-d">
+<title id="vr16-t">Graphique illustratif : six versements mensuels fictifs de 300 euros à des prix différents</title>
+<desc id="vr16-d">Graphique à barres fictif : le prix d'une part vaut 100, 90, 80, 85, 100 puis 110 sur six mois. Avec 300 euros investis chaque mois, on achète 3,00, 3,33, 3,75, 3,53, 3,00 et 2,73 parts, soit 19,34 parts pour 1 800 euros. Le coût moyen d'achat est de 93,07 et le prix moyen de 94,17. Exemple inventé, aucun rendement attendu.</desc>
+<style>
+.vr16{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.vr16 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.vr16 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.vr16 .papier{fill:var(--papier,#F6F3EC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.vr16 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.vr16 .vide{fill:#fff;stroke:var(--gris,#5A6474);stroke-width:1.5;stroke-dasharray:5 4;stroke-linejoin:round}
+.vr16 .barre{fill:var(--bleu,#1F5476);stroke:none}
+.vr16 .barre2{fill:var(--ciel,#8BCFF2);stroke:var(--bleu,#1F5476);stroke-width:1.5}
+.vr16 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.vr16 .crayon{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.vr16 .fil{stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.vr16 .t{font-size:14px;fill:var(--texte,#1C2433)}
+.vr16 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.vr16 .w{font-size:14px;font-weight:600;fill:#fff}
+.vr16 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.vr16 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.vr16 .a{font:italic 14px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.vr16 .ti{font-size:17px;font-weight:600;fill:var(--encre,#0A1628)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="466" rx="4"/>
+<text class="ti" x="24" y="36">Six versements de 300 €, des prix qui bougent</text>
+<text class="a" x="24" y="58">Exemple fictif. Les prix sont inventés ; aucun rendement n'est attendu.</text>
+<path class="trait" d="M60 290 Q375.0 290.0 690 290"/>
+<path class="trait" d="M60 110.0 Q60.0 200.0 60 290"/>
+<text class="g" x="52" y="294.0" text-anchor="end">0</text>
+<text class="g" x="52" y="219.0" text-anchor="end">50</text>
+<line class="fil" x1="62" y1="215.0" x2="690" y2="215.0"/>
+<text class="g" x="52" y="144.0" text-anchor="end">100</text>
+<line class="fil" x1="62" y1="140.0" x2="690" y2="140.0"/>
+<text class="g" x="60" y="100.0">Prix d'une part (fictif)</text>
+<rect class="barre2" x="70" y="140.0" width="64" height="150.0" rx="2"/>
+<text class="t b" x="102" y="132.0" text-anchor="middle">100</text>
+<text class="g" x="102" y="310" text-anchor="middle">Mois 1</text>
+<text class="t" x="102" y="334" text-anchor="middle">3,00 parts</text>
+<rect class="barre2" x="172" y="155.0" width="64" height="135.0" rx="2"/>
+<text class="t b" x="204" y="147.0" text-anchor="middle">90</text>
+<text class="g" x="204" y="310" text-anchor="middle">Mois 2</text>
+<text class="t" x="204" y="334" text-anchor="middle">3,33 parts</text>
+<rect class="barre2" x="274" y="170.0" width="64" height="120.0" rx="2"/>
+<text class="t b" x="306" y="162.0" text-anchor="middle">80</text>
+<text class="g" x="306" y="310" text-anchor="middle">Mois 3</text>
+<text class="t" x="306" y="334" text-anchor="middle">3,75 parts</text>
+<rect class="barre2" x="376" y="162.5" width="64" height="127.5" rx="2"/>
+<text class="t b" x="408" y="154.5" text-anchor="middle">85</text>
+<text class="g" x="408" y="310" text-anchor="middle">Mois 4</text>
+<text class="t" x="408" y="334" text-anchor="middle">3,53 parts</text>
+<rect class="barre2" x="478" y="140.0" width="64" height="150.0" rx="2"/>
+<text class="t b" x="510" y="132.0" text-anchor="middle">100</text>
+<text class="g" x="510" y="310" text-anchor="middle">Mois 5</text>
+<text class="t" x="510" y="334" text-anchor="middle">3,00 parts</text>
+<rect class="barre2" x="580" y="125.0" width="64" height="165.0" rx="2"/>
+<text class="t b" x="612" y="117.0" text-anchor="middle">110</text>
+<text class="g" x="612" y="310" text-anchor="middle">Mois 6</text>
+<text class="t" x="612" y="334" text-anchor="middle">2,73 parts</text>
+<text class="g" x="24" y="334"></text>
+<text class="t b" x="24" y="368">Parts achetées avec 300 € chaque mois. Total : 19,34 parts pour 1 800 €.</text>
+<text class="t" x="24" y="392">Coût moyen d'achat : 93,07 | Prix moyen sur les six mois : 94,17.</text>
+<text class="g" x="24" y="416">Le coût moyen est inférieur au prix moyen parce que les mois bas achètent plus de parts.</text>
+<text class="g" x="24" y="438">Ce mécanisme ne protège ni d'une baisse durable, ni d'une perte en capital.</text>
+</svg>

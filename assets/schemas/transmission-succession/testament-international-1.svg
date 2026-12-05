@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 388" class="tv6" role="img" aria-labelledby="tv6-t tv6-d">
+<title id="tv6-t">Forme et fond d'un testament international</title>
+<desc id="tv6-d">Schéma à deux colonnes : la forme du testament (authentique, olographe, international selon la convention de Washington de 1973, convention de La Haye de 1961) et la loi qui régit la succession (résidence habituelle par défaut, loi de la nationalité par choix). Les deux se vérifient dans chaque pays où se trouve un bien.</desc>
+<style>
+.tv6{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tv6 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.tv6 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv6 .neutre{fill:var(--papier-2,#EDE8DC);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.tv6 .alerte{fill:var(--crayon-pale,#F4E1DA);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linejoin:round}
+.tv6 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tv6 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.tv6 .b{font-weight:600;fill:var(--encre,#0A1628)}
+.tv6 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.tv6 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+</style>
+<rect class="fond" x="2" y="2" width="716" height="384" rx="4"/>
+<text class="t b" x="24" y="36" style="font-size:18px">Un testament répond à deux questions distinctes</text>
+<path class="neutre" d="M27 59L342 58Q344 58 344 61L343 113Q343 116 340 116L27 115Q24 115 24 112L25 61Q25 59 27 59Z"/>
+<text class="t b" x="36" y="82">Question de forme</text>
+<text class="g" x="36" y="102">Le testament est-il valable là où il est lu ?</text>
+<path class="neutre" d="M379 59L694 58Q696 58 696 61L695 113Q695 116 692 116L379 115Q376 115 376 112L377 61Q377 59 379 59Z"/>
+<text class="t b" x="388" y="82">Question de fond</text>
+<text class="g" x="388" y="102">Quelle loi décide qui reçoit quoi ?</text>
+<path class="trait" d="M184 118Q187 129 184 144M182 134L184 144L190 136"/>
+<path class="trait" d="M536 118Q539 129 536 144M534 134L536 144L542 136"/>
+<path class="boite" d="M27 147L342 146Q344 146 344 149L343 281Q343 284 340 284L27 283Q24 283 24 280L25 149Q25 147 27 147Z"/>
+<text class="t b" x="36" y="170">Formes reconnues</text>
+<text class="g" x="36" y="190">Testament authentique, devant notaire.</text>
+<text class="g" x="36" y="210">Testament olographe, selon les pays.</text>
+<text class="g" x="36" y="230">Testament international (Washington, 1973).</text>
+<text class="g" x="36" y="250">Loi du lieu, de la nationalité ou du domicile</text>
+<text class="g" x="36" y="270">selon la convention de La Haye de 1961.</text>
+<path class="boite" d="M379 147L694 146Q696 146 696 149L695 281Q695 284 692 284L379 283Q376 283 376 280L377 149Q377 147 379 147Z"/>
+<text class="t b" x="388" y="170">Loi de la succession</text>
+<text class="g" x="388" y="190">Par défaut : résidence habituelle au décès.</text>
+<text class="g" x="388" y="210">Option : loi de la nationalité (article 22),</text>
+<text class="g" x="388" y="230">exprimée dans le testament.</text>
+<text class="g" x="388" y="250">La réserve héréditaire en dépend,</text>
+<text class="g" x="388" y="270">sous réserve de l'ordre public local.</text>
+<path class="trait" d="M360 286Q363 297 360 312M358 302L360 312L366 304"/>
+<path class="alerte" d="M27 315L694 314Q696 314 696 317L695 369Q695 372 692 372L27 371Q24 371 24 368L25 317Q25 315 27 315Z"/>
+<text class="t b" x="36" y="338">Les deux se vérifient dans chaque pays où un bien est situé</text>
+<text class="g" x="36" y="358">Un testament valable en France peut être ignoré, ou lent à faire reconnaître, ailleurs.</text>
+</svg>

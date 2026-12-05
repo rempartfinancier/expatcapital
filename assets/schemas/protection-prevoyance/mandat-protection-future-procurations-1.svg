@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" class="pp4" role="img" aria-labelledby="pp4-t pp4-d">
+<title id="pp4-t">Qui agit pour vous si vous ne pouvez plus décider</title>
+<desc id="pp4-d">Arbre de décision : tant que vous décidez, une procuration permet à un mandataire d'agir sur votre demande. Si vous ne pouvez plus décider, un mandat de protection future signé à l'avance désigne la personne qui agit ; sans mandat, le juge des tutelles ouvre une mesure judiciaire.</desc>
+<style>
+.pp4{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pp4 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
+.pp4 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp4 .vide{fill:url(#pp4h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp4 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
+.pp4 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp4 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp4 .t{font-size:15px;fill:var(--texte,#1C2433)}
+.pp4 .b{font-weight:700;fill:var(--encre,#0A1628)}
+.pp4 .g{font-size:13px;fill:var(--gris,#5A6474)}
+.pp4 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
+.pp4 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
+.pp4 .pt{fill:var(--encre,#0A1628)}
+.pp4 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+</style>
+<defs><pattern id="pp4h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<rect class="fond" x="2" y="2" width="716" height="406" rx="4"/>
+<path class="neutre" d="M241.1 20.8Q360.0 20.7 479.9 19.1Q480.8 45.0 479.5 70.8Q360.0 71.3 239.7 69.7Q241.3 45.0 240.6 19.1Z"/>
+<text class="t b" x="360" y="50" text-anchor="middle">Quelqu'un doit agir pour vous</text>
+<path class="trait" d="M300 72Q223.5 90.6 150 112M156.4 105.6L150 112L158.8 113.9"/>
+<path class="trait" d="M420 72Q496.6 93.2 570 112M561.3 114.2L570 112L563.4 105.9"/>
+<text class="g" x="100" y="98" text-anchor="middle">Vous pouvez encore décider</text>
+<text class="g" x="625" y="98" text-anchor="middle">Vous ne pouvez plus décider</text>
+<path class="boite" d="M39.0 120.9Q150.0 121.3 260.4 119.6Q260.1 166.0 259.0 210.6Q150.0 213.3 40.4 212.1Q41.2 166.0 39.8 121.0Z"/>
+<text class="t b" x="150" y="148" text-anchor="middle">Procuration</text>
+<text class="g" x="150" y="170" text-anchor="middle">Le mandataire agit sur</text>
+<text class="g" x="150" y="188" text-anchor="middle">votre demande, tant que</text>
+<text class="g" x="150" y="206" text-anchor="middle">vous êtes capable</text>
+<path class="neutre" d="M420.9 119.2Q560.0 119.3 699.4 119.3Q700.2 145.0 699.3 169.8Q560.0 169.0 421.1 169.6Q419.9 145.0 420.2 121.1Z"/>
+<text class="t" x="560" y="150" text-anchor="middle">Mandat de protection future signé ?</text>
+<path class="trait" d="M480 172Q439.7 198.7 400 222M404.6 214.3L400 222L409.0 221.7"/>
+<path class="trait" d="M640 172Q620.0 197.1 600 222M601.6 213.1L600 222L608.3 218.5"/>
+<text class="a" x="400" y="212" text-anchor="middle">oui</text>
+<text class="a" x="626" y="212" text-anchor="middle">non</text>
+<path class="boite" d="M250.1 228.7Q370.0 229.8 489.1 228.6Q490.8 290.0 489.1 349.9Q370.0 350.6 250.2 349.5Q250.1 290.0 250.2 230.8Z"/>
+<text class="t b" x="370" y="258" text-anchor="middle">Mandataire désigné</text>
+<text class="g" x="370" y="280" text-anchor="middle">Il prend la main après</text>
+<text class="g" x="370" y="298" text-anchor="middle">certificat médical et visa</text>
+<text class="g" x="370" y="316" text-anchor="middle">du greffe (droit français)</text>
+<text class="g" x="370" y="338" text-anchor="middle">selon le pays : à vérifier</text>
+<path class="vide" d="M518.9 230.2Q610.0 229.3 699.4 230.8Q700.0 290.0 700.2 350.7Q610.0 351.2 519.8 350.3Q520.0 290.0 520.0 230.5Z"/>
+<text class="t b" x="610" y="258" text-anchor="middle">Juge des tutelles</text>
+<text class="g" x="610" y="280" text-anchor="middle">Mesure judiciaire,</text>
+<text class="g" x="610" y="298" text-anchor="middle">délais, choix du juge</text>
+<text class="g" x="610" y="316" text-anchor="middle">et du protecteur</text>
+<text class="a" x="30" y="386">Le mandat se signe tant que vous êtes capable : il ne se rattrape pas après.</text>
+</svg>
