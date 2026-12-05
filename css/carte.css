@@ -1,0 +1,21 @@
+/* Lot C (I2) : carte des zones réactive. Palette de la charte uniquement. */
+.carte-i{display:grid;gap:1rem}
+.carte-i-fig{margin:0;padding:1rem;background:var(--nuit);border-radius:var(--rayon,.5rem)}
+.carte-i-fig svg{display:block;width:100%;height:auto}
+.carte-i .carte-zones .mer{stroke:var(--bord-sombre,var(--royal))}
+.carte-i .carte-zones .terre{fill:var(--royal);stroke:var(--clair);stroke-width:1.75}
+.carte-i .carte-zones .nom{fill:var(--clair)}
+.carte-i .carte-zones text:not(.nom){fill:var(--sable)!important}
+.carte-i .carte-zones a:hover .terre,.carte-i .carte-zones a.on .terre{fill:var(--jaune);stroke:var(--jaune)}
+.carte-i .carte-zones a:hover .nom,.carte-i .carte-zones a.on .nom{fill:var(--nuit)}
+.carte-i .carte-zones a:focus-visible .terre{stroke:var(--jaune);stroke-width:3}
+.carte-i-encart{padding:1rem 1.25rem;background:var(--nuit);color:var(--clair);border-left:4px solid var(--jaune);border-radius:var(--rayon,.5rem)}
+.carte-i-encart[hidden]{display:none}
+.carte-i-encart strong{display:block;margin-bottom:.25rem;font:700 1.1rem var(--sans)}
+.carte-i-encart p{margin:0 0 .5rem}
+.carte-i-encart a{color:var(--jaune);font-weight:600}
+.carte-i-encart a:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+.carte-i-liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.5rem;margin:0;padding:0;list-style:none}
+.carte-i-liste a{display:block;padding:.6rem .9rem;border:1px solid var(--royal);border-radius:var(--rayon,.5rem);color:var(--royal);font-weight:600;text-decoration:none}
+.carte-i-liste a:hover,.carte-i-liste a.on{background:var(--jaune);border-color:var(--jaune);color:var(--nuit)}
+.carte-i-liste a:focus-visible{outline:3px solid var(--royal);outline-offset:2px}

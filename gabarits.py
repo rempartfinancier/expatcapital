@@ -127,6 +127,10 @@ def _composant(nom):
 
 _MENU = _composant("menu")
 _FAQ = _composant("faq")
+_CARTE = _composant("carte")
+_SITUATION = _composant("situation")
+_FRISE = _composant("frise")
+_ONGLETS = _composant("onglets")
 
 
 def date_fr(iso):
@@ -243,14 +247,13 @@ def bloc_faq(items):
     return _FAQ.bloc_faq(items)
 
 
-def bloc_zones(lignes):
-    trs = ""
-    for slug, corps in lignes:
-        z = _Z.get(slug, {"libelle": slug})
-        trs += f'<tr><th scope="row"><a href="/{e(slug)}/">{e(z["libelle"])}</a></th><td>{corps}</td></tr>'
-    return ('<div class="table-wrap" tabindex="0"><table class="selon-zone"><caption>Ce qui change selon la zone</caption>'
-            '<thead><tr><th scope="col">Zone</th><th scope="col">Ce qui change</th></tr></thead>'
-            f"<tbody>{trs}</tbody></table></div>")
+def frise_retour():
+    return _FRISE.frise_retour()
+
+
+def bloc_zones(lignes, initial=0):
+    panneaux = [(_Z.get(slug, {"libelle": slug})["libelle"], corps) for slug, corps in lignes]
+    return _ONGLETS.onglets(panneaux, initial=initial, etiquette="Ce qui change selon la zone")
 
 
 def _case(c):
@@ -506,9 +509,9 @@ def page_zones(d, zones_docs):
     cartes_z = "".join(
         f'<li><a href="/{z["slug"]}/"><strong>{e(z["libelle"])}</strong>'
         f'<span>{e((zones_docs.get(z["slug"]) or {}).get("desc", ""))}</span></a></li>' for z in ZONES)
-    corps = (f'{_entete(d)}<div class="conteneur"><div class="zones-index"><figure class="carte-wrap">{carte_zones()}'
+    corps = (f'{_entete(d)}<div class="conteneur"><div class="zones-index"><figure class="carte-wrap">{_CARTE.carte_interactive()}'
              f'<figcaption>Carte simplifiée : six zones, aucune n\'est placée avant les autres.</figcaption></figure>'
-             f'<ul class="liste-zones">{cartes_z}</ul></div>'
+             f'</div>'
              f'<div class="prose">{d.get("corps_html", "")}</div>{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-zones", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -539,9 +542,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
             f'<p><a class="bouton" href="/contact/#rendez-vous">Réserver un appel de 30 minutes</a> '
             f'<a class="lien-sec" href="/accompagnement/">Voir comment nous travaillons</a></p></div>'
             f'</div></section>')
-    ou = ('<section class="conteneur bloc"><h2>Où en êtes-vous ?</h2><ul class="parcours">'
-          + "".join(f'<li><a href="{e(u)}"><span class="n">{i}</span><strong>{e(t)}</strong><span>{e(p)}</span></a></li>'
-                    for i, (t, p, u) in enumerate(parcours, 1)) + "</ul></section>")
+    ou = _SITUATION.situation_selecteur()
     intro = f'<section class="conteneur bloc"><div class="prose">{d["corps_html"]}</div></section>' if d.get("corps_html") else ""
     th = ""
     for t in THEMES:
@@ -555,7 +556,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
     lz = "".join(f'<li><a href="/{z["slug"]}/"><strong>{e(z["libelle"])}</strong></a></li>' for z in ZONES)
     zones = ('<section class="bloc fond-2"><div class="conteneur zones-index"><div><h2>Six zones, à égalité</h2>'
              "<p>Les règles changent d'un pays à l'autre, la méthode non. Choisissez votre zone.</p>"
-             f'<ul class="liste-zones">{lz}</ul></div><figure class="carte-wrap">{carte_zones()}</figure></div></section>')
+             f'<ul class="liste-zones">{lz}</ul></div><figure class="carte-wrap">{_CARTE.carte_interactive()}</figure></div></section>')
     etapes = [("Appel de 30 minutes", "Vous exposez votre situation. Nous disons si, et comment, nous pouvons aider."),
               ("Bilan", "Vos contrats, vos garanties et vos impôts, pays par pays, sur une page."),
               ("Plan d'action écrit", "Chaque action a une date, un responsable et un coût."),

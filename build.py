@@ -105,7 +105,7 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 
 FONCTIONS_GABARITS = ["gabarit", "page_accueil", "page_hub", "page_zones", "page_zone", "page_article", "page_simple",
                       "page_contact", "page_plan", "page_404", "tableau", "bloc_figure", "bloc_encadre", "bloc_frise",
-                      "bloc_etapes", "bloc_faq", "bloc_zones"]
+                      "bloc_etapes", "bloc_faq", "bloc_zones", "frise_retour"]
 
 ETAT = {"fichier": "", "ids": set(), "rapport": None, "type": "", "faq_hub": "", "rubriques": [], "gab": None}
 
@@ -350,6 +350,8 @@ def bloc_frise(lignes, arg):
     items = items_h3(lignes)
     if not items:
         erreur("bloc :::frise sans jalon ###", "contenu")
+    if ETAT["fichier"].endswith("retour-en-france-fiscal-patrimonial.md"):
+        return ETAT["gab"].frise_retour()
     return ETAT["gab"].bloc_frise(items)
 
 
@@ -482,7 +484,9 @@ def bloc_zones(lignes, arg):
     manque = [z["nom"] for z in ZONES if z["slug"] not in textes]
     if manque:
         erreur(f"bloc :::zones : zones manquantes ({', '.join(manque)}) ; les six sont obligatoires", "zones")
-    return ETAT["gab"].bloc_zones([(z["slug"], inline(textes.get(z["slug"], ""))) for z in ZONES])
+    zp = ETAT.get("zones") or []
+    initial = next((i for i, z in enumerate(ZONES) if len(zp) == 1 and z["slug"] == zp[0]), 0)
+    return ETAT["gab"].bloc_zones([(z["slug"], inline(textes.get(z["slug"], ""))) for z in ZONES], initial)
 
 
 def bloc_tableau(lignes, arg):
@@ -1177,7 +1181,7 @@ def main(argv=None):
     par_url, par_theme, par_zone, guides_zone = construire_taxonomie(docs, rapport)
     for d in docs:
         controles_document(d, rapport)
-        ETAT.update({"fichier": d["fichier"], "ids": set(), "type": d["type"], "faq_hub": "", "rubriques": []})
+        ETAT.update({"fichier": d["fichier"], "ids": set(), "type": d["type"], "zones": d["zones"], "faq_hub": "", "rubriques": []})
         corps = d["corps"]
         d["resume_html"] = ""
         if d["type"] in TYPES_LONGS:
