@@ -1,0 +1,40 @@
+/* Page de campagne /colombie/ : feuille autonome, piles système, aucune police téléchargée. */
+:root{--papier:#F6F3EC;--blanc:#FFFDF8;--encre:#0A1628;--texte:#1C2433;--gris:#5A6474;--filet:#D9D1C1;--bleu:#1F5476;--jaune:#FCC61D;--brun:#3A2C02;--crayon:#A8402A;
+--serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+body.landing{margin:0;background:var(--papier);color:var(--texte);font:400 1.125rem/1.6 var(--serif)}
+.landing h1,.landing h2,.landing h3{font-family:var(--serif);color:var(--encre);line-height:1.2;margin:0 0 .6em}
+.landing h1{font-size:clamp(1.75rem,5vw,2.6rem)}
+.landing h2{font-size:clamp(1.4rem,3.5vw,1.8rem);padding-top:.4em}
+.landing h3{font-size:1.2rem}
+.landing p{margin:0 0 1em}
+.landing a{color:var(--bleu);text-underline-offset:.2em}
+.landing :focus-visible{outline:3px solid var(--crayon);outline-offset:2px}
+.colonne{width:100%;max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:var(--blanc);border-bottom:1px solid var(--filet);padding-bottom:2rem}
+.hero .marque{font:600 .9rem var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--gris);padding-top:1.5rem;margin:0 0 .75rem}
+.landing figure{margin:0}
+.landing figcaption{font:.8rem/1.4 var(--sans);color:var(--gris);padding-top:.4rem}
+.ph,.dessin{display:block;max-width:100%;height:auto}
+.photo-tete .ph{width:100%;max-height:340px;object-fit:cover}
+.photo-tete figcaption{max-width:760px;margin:0 auto;padding:.4rem 20px 0}
+.action{margin:1.5rem 0 .5rem}
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65rem 1.4rem;background:var(--jaune);color:var(--brun)!important;border:2px solid var(--jaune);border-radius:4px;font:600 1rem/1.2 var(--sans);text-decoration:none}
+.bouton:hover{background:var(--bleu);border-color:var(--bleu);color:#fff!important}
+.sous-bouton{font:.9rem var(--sans);color:var(--gris)}
+.corps section{padding:2.5rem 0 .5rem;border-bottom:1px solid var(--filet)}
+.corps ul,.corps ol{padding-left:1.25em;margin:0 0 1em}
+.corps li{margin-bottom:.4em}
+.bloc{background:var(--blanc);border:1px solid var(--filet);border-radius:4px;padding:1rem 1.25rem .5rem;margin-bottom:1.25rem}
+.bloc .dessin{margin:0 auto 1rem;width:100%;max-width:420px}
+.duo{display:grid;gap:1.25rem}
+.photo-cote .ph,.photo-etape .ph{width:100%;border-radius:4px}
+.photo-etape{margin:.75rem 0 1rem;max-width:420px}
+.dessin.large{margin:0 0 1.25rem}
+.corps ol{padding-left:1.4em}
+.video-bloc{text-align:center}
+.video video{width:100%;max-width:320px;height:auto;background:var(--encre);border-radius:4px}
+.final{text-align:left}
+.mentions{font:.8rem/1.5 var(--sans);color:var(--gris);padding:1.5rem 0 2.5rem}
+.mentions p{margin:0 0 .6em}
+@media (min-width:760px){.duo{grid-template-columns:1.2fr 1fr;align-items:start}}

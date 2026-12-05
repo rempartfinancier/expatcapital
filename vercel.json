@@ -4003,11 +4003,6 @@
       "statusCode": 301
     },
     {
-      "source": "/colombie/",
-      "destination": "/amerique-latine/colombie/",
-      "statusCode": 301
-    },
-    {
       "source": "/deja-sur-place/",
       "destination": "/accompagnement/",
       "statusCode": 301

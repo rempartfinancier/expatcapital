@@ -546,6 +546,89 @@ def page_simple(d):
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-simple", _ld(d), d.get("fil"), d.get("noindex"))
 
 
+def page_landing(d):
+    """Page de campagne /colombie/ : noindex, sans en-tête ni pied de site, sans script. CSS dédié assets/landing.css."""
+    v = f"?v={CONFIG['version']}" if CONFIG["version"] else ""
+    titre = d.get("meta", {}).get("h1") or d["titre"]
+    intro, _, reste = d.get("corps_html", "").partition("<h2")
+    reste = "<h2" + reste if reste else ""
+    bouton = ('<p class="action"><a class="bouton" href="/contact/#rendez-vous">Réserver mon diagnostic de 30 minutes</a></p>'
+              '<p class="sous-bouton">Sans engagement. En visio ou par téléphone.</p>')
+    def img(src, alt, w, h, cls, eager=False):
+        lazy = "" if eager else 'loading="lazy" '
+        return (f'<img class="{cls}" src="/assets/{src}" alt="{e(alt)}" width="{w}" height="{h}" '
+                f'{lazy}decoding="async">')
+
+    def photo_l(nom, cle, cls, eager=False):
+        n, alt, w, h = PHOTOS_COLOMBIE[cle]
+        return (f'<figure class="{cls}">{img("photos/colombie/" + n + ".jpg", alt, w, h, "ph", eager)}'
+                f'<figcaption>{e(LEGENDE_COLOMBIE)}</figcaption></figure>')
+
+    morceaux = reste.split("<h2")[1:]
+    # section 1 : un dessin par bloc (démarches, assurances, patrimoine)
+    dessins = [
+        ("illustrations/s1.svg", "Schéma sur la fiscalité et la résidence : les démarches liées à un changement de pays"),
+        ("illustrations/s3.svg", "Schéma sur les assurances et le rapatriement : santé, assistance et protection à l'étranger"),
+        ("illustrations/s2.svg", "Schéma sur l'épargne et l'investissement : l'organisation du patrimoine"),
+    ]
+    parts = morceaux[0].split("<h3>")
+    morceaux[0] = parts[0] + "".join(
+        f'<div class="bloc">{img(d_[0], d_[1], 720, 220, "dessin")}<h3>{p_}</div>'
+        for d_, p_ in zip(dessins, parts[1:]))
+    # section 2 : photo à côté des listes « pour qui »
+    h2_fin = morceaux[1].index("</h2>") + 5
+    morceaux[1] = (morceaux[1][:h2_fin] + '<div class="duo"><div class="listes">' + morceaux[1][h2_fin:] + "</div>"
+                   + photo_l("quartiers", "quartiers", "photo-cote") + "</div>")
+    # section 3 : schéma des trois temps, puis photo dans l'étape 2
+    h2_fin = morceaux[2].index("</h2>") + 5
+    lis = morceaux[2][h2_fin:].split("</li>")
+    if len(lis) > 2:
+        lis[1] += photo_l("cafe", "cafe", "photo-etape")
+    morceaux[2] = (morceaux[2][:h2_fin]
+                   + img("illustrations/s9.svg", "Schéma des trois temps : appel de 30 minutes, plan écrit et chiffré, mise en œuvre si vous le décidez", 720, 160, "dessin large")
+                   + "</li>".join(lis))
+    sections = "".join(f"<section><h2{m}</section>" for m in morceaux)
+    video = ('<figure class="video"><video controls preload="none" playsinline poster="/assets/video/colombie/escalier-vue-nuit.jpg" '
+             'width="576" height="1024" aria-label="Vue de nuit depuis un escalier couvert, en Colombie">'
+             '<source src="/assets/video/colombie/escalier-vue-nuit.mp4" type="video/mp4">Votre navigateur ne lit pas cette vidéo.</video>'
+             '<figcaption>Une rue éclairée et une statue sur les hauteurs, de nuit. Vidéo sans son, lancée au clic. '
+             + e(LEGENDE_COLOMBIE.replace("Photo", "Prise de vue")) + '.</figcaption></figure>')
+    mentions = (
+        '<div class="mentions"><p>' + e(CONFIG["nom"]) + ', cabinet de conseil en gestion de patrimoine, représenté par Hugo '
+        '[à compléter : nom, forme juridique et adresse]. Intermédiaire immatriculé à l\'ORIAS sous le n° [à compléter] '
+        '(statut : [à compléter]).</p>'
+        '<p>Hugo est associé au cabinet [à compléter : nom du cabinet partenaire] ; ce partenariat peut donner lieu à une '
+        'rémunération, détail sur demande.</p>'
+        '<p>Médiateur : [à compléter]. Cette page est informative et ne constitue pas un conseil personnalisé : toute décision '
+        'est prise après examen de votre situation.</p>'
+        '<p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a></p></div>')
+    return f"""<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(d["titre"])}</title>
+<meta name="description" content="{e(d.get("desc", ""))}">
+<link rel="canonical" href="{e(CONFIG["site_url"] + d["url"])}">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/landing.css{v}">
+</head>
+<body class="landing">
+<main id="contenu">
+<div class="hero">{photo_l("zone", "zone", "photo-tete", True)}<div class="colonne"><p class="marque">{e(CONFIG["nom"])}</p><h1>{e(titre)}</h1>
+{intro}{bouton}</div></div>
+<div class="colonne corps">{sections}
+<section class="video-bloc">{video}</section>
+<section class="final"><h2 id="reserver">Réserver votre diagnostic</h2>{bouton}</section></div>
+</main>
+<div class="colonne">{mentions}</div>
+</body>
+</html>
+"""
+
+
 def page_contact(d):
     corps = (f'{_entete(d)}<div class="conteneur"><div class="article"><div class="marge"></div><div class="texte">'
              f'<div class="prose">{d.get("corps_html", "")}</div>{bloc_rendez_vous()}</div></div></div>')

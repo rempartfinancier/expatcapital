@@ -87,7 +87,7 @@ TYPES_LONGS = ("article", "guide-pays", "fiche")           # >= 1200 mots, figur
 TYPES_AVEC_MAJ = ("article", "guide-pays", "fiche", "parcours")
 TYPES_LISTES = ("article", "fiche", "guide-pays", "parcours")  # entrent dans les listes et les liens croisés
 CLES_ENTETE = {"title", "description", "url", "type", "theme", "zones", "pays", "ordre", "parent", "maj",
-               "prioritaire", "hero", "h1", "surtitre", "cta", "cta2"}
+               "prioritaire", "hero", "h1", "surtitre", "cta", "cta2", "noindex"}
 URLS_RESERVEES = {"/plan-du-site/"}
 PAGES_REQUISES = ["/", "/zones/"] + [t["url"] for t in THEMES] + [z["url"] for z in ZONES]
 A_COMPLETER = ("/mentions-legales/", "/accompagnement/")  # données cabinet jamais inventées
@@ -650,7 +650,8 @@ def charger(cfg, rapport):
                 "fichier": rel, "titre": meta["title"], "desc": meta["description"], "url": url, "type": type_,
                 "theme": themes, "zones": zones, "pays": meta.get("pays", ""), "ordre": ordre,
                 "parent": meta.get("parent", ""), "maj": maj, "maj_fr": date_fr(maj) if maj else "",
-                "prioritaire": prio in ("oui", "true"), "corps": corps, "meta": meta,
+                "prioritaire": prio in ("oui", "true"), "noindex": meta.get("noindex", "non").lower() in ("oui", "true"),
+                "corps": corps, "meta": meta,
             })
     par_url = {}
     for d in docs:
@@ -905,6 +906,17 @@ def extraire_main(page):
     return m.group(0) if m else page
 
 
+def controles_landing(url, page, rapport):
+    """Page de campagne : noindex obligatoire, une seule h1, aucun script externe ni en-tête ou pied de site."""
+    if 'name="robots" content="noindex,nofollow"' not in page:
+        rapport.erreur("landing", f"{url} : meta robots noindex,nofollow absente")
+    if len(re.findall(r"<h1\b", page)) != 1:
+        rapport.erreur("landing", f"{url} : une seule balise h1 attendue")
+    for interdit in ("<header", "<footer", "<nav", "<script", "googletagmanager"):
+        if interdit in page:
+            rapport.erreur("landing", f"{url} : « {interdit} » interdit dans une page de campagne")
+
+
 def controles_page(url, page, d, ctx, rapport):
     loc = url
     h1 = len(re.findall(r"<h1\b", page))
@@ -1121,7 +1133,7 @@ def groupes_plan(docs):
                                                   if d["type"] in ("guide-pays", "fiche") and d["zones"][:1] == [z["slug"]]]
         groupes.append((z["nom"], items))
     deja = {u for _, items in groupes for u, _ in items}
-    reste = [lien(d) for d in tri(docs) if d["url"] not in deja and d["url"] != "/zones/"]
+    reste = [lien(d) for d in tri(docs) if d["url"] not in deja and d["url"] != "/zones/" and not d["noindex"]]
     reste.append(("/zones/", "Carte des zones")) if "/zones/" in par_url else None
     reste.append(("/plan-du-site/", "Plan du site"))
     groupes.append(("Le cabinet et les pages utiles", reste))
@@ -1233,6 +1245,8 @@ def main(argv=None):
             z = d["zones"][0]
             par_theme_zone = {t: [vues[x["url"]] for x in xs if x["type"] != "guide-pays"] for t, xs in par_zone[z].items()}
             pages[d["url"]] = gab.page_zone(v, par_theme_zone, [vues[x["url"]] for x in guides_zone[z]])
+        elif d["url"] == "/colombie/":
+            pages[d["url"]] = gab.page_landing(v)
         elif d["type"] == "page":
             pages[d["url"]] = gab.page_simple(v)
         else:
@@ -1243,6 +1257,9 @@ def main(argv=None):
     page_404 = gab.page_404(doc_synthetique("Page introuvable", DESC_404, "/404.html", []))
 
     for url, page in pages.items():
+        if par_url.get(url, {}).get("noindex"):  # page de campagne isolée : ni en-tête, ni pied, ni avertissement de site
+            controles_landing(url, page, rapport)
+            continue
         controles_page(url, page, par_url.get(url), ctx, rapport)
     controles_page("/404.html", page_404, None, ctx, rapport)
     controle_liens(dict(pages), ctx, cfg.assets, rapport)
@@ -1280,7 +1297,7 @@ def main(argv=None):
                     for nom in sorted(os.listdir(src)):
                         if nom.endswith(ext):
                             f.write("\n" + lire(os.path.join(src, nom)))
-    urls_sitemap = sorted(u for u in pages if u != "/plan-du-site/")
+    urls_sitemap = sorted(u for u in pages if u != "/plan-du-site/" and not par_url.get(u, {}).get("noindex"))
     dates = {u: (par_url[u]["maj"] or datetime.date.today().isoformat()) for u in urls_sitemap}
     with open(os.path.join(cfg.site, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap(urls_sitemap, dates))
