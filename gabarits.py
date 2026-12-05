@@ -370,6 +370,38 @@ def _ld(d, genre="WebPage"):
             **({"dateModified": d["maj"]} if d.get("maj") else {})}
 
 
+# Photos d'en-tête : nom de fichier -> (auteur, texte alternatif, largeur, hauteur)
+PHOTOS = {
+    "hub-epargne": ("Kate Kasiutich", "Image d'ouverture du thème épargne et investissement", 1600, 700),
+    "hub-protection": ("freddie marriage", "Image d'ouverture du thème protection et prévoyance", 1600, 800),
+    "hub-assurances": ("Johny Goerend", "Image d'ouverture du thème assurances et rapatriement", 1600, 800),
+    "hub-transmission": ("Victor Bouton", "Image d'ouverture du thème transmission et succession", 1600, 700),
+    "hub-fiscalite": ("Paulina Milde-Jachowska", "Image d'ouverture du thème fiscalité et résidence", 1600, 800),
+    "zone-europe": ("Luca Micheli", "Paysage européen, image d'ouverture de la zone Europe", 1600, 700),
+    "zone-amerique-latine": ("Raphael Nogueira", "Paysage d'Amérique latine, image d'ouverture de la zone", 1600, 800),
+    "zone-amerique-du-nord": ("Luca Bravo", "Paysage d'Amérique du Nord, image d'ouverture de la zone", 1600, 800),
+    "zone-afrique": ("Peter Burdon", "Paysage d'Afrique, image d'ouverture de la zone", 1600, 500),
+    "zone-asie-pacifique": ("Louie Martinez", "Paysage d'Asie-Pacifique, image d'ouverture de la zone", 1600, 800),
+    "zone-moyen-orient": ("David Rodrigo", "Paysage du Moyen-Orient, image d'ouverture de la zone", 1600, 800),
+    "article-rapatriement": ("Tasha Kostyuk", "Image d'ouverture de l'article sur le rapatriement sanitaire", 1600, 800),
+    "article-retour-france": ("Sugarman Joe", "Image d'ouverture de l'article sur le retour en France", 1600, 800),
+    "article-succession": ("Michael D Beckwith", "Image d'ouverture de l'article sur la succession", 1600, 600),
+}
+PHOTO_ARTICLES = {
+    "rapatriement-sanitaire-assistance": "article-rapatriement",
+    "retour-en-france-fiscal-patrimonial": "article-retour-france",
+    "droits-de-succession-et-de-donation": "article-succession",
+}
+
+
+def photo(nom):
+    if nom not in PHOTOS:
+        return ""
+    auteur, alt, w, h = PHOTOS[nom]
+    return (f'<figure class="photo"><img src="/assets/photos/{nom}.jpg" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy">'
+            f'<figcaption>Photo : {e(auteur)}, Unsplash</figcaption></figure>')
+
+
 def _entete(d, picto_theme=None, extra=""):
     p = f'<div class="entete-picto">{picto(picto_theme)}</div>' if picto_theme else ""
     return (f'<header class="entete"><div class="conteneur">{p}<div><h1>{e(d["titre"])}</h1>'
@@ -415,7 +447,7 @@ def page_article(d, liens=None):
     marge = (f'{_sommaire(d)}<p class="lien-marge"><a href="/contact/#rendez-vous">Une question sur ce sujet ? Parlons-en en 30 minutes.</a></p>')
     resume = f'<div class="resume"><p class="etiquette">En bref</p>{d["resume_html"]}</div>' if d.get("resume_html") else ""
     corps = (f'<div class="conteneur"><div class="article"><div class="marge">{marge}</div>'
-             f'<div class="texte">{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
+             f'<div class="texte">{photo(PHOTO_ARTICLES.get(d["url"].strip("/").split("/")[-1], ""))}{resume}<div class="prose">{d.get("corps_html", "")}</div></div></div></div>')
     suite = ""
     lies = liens.get("lies") or []
     if lies or hub:
@@ -451,7 +483,8 @@ def page_hub(d, sections, faq_html=""):
              'retrouvez ce thème dans votre zone.</p><ul>'
              + "".join(f'<li><a href="/{z["slug"]}/#{e(t)}">{e(z["libelle"])}</a></li>' for z in ZONES) + "</ul></section>")
     faq = f'<section class="faq-theme"><h2>Questions fréquentes</h2>{faq_html}</section>' if faq_html else ""
-    corps = (f'{_entete(d, t)}<div class="conteneur hub t-{t or "neutre"}"><div class="prose intro-hub">{d.get("corps_html", "")}</div>'
+    ph = photo("hub-" + {"epargne-investissement": "epargne", "protection-prevoyance": "protection", "assurances-rapatriement": "assurances", "transmission-succession": "transmission", "fiscalite-residence": "fiscalite"}.get(t, ""))
+    corps = (f'{_entete(d, t)}<div class="conteneur">{ph}</div><div class="conteneur hub t-{t or "neutre"}"><div class="prose intro-hub">{d.get("corps_html", "")}</div>'
              f'{blocs}{bande}{faq}{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, f"page-hub t-{t or 'neutre'}", _ld(d), d.get("fil"), d.get("noindex"))
 
@@ -478,7 +511,7 @@ def page_zone(d, par_theme, pays_docs):
                          if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
                          f'Voir le <a href="/{t["slug"]}/">thème général</a>.</p>') + "</section>")
     pays = f'<section class="rubrique" id="pays"><h2>Guides pays</h2>{cartes(pays_docs, "zone")}</section>' if pays_docs else ""
-    corps = (f'{_entete(d)}<div class="conteneur"><div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
+    corps = (f'{_entete(d)}<div class="conteneur">{photo("zone-" + z)}<div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
              f'<figure class="carte-wrap petite">{carte_zones(z)}</figure></div>{pays}{rubriques}{bloc_cta()}</div>')
     return gabarit(d["titre"], d.get("desc", ""), d["url"], corps, "page-zone", _ld(d), d.get("fil"), d.get("noindex"))
 

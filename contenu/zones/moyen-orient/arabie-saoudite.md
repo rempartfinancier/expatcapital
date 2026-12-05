@@ -154,7 +154,7 @@ Les risques sont de trois ordres.
 
 **Le droit et la vie quotidienne.** Les lois sur les mœurs, l'alcool, les médicaments, la liberté d'expression et les droits des femmes ou des minorités diffèrent profondément du droit français. Informez-vous sur la fiche officielle et sur le contrat de travail avant de signer.
 
-**Le patrimoine et la dépendance à l'employeur.** Votre iqama, votre assurance et votre logement dépendent d'un seul interlocuteur. Une rupture de contrat peut vous obliger à quitter le pays rapidement. Gardez des liquidités en France, une assurance qui ne dépend pas de l'employeur et un plan de retour écrit.
+**Le patrimoine et la dépendance à l'employeur.** Votre iqama, votre assurance et votre logement dépendent tous de votre employeur. Une rupture de contrat peut vous obliger à quitter le pays rapidement. Gardez des liquidités en France, une assurance qui ne dépend pas de l'employeur et un plan de retour écrit.
 
 Une comparaison utile : le [guide pour s'installer au Qatar](/moyen-orient/qatar/) décrit une situation voisine, avec son propre cadre de sécurité. Les deux pays ne se superposent pas : relisez chaque fiche officielle.
 

@@ -124,6 +124,11 @@ class Site:
             with open(os.path.join(self.assets, nom), "w") as f:
                 f.write(texte)
         self.ecrire_brut(os.path.join(self.assets, "schemas", "test", "schema-test.svg"), SVG)
+        racine_photos = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "photos")
+        os.makedirs(os.path.join(self.assets, "photos"))
+        for nom in os.listdir(racine_photos):
+            if nom.endswith(".jpg"):
+                self.ecrire_brut(os.path.join(self.assets, "photos", nom), "x")
         self.ecrire_brut(self.redirections, "ancienne_url,nouvelle_url\n/ancien-article/,/epargne-investissement/article-test/\n")
         self.fabriquer()
 

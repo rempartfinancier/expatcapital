@@ -11,7 +11,7 @@ maj: 2026-12-04
 
 ## Que fait Expat Capital ?
 
-Expat Capital conseille les Français qui vivent hors de France, s'apprêtent à partir ou envisagent de revenir, sur deux sujets : leur patrimoine et leur protection. Un seul interlocuteur garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
+Expat Capital conseille les Français qui vivent hors de France, s'apprêtent à partir ou envisagent de revenir, sur deux sujets : leur patrimoine et leur protection. Un interlocuteur unique par zone garde la vue d'ensemble, de l'épargne à la couverture santé, de la transmission à la responsabilité civile.
 
 Le site couvre six zones, présentées de la même façon : l'[Europe](/europe/), l'[Amérique latine](/amerique-latine/), l'[Amérique du Nord](/amerique-du-nord/), l'[Afrique](/afrique/), l'[Asie-Pacifique](/asie-pacifique/) et le [Moyen-Orient](/moyen-orient/). Il s'organise en cinq thèmes : [épargne et investissement](/epargne-investissement/), [protection et prévoyance](/protection-prevoyance/), [assurances et rapatriement](/assurances-rapatriement/), [transmission et succession](/transmission-succession/), [fiscalité et résidence](/fiscalite-residence/).
 
