@@ -3,21 +3,21 @@
 <desc id="pp2-d">Barres à partir de zéro : besoins de 575 000 euros (revenu à remplacer 360, crédit 120, études 80, frais immédiats 15) contre 330 000 euros de ressources existantes (épargne 90, capital de l'employeur 120, prêt assuré 120). Le manque est de 245 000 euros. Exemple fictif.</desc>
 <style>
 .pp2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.pp2 .fond{fill:var(--blanc,#FFFDF8);stroke:var(--filet,#D9D1C1);stroke-width:1.5}
-.pp2 .boite{fill:var(--ciel-pale,#DCEFF9);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp2 .vide{fill:url(#pp2h);stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
-.pp2 .neutre{fill:var(--blanc,#FFFDF8);stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linejoin:round}
-.pp2 .trait{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp2 .ac{fill:none;stroke:var(--crayon,#A8402A);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.pp2 .t{font-size:15px;fill:var(--texte,#1C2433)}
-.pp2 .b{font-weight:700;fill:var(--encre,#0A1628)}
-.pp2 .g{font-size:13px;fill:var(--gris,#5A6474)}
-.pp2 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--gris,#5A6474)}
-.pp2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--crayon,#A8402A)}
-.pp2 .pt{fill:var(--encre,#0A1628)}
-.pp2 .po{fill:none;stroke:var(--encre,#0A1628);stroke-width:1.75}
+.pp2 .fond{fill:var(--blanc,#FFFFFF);stroke:var(--bord,#E3E3E3);stroke-width:1.5}
+.pp2 .boite{fill:var(--clair,#F7F7F7);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp2 .vide{fill:url(#pp2h);stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-dasharray:6 4;stroke-linejoin:round}
+.pp2 .neutre{fill:var(--blanc,#FFFFFF);stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linejoin:round}
+.pp2 .trait{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp2 .ac{fill:none;stroke:var(--bleu,#3338A0);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pp2 .t{font-size:15px;fill:var(--nuit,#14163F)}
+.pp2 .b{font-weight:700;fill:var(--royal,#1F2470)}
+.pp2 .g{font-size:13px;fill:var(--bleu,#3338A0)}
+.pp2 .h{font-size:13px;font-weight:700;letter-spacing:.06em;fill:var(--bleu,#3338A0)}
+.pp2 .a{font:italic 15px Charter,Georgia,serif;fill:var(--bleu,#3338A0)}
+.pp2 .pt{fill:var(--royal,#1F2470)}
+.pp2 .po{fill:none;stroke:var(--royal,#1F2470);stroke-width:1.75}
 </style>
-<defs><pattern id="pp2h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#A8402A" stroke-width="1" opacity=".45"/></pattern></defs>
+<defs><pattern id="pp2h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#3338A0" stroke-width="1" opacity=".45"/></pattern></defs>
 <rect class="fond" x="2" y="2" width="716" height="376" rx="4"/>
 <text class="h" x="30" y="36">EXEMPLE FICTIF : foyer de quatre personnes, montants en milliers d'euros</text>
 <text class="t b" x="40" y="76">Besoins si le parent assuré décède : 575</text>

@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" role="img" aria-labelledby="a07-t a07-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--encre)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" role="img" aria-labelledby="a07-t a07-d" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" style="color:var(--royal,#1F2470)">
 <title id="a07-t">Euro contre peso mexicain et réal brésilien, 2014 à 2025</title>
 <desc id="a07-d">Courbes de la valeur moyenne annuelle d'un euro en pesos mexicains et en réais, indice 100 en 2014, d'après la Banque centrale européenne. En 2025, l'euro vaut environ 123 en indice pour le peso et 202 pour le réal.</desc>
-<path d="M70 256 L640 256" stroke="var(--filet)" stroke-width="1"/>
-<text x="62" y="260.0" text-anchor="end" font-size="13" stroke="none" fill="var(--texte)">100</text>
-<path d="M70 171 L640 171" stroke="var(--filet)" stroke-width="1"/>
-<text x="62" y="175.0" text-anchor="end" font-size="13" stroke="none" fill="var(--texte)">150</text>
-<path d="M70 86 L640 86" stroke="var(--filet)" stroke-width="1"/>
-<text x="62" y="90.0" text-anchor="end" font-size="13" stroke="none" fill="var(--texte)">200</text>
-<path d="M70 52 L70 290 L650 290" stroke="var(--gris)"/>
-<text x="70.0" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">2014</text>
-<text x="225.45454545454547" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">2017</text>
-<text x="380.90909090909093" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">2020</text>
-<text x="536.3636363636364" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">2023</text>
-<text x="640.0" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--texte)">2025</text>
-<path d="M70 256 L122 224 L174 216 L225 229 L277 191 L329 186 L381 105 L433 78 L485 130 L536 132 L588 108 L640 82" stroke="var(--crayon)" stroke-width="2.25"/>
-<path d="M70 256 L122 256 L174 227 L225 221 L277 207 L329 218 L381 190 L433 195 L485 222 L536 241 L588 235 L640 217" stroke="var(--bleu)" stroke-width="2.25" stroke-dasharray="7 4"/>
-<text x="648.0" y="86.18589743589746" text-anchor="start" font-size="13" stroke="none" fill="var(--crayon)">Réal (BRL)</text>
-<text x="648.0" y="221.39864099660247" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu)">Peso (MXN)</text>
-<text x="70" y="14" text-anchor="start" font-size="12" stroke="none" fill="var(--gris)">Indice : 100 = valeur moyenne 2014 de 1 euro exprimée en monnaie locale.</text>
-<text x="70" y="30" text-anchor="start" font-size="12" stroke="none" fill="var(--gris)">Plus l'indice monte, plus un euro achète de monnaie locale.</text>
-<text x="360" y="345" text-anchor="middle" font-size="12" stroke="none" fill="var(--gris)">Moyennes annuelles, taux de référence de la BCE. L'axe ne part pas de zéro.</text>
+<path d="M70 256 L640 256" stroke="var(--bord,#E3E3E3)" stroke-width="1"/>
+<text x="62" y="260.0" text-anchor="end" font-size="13" stroke="none" fill="var(--nuit,#14163F)">100</text>
+<path d="M70 171 L640 171" stroke="var(--bord,#E3E3E3)" stroke-width="1"/>
+<text x="62" y="175.0" text-anchor="end" font-size="13" stroke="none" fill="var(--nuit,#14163F)">150</text>
+<path d="M70 86 L640 86" stroke="var(--bord,#E3E3E3)" stroke-width="1"/>
+<text x="62" y="90.0" text-anchor="end" font-size="13" stroke="none" fill="var(--nuit,#14163F)">200</text>
+<path d="M70 52 L70 290 L650 290" stroke="var(--bleu,#3338A0)"/>
+<text x="70.0" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">2014</text>
+<text x="225.45454545454547" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">2017</text>
+<text x="380.90909090909093" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">2020</text>
+<text x="536.3636363636364" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">2023</text>
+<text x="640.0" y="310" text-anchor="middle" font-size="13" stroke="none" fill="var(--nuit,#14163F)">2025</text>
+<path d="M70 256 L122 224 L174 216 L225 229 L277 191 L329 186 L381 105 L433 78 L485 130 L536 132 L588 108 L640 82" stroke="var(--bleu,#3338A0)" stroke-width="2.25"/>
+<path d="M70 256 L122 256 L174 227 L225 221 L277 207 L329 218 L381 190 L433 195 L485 222 L536 241 L588 235 L640 217" stroke="var(--bleu,#3338A0)" stroke-width="2.25" stroke-dasharray="7 4"/>
+<text x="648.0" y="86.18589743589746" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">Réal (BRL)</text>
+<text x="648.0" y="221.39864099660247" text-anchor="start" font-size="13" stroke="none" fill="var(--bleu,#3338A0)">Peso (MXN)</text>
+<text x="70" y="14" text-anchor="start" font-size="12" stroke="none" fill="var(--bleu,#3338A0)">Indice : 100 = valeur moyenne 2014 de 1 euro exprimée en monnaie locale.</text>
+<text x="70" y="30" text-anchor="start" font-size="12" stroke="none" fill="var(--bleu,#3338A0)">Plus l'indice monte, plus un euro achète de monnaie locale.</text>
+<text x="360" y="345" text-anchor="middle" font-size="12" stroke="none" fill="var(--bleu,#3338A0)">Moyennes annuelles, taux de référence de la BCE. L'axe ne part pas de zéro.</text>
 </svg>

@@ -327,3 +327,36 @@ figcaption{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--filet)
 .photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:0}
 .photo figcaption{margin:.35rem 0 0;padding:0;border:0;font-size:.75rem;color:var(--gris)}
 @media (min-width:700px){.photo img{aspect-ratio:16/7}}
+
+/* Lot D : accordéons FAQ, charte bleu nuit / jaune. Titres Archivo Black, pas d'animation. */
+.faq{margin:1.5rem 0;border-top:2px solid var(--royal)}
+.faq .qr{border-bottom:1px solid var(--bord)}
+.faq .qr>summary{display:flex;align-items:center;gap:1rem;min-height:56px;padding:.5rem 0;font:400 1.05rem/1.35 var(--titre);color:var(--royal)}
+.faq .qr>summary::after{content:"+";margin-left:auto;flex:none;width:2rem;height:2rem;display:grid;place-items:center;border-radius:50%;background:var(--jaune);color:var(--brun);font:700 1.25rem var(--sans)}
+.faq .qr[open]>summary::after{content:"\2212"}
+.faq .qr>summary:focus-visible{outline:3px solid var(--royal);outline-offset:2px}
+.faq .qr:target>summary{background:var(--clair)}
+.faq-outil{margin:0 0 .75rem;text-align:right}
+.faq-tout{min-height:44px;padding:0 1rem;border:1.5px solid var(--bleu);border-radius:var(--r);background:var(--blanc);color:var(--bleu);font:600 .95rem var(--sans);cursor:pointer}
+.faq-tout:focus-visible{outline:3px solid var(--royal);outline-offset:2px}
+
+/* Lot B : méga-menu (panneau sombre). Bureau seulement ; le menu mobile reste inchangé. */
+@media (min-width:900px){
+  .menu li.mega-li{position:static}
+  .barre{position:relative}
+  .deroule.mega>.panneau{position:absolute;left:0;right:0;top:100%;z-index:20;padding:1.25rem 1.5rem;background:var(--nuit);color:var(--clair);border-top:1px solid var(--bord-sombre);border-bottom:1px solid var(--bord-sombre)}
+  .deroule.mega:not([open])>.panneau{display:none}
+  .deroule.mega .panneau ul{list-style:none;margin:0;padding:0}
+  .deroule.mega .panneau a{color:var(--clair);text-decoration:none;font:1rem var(--sans)}
+  .deroule.mega .panneau a:hover{background:var(--royal)}
+  .deroule.mega .panneau a:focus-visible,.deroule.mega>summary:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+  .mega-themes{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem}
+  .mega-themes a{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;min-height:44px;height:100%;padding:.75rem;background:var(--royal);border-radius:var(--r);border:1px solid var(--bord-sombre)}
+  .mega-themes .pic svg{width:32px;height:32px;display:block}
+  .mega-themes .lib{font:700 1rem var(--sans)}
+  .mega-themes .court{font:.85rem/1.4 var(--sans);color:var(--sable)}
+  .mega-zones{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .mega-zones a{display:flex;align-items:center;min-height:44px;padding:0 .75rem;background:var(--royal);border-radius:var(--r)}
+  .mega-zones .tout{grid-column:1/-1;border:0;margin:0}
+  .mega-zones .tout a{background:transparent;color:var(--jaune);font:600 .95rem var(--sans)}
+}

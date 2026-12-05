@@ -70,6 +70,7 @@ import html
 import json
 import os
 import re
+import importlib.util
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(ICI, "assets")
@@ -113,6 +114,19 @@ _Z = {z["slug"]: z for z in ZONES}
 
 def e(s):
     return html.escape(str(s), quote=True)
+
+
+def _composant(nom):
+    """Charge composants/<nom>.py par son chemin (build.py importe ce fichier sans modifier sys.path)."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), "composants", nom + ".py")
+    spec = importlib.util.spec_from_file_location("composants_" + nom, chemin)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+_MENU = _composant("menu")
+_FAQ = _composant("faq")
 
 
 def date_fr(iso):
@@ -226,8 +240,7 @@ def bloc_etapes(items):
 
 
 def bloc_faq(items):
-    return '<div class="faq">' + "".join(
-        f'<details><summary>{q}</summary><div class="reponse">{r}</div></details>' for q, r in items) + "</div>"
+    return _FAQ.bloc_faq(items)
 
 
 def bloc_zones(lignes):
@@ -290,8 +303,8 @@ def entete_site():
     return f"""<header class="haut"><div class="conteneur barre">
 {logo()}
 <nav class="menu" aria-label="Principal"><ul>
-<li><details class="deroule"><summary>Thèmes</summary><ul>{_liens_theme()}</ul></details></li>
-<li><details class="deroule"><summary>Zones</summary><ul>{_liens_zone()}<li class="tout"><a href="/zones/">Carte des zones</a></li></ul></details></li>
+<li class="mega-li">{_MENU.menu_deroulant("Thèmes", _MENU.panneau_themes(THEMES, picto))}</li>
+<li class="mega-li">{_MENU.menu_deroulant("Zones", _MENU.panneau_zones(ZONES))}</li>
 <li><a href="/accompagnement/">Accompagnement</a></li>
 <li><a href="/a-propos/">À propos</a></li>
 </ul></nav>

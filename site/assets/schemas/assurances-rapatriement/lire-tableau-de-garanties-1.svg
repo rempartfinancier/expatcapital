@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="ltg1-t ltg1-d" fill="none" stroke="var(--encre,#0A1628)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="ltg1-t ltg1-d" fill="none" stroke="var(--royal,#1F2470)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14">
 <title id="ltg1-t">Tableau de garanties fictif annoté</title>
 <desc id="ltg1-d">Un tableau de garanties fictif à quatre lignes (hospitalisation, soins courants, dentaire, maternité) avec plafond, franchise et délai de carence. Quatre annotations au crayon rouge montrent où lire le plafond, la franchise, le délai de carence et les exclusions.</desc>
-<path d="M10 10c200-4 400 3 700-1v400c-250 4-450-2-700 1Z" stroke="var(--filet,#D9D1C1)" fill="var(--papier,#F6F3EC)"/>
-<path d="M30 30c140-3 330 2 460-1 2 34 1 50 0 60-140 3-330-2-460 1-2-20-2-40 0-60Z" fill="var(--ciel-pale,#DCEFF9)"/>
-<text x="44" y="66" font-weight="600" fill="var(--encre,#0A1628)" stroke="none">Garantie</text>
-<text x="190" y="66" font-weight="600" fill="var(--encre,#0A1628)" stroke="none">Plafond</text>
-<text x="310" y="66" font-weight="600" fill="var(--encre,#0A1628)" stroke="none">Franchise</text>
-<text x="408" y="66" font-weight="600" fill="var(--encre,#0A1628)" stroke="none">Carence</text>
-<path d="M30 90c140-3 330 2 460-1M30 134c140-3 330 2 460-1M30 178c140-3 330 2 460-1M30 222c140-3 330 2 460-1M30 266c140-3 330 2 460-1" stroke="var(--filet,#D9D1C1)"/>
-<text x="44" y="118" fill="var(--texte,#1C2433)" stroke="none">Hospitalisation</text><text x="190" y="118" fill="var(--texte,#1C2433)" stroke="none">A par an</text><text x="310" y="118" fill="var(--texte,#1C2433)" stroke="none">B par sinistre</text><text x="408" y="118" fill="var(--texte,#1C2433)" stroke="none">aucune</text>
-<text x="44" y="162" fill="var(--texte,#1C2433)" stroke="none">Soins courants</text><text x="190" y="162" fill="var(--texte,#1C2433)" stroke="none">C par an</text><text x="310" y="162" fill="var(--texte,#1C2433)" stroke="none">D par an</text><text x="408" y="162" fill="var(--texte,#1C2433)" stroke="none">1 mois</text>
-<text x="44" y="206" fill="var(--texte,#1C2433)" stroke="none">Dentaire</text><text x="190" y="206" fill="var(--texte,#1C2433)" stroke="none">E par an</text><text x="310" y="206" fill="var(--texte,#1C2433)" stroke="none">aucune</text><text x="408" y="206" fill="var(--texte,#1C2433)" stroke="none">6 mois</text>
-<text x="44" y="250" fill="var(--texte,#1C2433)" stroke="none">Maternité</text><text x="190" y="250" fill="var(--texte,#1C2433)" stroke="none">F par grossesse</text><text x="310" y="250" fill="var(--texte,#1C2433)" stroke="none">G</text><text x="408" y="250" fill="var(--texte,#1C2433)" stroke="none">10 mois</text>
-<text x="44" y="294" fill="var(--texte,#1C2433)" stroke="none">Exclusions : voir les conditions générales</text>
+<path d="M10 10c200-4 400 3 700-1v400c-250 4-450-2-700 1Z" stroke="var(--bord,#E3E3E3)" fill="var(--clair,#F7F7F7)"/>
+<path d="M30 30c140-3 330 2 460-1 2 34 1 50 0 60-140 3-330-2-460 1-2-20-2-40 0-60Z" fill="var(--clair,#F7F7F7)"/>
+<text x="44" y="66" font-weight="600" fill="var(--royal,#1F2470)" stroke="none">Garantie</text>
+<text x="190" y="66" font-weight="600" fill="var(--royal,#1F2470)" stroke="none">Plafond</text>
+<text x="310" y="66" font-weight="600" fill="var(--royal,#1F2470)" stroke="none">Franchise</text>
+<text x="408" y="66" font-weight="600" fill="var(--royal,#1F2470)" stroke="none">Carence</text>
+<path d="M30 90c140-3 330 2 460-1M30 134c140-3 330 2 460-1M30 178c140-3 330 2 460-1M30 222c140-3 330 2 460-1M30 266c140-3 330 2 460-1" stroke="var(--bord,#E3E3E3)"/>
+<text x="44" y="118" fill="var(--nuit,#14163F)" stroke="none">Hospitalisation</text><text x="190" y="118" fill="var(--nuit,#14163F)" stroke="none">A par an</text><text x="310" y="118" fill="var(--nuit,#14163F)" stroke="none">B par sinistre</text><text x="408" y="118" fill="var(--nuit,#14163F)" stroke="none">aucune</text>
+<text x="44" y="162" fill="var(--nuit,#14163F)" stroke="none">Soins courants</text><text x="190" y="162" fill="var(--nuit,#14163F)" stroke="none">C par an</text><text x="310" y="162" fill="var(--nuit,#14163F)" stroke="none">D par an</text><text x="408" y="162" fill="var(--nuit,#14163F)" stroke="none">1 mois</text>
+<text x="44" y="206" fill="var(--nuit,#14163F)" stroke="none">Dentaire</text><text x="190" y="206" fill="var(--nuit,#14163F)" stroke="none">E par an</text><text x="310" y="206" fill="var(--nuit,#14163F)" stroke="none">aucune</text><text x="408" y="206" fill="var(--nuit,#14163F)" stroke="none">6 mois</text>
+<text x="44" y="250" fill="var(--nuit,#14163F)" stroke="none">Maternité</text><text x="190" y="250" fill="var(--nuit,#14163F)" stroke="none">F par grossesse</text><text x="310" y="250" fill="var(--nuit,#14163F)" stroke="none">G</text><text x="408" y="250" fill="var(--nuit,#14163F)" stroke="none">10 mois</text>
+<text x="44" y="294" fill="var(--nuit,#14163F)" stroke="none">Exclusions : voir les conditions générales</text>
 <path d="M30 30c140-3 330 2 460-1 2 90 2 190 0 280-140 3-330-2-460 1-2-90-3-190 0-280Z"/>
-<path d="M262 112c100 4 220 18 294 30" stroke="var(--crayon,#A8402A)"/>
-<path d="M560 118c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)"/>
-<text x="632" y="140" text-anchor="middle" font-weight="600" fill="var(--crayon,#A8402A)" stroke="none">Plafond :</text><text x="632" y="158" text-anchor="middle" fill="var(--texte,#1C2433)" stroke="none">le maximum versé</text>
-<path d="M560 190c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)"/>
-<text x="632" y="212" text-anchor="middle" font-weight="600" fill="var(--crayon,#A8402A)" stroke="none">Franchise :</text><text x="632" y="230" text-anchor="middle" fill="var(--texte,#1C2433)" stroke="none">votre part d'abord</text>
-<path d="M560 262c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--crayon-pale,#F4E1DA)" stroke="var(--crayon,#A8402A)"/>
-<text x="632" y="284" text-anchor="middle" font-weight="600" fill="var(--crayon,#A8402A)" stroke="none">Carence :</text><text x="632" y="302" text-anchor="middle" fill="var(--texte,#1C2433)" stroke="none">garantie pas encore active</text>
-<path d="M556 190c-20-4-40-10-62-14" stroke="var(--crayon,#A8402A)"/><path d="M556 288c-30 2-50 0-64-6" stroke="var(--crayon,#A8402A)"/>
-<path d="M36 276c120-2 250 2 380-1 1 9 1 18 0 28-130 2-260-1-380 1-1-10-1-19 0-28Z" stroke="var(--crayon,#A8402A)" stroke-dasharray="6 4"/>
-<text x="30" y="352" fill="var(--crayon,#A8402A)" stroke="none" font-weight="600">Exclusions : la ligne qui peut vider une garantie.</text>
-<text x="30" y="376" fill="var(--gris,#5A6474)" stroke="none">Lettres A à G : montants volontairement absents. Tableau fictif, pédagogique.</text>
+<path d="M262 112c100 4 220 18 294 30" stroke="var(--bleu,#3338A0)"/>
+<path d="M560 118c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="632" y="140" text-anchor="middle" font-weight="600" fill="var(--bleu,#3338A0)" stroke="none">Plafond :</text><text x="632" y="158" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">le maximum versé</text>
+<path d="M560 190c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="632" y="212" text-anchor="middle" font-weight="600" fill="var(--bleu,#3338A0)" stroke="none">Franchise :</text><text x="632" y="230" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">votre part d'abord</text>
+<path d="M560 262c70-3 130 2 144-1 2 24 1 40 0 52-50 2-100 0-144 1-2-18-2-34 0-52Z" fill="var(--clair,#F7F7F7)" stroke="var(--bleu,#3338A0)"/>
+<text x="632" y="284" text-anchor="middle" font-weight="600" fill="var(--bleu,#3338A0)" stroke="none">Carence :</text><text x="632" y="302" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">garantie pas encore active</text>
+<path d="M556 190c-20-4-40-10-62-14" stroke="var(--bleu,#3338A0)"/><path d="M556 288c-30 2-50 0-64-6" stroke="var(--bleu,#3338A0)"/>
+<path d="M36 276c120-2 250 2 380-1 1 9 1 18 0 28-130 2-260-1-380 1-1-10-1-19 0-28Z" stroke="var(--bleu,#3338A0)" stroke-dasharray="6 4"/>
+<text x="30" y="352" fill="var(--bleu,#3338A0)" stroke="none" font-weight="600">Exclusions : la ligne qui peut vider une garantie.</text>
+<text x="30" y="376" fill="var(--bleu,#3338A0)" stroke="none">Lettres A à G : montants volontairement absents. Tableau fictif, pédagogique.</text>
 </svg>

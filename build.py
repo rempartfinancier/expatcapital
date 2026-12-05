@@ -1268,6 +1268,14 @@ def main(argv=None):
         f.write(page_404)
     if os.path.isdir(cfg.assets):
         shutil.copytree(cfg.assets, os.path.join(cfg.site, "assets"))
+        # Composants (DESIGN-V3 lot 0) : css/*.css et js/*.js sont ajoutés à style.css et site.js.
+        for dossier, cible, ext in (("css", "style.css", ".css"), ("js", "site.js", ".js")):
+            src = os.path.join(ROOT, dossier)
+            if os.path.isdir(src):
+                with open(os.path.join(cfg.site, "assets", cible), "a", encoding="utf-8") as f:
+                    for nom in sorted(os.listdir(src)):
+                        if nom.endswith(ext):
+                            f.write("\n" + lire(os.path.join(src, nom)))
     urls_sitemap = sorted(u for u in pages if u != "/plan-du-site/")
     dates = {u: (par_url[u]["maj"] or datetime.date.today().isoformat()) for u in urls_sitemap}
     with open(os.path.join(cfg.site, "sitemap.xml"), "w", encoding="utf-8") as f:
