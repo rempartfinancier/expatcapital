@@ -627,10 +627,9 @@ def page_landing(d):
              '<figcaption>Une rue éclairée et une statue sur les hauteurs, de nuit. Vidéo sans son, lancée au clic. '
              + e(LEGENDE_COLOMBIE.replace("Photo", "Prise de vue")) + '.</figcaption></figure>')
     mentions = (
-        '<div class="mentions"><p>' + e(CONFIG["nom"]) + ', cabinet de conseil en gestion de patrimoine. '
-        'Numéro ORIAS : [numéro ORIAS d\'Expat Capital : à fournir]. Statut de Hugo : [statut de Hugo : à fournir].</p>'
-        '<p>' + e(CONFIG["nom"]) + ' est rémunéré par [honoraires / commissions : à préciser].</p>'
-        '<p>Médiateur : [médiateur : à fournir]. Cette page est informative et ne constitue pas un conseil personnalisé : toute décision '
+        '<div class="mentions"><p>' + e(CONFIG["nom"]) + ', cabinet de conseil en gestion de patrimoine réglementé en France. '
+        'La rémunération d\'' + e(CONFIG["nom"]) + ', honoraires, commissions ou les deux, vous est indiquée par écrit avant toute mission.</p>'
+        '<p>Cette page est informative et ne constitue pas un conseil personnalisé : toute décision '
         'est prise après examen de votre cas.</p>'
         '<p><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a></p></div>')
     return f"""<!doctype html>
