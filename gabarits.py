@@ -193,6 +193,13 @@ def cartes(docs, contexte="theme"):
     return '<div class="cartes">' + "".join(carte_article(x, contexte) for x in docs) + "</div>"
 
 
+def cartes_limitees(docs, contexte="theme", n=4):
+    if len(docs) <= n:
+        return cartes(docs, contexte)
+    return (cartes(docs[:n], contexte) + f'<details class="reste"><summary>Voir les {len(docs) - n} autres</summary>'
+            + cartes(docs[n:], contexte) + "</details>")
+
+
 def bloc_figure(svg, legende, source="", large=False):
     src = f'<span class="source">Source : {e(source)}</span>' if source else ""
     return (f'<figure class="schema{" large" if large else ""}" tabindex="0">{svg}'
@@ -439,7 +446,7 @@ def page_hub(d, sections, faq_html=""):
     for n, s in enumerate(sections, 1):
         intro = f'<div class="intro">{s["intro"]}</div>' if s.get("intro") else ""
         blocs += (f'<section class="rubrique" id="r{n}"><h2><span class="num">{n:02d}</span>{e(s["titre"])}</h2>{intro}'
-                  f'{cartes(s.get("docs", []), "theme")}</section>')
+                  f'{cartes_limitees(s.get("docs", []), "theme", 4)}</section>')
     bande = ('<section class="bande-zones"><h2>Selon votre zone</h2><p>Les règles varient d\'un pays à l\'autre : '
              'retrouvez ce thème dans votre zone.</p><ul>'
              + "".join(f'<li><a href="/{z["slug"]}/#{e(t)}">{e(z["libelle"])}</a></li>' for z in ZONES) + "</ul></section>")
@@ -467,7 +474,8 @@ def page_zone(d, par_theme, pays_docs):
         docs = par_theme.get(t["slug"]) or []
         rubriques += (f'<section class="rubrique t-{t["slug"]}" id="{t["slug"]}"><h2><span class="picto-s">{picto(t["slug"])}</span>'
                       f'{e(t["libelle"])}</h2>'
-                      + (cartes(docs, "zone") if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
+                      + (cartes(docs[:3], "zone") + (f'<p class="tout-voir"><a href="/{t["slug"]}/">Tout voir</a></p>' if len(docs) > 3 else "")
+                         if docs else '<p class="vide">Pas encore de contenu pour ce thème dans cette zone. '
                          f'Voir le <a href="/{t["slug"]}/">thème général</a>.</p>') + "</section>")
     pays = f'<section class="rubrique" id="pays"><h2>Guides pays</h2>{cartes(pays_docs, "zone")}</section>' if pays_docs else ""
     corps = (f'{_entete(d)}<div class="conteneur"><div class="zone-tete"><div class="prose">{d.get("corps_html", "")}</div>'
@@ -484,7 +492,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
             f'<p class="chapo">{e(d.get("desc", ""))}</p>'
             f'<p><a class="bouton" href="/contact/#rendez-vous">Réserver un appel de 30 minutes</a> '
             f'<a class="lien-sec" href="/accompagnement/">Voir comment nous travaillons</a></p></div>'
-            f'<p class="annot" aria-hidden="true">six zones,<br>cinq thèmes,<br>un seul interlocuteur</p></div></section>')
+            f'</div></section>')
     ou = ('<section class="conteneur bloc"><h2>Où en êtes-vous ?</h2><ul class="parcours">'
           + "".join(f'<li><a href="{e(u)}"><span class="n">{i}</span><strong>{e(t)}</strong><span>{e(p)}</span></a></li>'
                     for i, (t, p, u) in enumerate(parcours, 1)) + "</ul></section>")
@@ -510,7 +518,7 @@ def page_accueil(d, themes_docs, prioritaires, parcours=None):
              f'{bloc_frise([(t, f"<p>{e(c)}</p>") for t, c in etapes])}'
              f'<p><a class="lien-sec" href="/accompagnement/">Détail de l\'offre et tarifs</a></p></section>')
     prio = (f'<section class="conteneur bloc"><h2>À lire en premier</h2>{cartes(prioritaires[:6], "accueil")}</section>' if prioritaires else "")
-    corps = hero + ou + intro + themes + zones + frise + prio + f'<div class="conteneur">{bloc_cta()}</div>'
+    corps = hero + ou + intro + zones + f'<div class="conteneur">{bloc_cta()}</div>'
     ld = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": CONFIG["nom"],
           "description": d.get("desc", ""), "url": CONFIG["site_url"] + "/", "knowsLanguage": "fr"}
     return gabarit(d["titre"], d.get("desc", ""), "/", corps, "page-accueil", ld, None, d.get("noindex"))

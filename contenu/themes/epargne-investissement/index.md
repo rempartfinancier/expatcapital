@@ -16,6 +16,8 @@ Le point de départ est le [plan d'ensemble](/epargne-investissement/plan-epargn
 
 Aucun article de ce thème ne promet un rendement : un placement peut perdre de la valeur, et chaque règle fiscale renvoie à l'examen de votre situation.
 
+Pays par pays, voir les pages zones : [Europe](/europe/), [Amérique latine](/amerique-latine/), [Amérique du Nord](/amerique-du-nord/), [Afrique](/afrique/), [Asie-Pacifique](/asie-pacifique/), [Moyen-Orient](/moyen-orient/).
+
 :::rubrique Le plan d'ensemble et les contrats français
 Par où commencer, puis ce que deviennent l'assurance-vie, le PEA, le PER et le compte-titres après un départ.
 - /epargne-investissement/plan-epargne-investissement-expatrie/
@@ -51,36 +53,6 @@ Cotiser, percevoir sa retraite à l'étranger, financer les études des enfants,
 - /epargne-investissement/retraite-francaise-versee-etranger/
 - /epargne-investissement/epargne-etudes-enfants/
 - /epargne-investissement/actions-gratuites-stock-options/
-:::
-
-:::rubrique Ce qui se joue pays par pays
-Les produits, retraites locales et règles de change propres à chaque pays.
-- /amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/
-- /moyen-orient/emirats-arabes-unis/gratuity-epargne-golfe/
-- /afrique/maroc/comptes-devises-transfert-fonds-maghreb/
-- /asie-pacifique/singapour/cpf-mpf-epargne-retraite-locale/
-- /europe/suisse/2e-3e-pilier-francais/
-- /afrique/senegal/epargne-franc-cfa-ou-euro/
-- /amerique-latine/colombie/comparatif-cdt-colombie-depot-terme/
-- /amerique-latine/colombie/fonds-collectifs-colombie-comparatif/
-- /amerique-latine/colombie/titres-tes-uvr-colombie-inflation/
-- /amerique-latine/colombie/bourse-colombie-acces-expatrie/
-- /amerique-latine/colombie/pension-volontaire-colombie-expatrie/
-- /amerique-latine/mexique/cetes-mexique-epargne-expatrie/
-- /amerique-latine/mexique/udibonos-mexique-protection-inflation/
-- /amerique-latine/mexique/afore-mexique-retraite-expatrie/
-- /amerique-latine/mexique/fonds-inversion-mexique-comparatif/
-- /amerique-latine/bresil/tesouro-direto-bresil-expatrie/
-- /amerique-latine/bresil/cdb-lci-lca-bresil-comparatif/
-- /amerique-latine/bresil/previdencia-privee-pgbl-vgbl-bresil/
-- /amerique-latine/bresil/fii-fonds-immobiliers-bresil-expatrie/
-- /amerique-latine/chili/afp-chili-retraite-expatrie/
-- /amerique-latine/chili/ahorro-previsional-voluntario-chili/
-- /amerique-latine/perou/afp-perou-retraite-expatrie/
-- /amerique-latine/uruguay/uruguay-placements-expatrie-comparatif/
-- /amerique-latine/equateur/dollarisation-equateur-vivre-au-quotidien/
-- /amerique-latine/mexique/immobilier-mexique-achat-etrangers/
-- /amerique-latine/uruguay/immobilier-uruguay-achat-expatrie/
 :::
 
 :::rubrique Ce que ce thème change selon la zone

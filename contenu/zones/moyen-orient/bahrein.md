@@ -183,7 +183,7 @@ Pas forcément. Beaucoup de contrats limitent ou excluent les pays déconseillé
 
 **La prochaine étape.** Commencez par faire l'inventaire de vos comptes, contrats et assurances avec le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/). Puis vérifiez votre résidence fiscale avec [changer de résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/).
 
-**Où nous intervenons.** Expat Capital accompagne les expatriés avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter].
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Sur l'épargne locale, lisez aussi [gratuity et épargne dans le Golfe](/moyen-orient/emirats-arabes-unis/gratuity-epargne-golfe/). Les autres pays de la zone sont réunis sur la page [Moyen-Orient](/moyen-orient/).
 

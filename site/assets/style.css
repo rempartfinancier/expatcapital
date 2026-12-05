@@ -225,7 +225,7 @@ figcaption{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--filet)
 .hero{position:relative;padding:2.5rem 0 1.5rem}
 .hero>.conteneur{position:relative}
 .surtitre{margin:0 0 .75rem;font:700 .8rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--crayon)}
-.hero h1{font-size:clamp(2rem,5.2vw,3.5rem);letter-spacing:-.02em;max-width:19ch}
+.hero h1{font-size:clamp(2rem,4.6vw,3.25rem);letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
 .hero h1 em{font-style:italic;background:var(--ciel-pale);padding:0 .1em}
 .hero .chapo{margin:1.25rem 0 1.5rem}
 .annot{margin:1.5rem 0 0;padding-left:.9rem;border-left:2px solid var(--crayon);font:italic 1.15rem/1.35 var(--serif);color:var(--crayon);transform:rotate(-1.5deg);transform-origin:left}
@@ -286,9 +286,9 @@ figcaption{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--filet)
 .retour{font:.95rem var(--sans)}
 
 /* ---------- appel à l'action, rendez-vous ---------- */
-.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin:3rem 0;padding:1.5rem 0;border-top:2px solid var(--encre);border-bottom:1px solid var(--filet)}
+.cta{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1rem;margin:3rem 0;padding:1.5rem 0;border-top:2px solid var(--encre);border-bottom:1px solid var(--filet)}
 .cta-titre{margin:0 0 .25rem;font:700 1.3rem/1.25 var(--serif);color:var(--encre)}
-.cta p{margin:0;max-width:36rem}
+.cta p{margin:0 auto;max-width:36rem}
 .cta .bouton{flex:none}
 .rdv{margin:3rem 0 1rem}
 .cal-box{padding:2rem 1rem;background:var(--blanc);border:1px dashed var(--gris);border-radius:var(--r);text-align:center}

@@ -195,7 +195,7 @@ Cela dépend de l'adresse et de la nationalité des héritiers et de votre propr
 
 **La prochaine étape.** Faites d'abord l'inventaire de vos comptes, contrats et assurances avec le [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/). Ensuite, mettez vos couvertures en regard avec [comparer des devis d'assurance expatrié](/assurances-rapatriement/comparer-devis-assurance-expatrie/).
 
-**Où nous intervenons.** Expat Capital accompagne les Français qui vivent ou partent vivre à l'étranger, avec un seul interlocuteur et un ordre clair des décisions. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter]. Voyez aussi nos [tarifs](/accompagnement/#tarifs).
+**Où nous intervenons.** Vous vivez ici ? On regarde votre cas ensemble, en 30 minutes. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous), sans engagement. Nous vous disons ce que nous pouvons faire et par quoi commencer. Les honoraires, et toute commission éventuelle, sont annoncés par écrit [à compléter]. Voyez aussi nos [tarifs](/accompagnement/#tarifs).
 
 **Pour aller plus loin.** Les cinq thèmes du site prolongent ce guide : [Épargne et investissement](/epargne-investissement/), [Protection et prévoyance](/protection-prevoyance/), [Assurances et rapatriement](/assurances-rapatriement/), [Transmission et succession](/transmission-succession/), [Fiscalité et résidence](/fiscalite-residence/). Les autres pays de la zone sont réunis sur la page [Asie-Pacifique](/asie-pacifique/).
 

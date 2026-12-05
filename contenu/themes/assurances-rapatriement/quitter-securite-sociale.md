@@ -10,17 +10,15 @@ parent: /assurances-rapatriement/
 maj: 2026-12-04
 prioritaire: oui
 ---
-**Résumé.** En quittant la France pour vivre à l'étranger, vous perdez en général la couverture santé que votre activité ou votre résidence vous ouvrait. Trois voies existent : rester rattaché à votre régime d'origine dans des cas précis, relever du système du pays d'accueil, ou vous assurer à titre privé. Le risque n'est pas de ne pas avoir de solution. Il est de laisser un intervalle entre la fin des droits français et le début de la nouvelle couverture. Cet article vous donne l'ordre des questions à poser, les documents à demander et les erreurs à éviter. Les durées et seuils cités sont des repères, à vérifier à la date de publication auprès de votre caisse.
+**Résumé.** En quittant la France pour vivre à l'étranger, vous perdez en général la couverture santé que votre activité ou votre résidence vous ouvrait. Trois voies existent : rester rattaché à votre régime d'origine dans des cas précis, relever du système du pays d'accueil, ou vous assurer à titre privé. Le risque n'est pas de ne pas avoir de solution. Il est de laisser un intervalle entre la fin des droits français et le début de la nouvelle couverture. Les durées et seuils cités sont des repères, à vérifier à la date de publication auprès de votre caisse.
 
 Vous préparez un départ, et une question vous occupe plus que les autres : à quelle date vos droits français s'arrêtent-ils, et qui paiera si vous consultez un médecin la semaine suivante ? La carte Vitale reste dans votre portefeuille, ce qui donne l'impression que rien ne change. Or la carte n'est qu'un support. Ce qui compte, ce sont les droits ouverts derrière elle.
-
-Cet article répond à cette question dans l'ordre où elle se pose. Nous voyons d'abord pourquoi les droits s'arrêtent, puis les trois situations possibles, les cas de détachement, de contrat local et de retraite, l'effet de la destination, et enfin la méthode pour que l'ancienne et la nouvelle couverture se rejoignent. Il s'agit de repères généraux, pas d'un avis personnalisé : les règles d'affiliation varient selon votre statut, votre pays et votre caisse.
 
 ## Pourquoi perd-on sa couverture santé en quittant la France ?
 
 En France, la prise en charge des frais de santé repose sur la protection universelle maladie. Elle s'ouvre à deux titres : vous travaillez en France, ou vous y résidez de manière stable et régulière. La nationalité ne suffit pas à elle seule. Pour une personne sans activité, la condition de résidence retient en général une présence d'au moins six mois par an (à vérifier à la date de publication sur service-public.gouv.fr).
 
-Un départ durable fait donc disparaître le fondement des droits. Ce n'est pas une sanction, c'est la logique du système : il couvre les personnes qui lui sont rattachées par le travail ou la résidence. Deux conséquences pratiques en découlent.
+Un départ durable fait donc disparaître le fondement des droits. Le système couvre ceux qui travaillent ou vivent en France. Vous partez, il s'arrête. Deux conséquences pratiques en découlent.
 
 - **Le départ se déclare.** Le transfert de résidence se signale à la caisse primaire d'assurance maladie. Pour un départ vers un pays sans accord de sécurité sociale avec la France, la carte Vitale doit aussi être restituée selon le CLEISS (à vérifier selon votre destination). Ne rien déclarer n'est pas une option : les caisses contrôlent la condition de résidence et peuvent réclamer des soins remboursés à tort.
 - **La date de fin des droits n'est pas celle du billet d'avion.** Elle dépend de votre situation (fin de contrat, déclaration de départ, statut) et de la caisse. Demandez-la par écrit, avec la liste des démarches. C'est la première des deux dates à faire coïncider.
