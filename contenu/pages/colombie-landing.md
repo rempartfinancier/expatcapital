@@ -8,70 +8,52 @@ h1: Vous partez vivre en Colombie ? Faites le point en 30 minutes : démarches, 
 zones: toutes
 ---
 
-Hugo vit en Colombie. Hugo vous accompagne sur les démarches d'installation et les assurances, si vous êtes Français et que vous voulez savoir par où commencer. L'accompagnement patrimonial est assuré par Expat Capital, cabinet de conseil en gestion de patrimoine. Dans cette page, « nous » désigne Hugo et Expat Capital.
+Hugo vit en Colombie et accompagne les Français qui s'y installent. Expat Capital, cabinet de conseil en gestion de patrimoine, assure l'accompagnement patrimonial. Dans cette page, « nous » désigne Hugo et Expat Capital.
 
-## Trois sujets à traiter avant le départ
+## Trois sujets avant le départ
 
-### Les démarches pour vous installer
+### Les démarches
 
-Visa, titre de séjour, inscription auprès des autorités : les règles changent et dépendent de votre situation. Nous vous aidons à dresser la liste de ce qu'il faut préparer et dans quel ordre.
+- Visa, séjour, inscription : les règles dépendent de votre situation.
+- Aucun délai ni aucune décision ne sont promis : ils appartiennent aux autorités.
 
-- Les conditions de visa et de séjour sont à vérifier auprès de Migración Colombia et du consulat de Colombie.
-- Aucun délai ni aucune décision ne peuvent être promis : ils appartiennent aux autorités.
-- Les pièces à réunir en France (état civil, diplômes, casier) sont à lister avant le départ.
+### Les assurances
 
-### Les assurances et la prévoyance
+- Santé, rapatriement, invalidité, décès : votre couverture française peut changer une fois sur place.
+- À vérifier avant de partir.
 
-Une fois sur place, votre couverture française peut s'arrêter ou changer. Vérifiez-la avant le départ.
+### Le patrimoine
 
-- Santé : ce qui est pris en charge, dans quel pays, à quelles conditions.
-- Rapatriement et assistance en cas d'urgence.
-- Invalidité et décès : ce que votre famille recevrait, et sous quelle forme.
-- Responsabilité civile : si elle vous couvre à l'étranger.
-
-### L'accompagnement patrimonial
-
-Avec Expat Capital, nous regardons l'ensemble selon vos besoins : épargne, retraite, transmission, fiscalité. Le point de départ, c'est vous, pas un produit.
-
-- Ce que devient votre épargne actuelle quand vous changez de résidence.
-- Votre retraite et vos droits acquis en France.
-- La transmission à vos proches, en France et à l'étranger.
-- Votre fiscalité : à examiner au cas par cas, avec les professionnels habilités.
+- Votre épargne, votre retraite, la transmission et la fiscalité.
+- Examiné au cas par cas, avec les professionnels habilités.
 
 ## Pour qui ?
 
 ### C'est pour vous si…
 
-- Vous êtes Français et vous envisagez de vous installer en Colombie, ou vous venez de le faire.
-- Vous avez une famille, un patrimoine ou des revenus à protéger.
-- Vous voulez un plan écrit plutôt qu'une série de conseils éparpillés.
+- Vous êtes Français et vous vous installez en Colombie, ou vous venez de le faire.
+- Vous voulez un plan écrit plutôt que des conseils éparpillés.
 
 ### Ce n'est pas pour vous si…
 
 - Vous cherchez une promesse de rendement ou d'économie d'impôt.
-- Vous attendez que quelqu'un obtienne votre visa à votre place.
-- Vous voulez seulement comparer des produits, sans regarder votre cas.
 
 ## Comment ça se passe
 
-1. **Un diagnostic de 30 minutes**, en visio ou par téléphone. Sans engagement : nous faisons le point sur votre projet et vos priorités.
-2. **Un plan écrit avec les coûts estimés**, en fonction de votre cas. Vous le recevez avant de décider quoi que ce soit.
-3. **La mise en œuvre, si vous le décidez**, avec les professionnels habilités. Rien ne démarre sans votre accord écrit.
+1. **Un diagnostic de 30 minutes**, en visio ou par téléphone, sans engagement.
+2. **Un plan écrit**, avec les coûts estimés, avant toute décision.
+3. **La mise en œuvre, si vous le décidez**, avec votre accord écrit.
 
 ## Questions fréquentes
 
 ### Combien cela coûte-t-il ?
 
-Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et les frais de mise en œuvre vous sont annoncés par écrit avant toute mission.
+Le diagnostic dure 30 minutes. Le prix éventuel du plan écrit et des frais de mise en œuvre vous est annoncé par écrit avant toute mission.
 
-### Qui est Hugo, et quel est son statut ?
+### Qui est Hugo ?
 
 Hugo intervient pour Expat Capital, cabinet de conseil en gestion de patrimoine réglementé en France. La rémunération d'Expat Capital, honoraires, commissions ou les deux, vous est indiquée par écrit avant toute mission.
 
-### Qu'est-ce qui n'est pas couvert ?
-
-Nous ne traitons pas à votre place les démarches auprès des autorités colombiennes, et nous ne pouvons pas promettre un visa ni un délai. Nous ne donnons pas de conseil juridique local : un avocat ou un conseil fiscal habilité intervient si votre situation l'exige.
-
 ### Suis-je engagé après le diagnostic ?
 
-Non, sans engagement. Vous décidez ensuite de poursuivre ou non. Aucune mission ne commence sans votre accord écrit.
+Non. Vous décidez ensuite de poursuivre ou non.
