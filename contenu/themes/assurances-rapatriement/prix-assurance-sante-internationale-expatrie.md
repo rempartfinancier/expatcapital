@@ -118,7 +118,7 @@ Demandez par écrit le coût annuel total estimé, hors remboursements, pour cha
 
 Les trois options existent et ne se comparent pas ligne à ligne.
 
-La **Caisse des Français de l'étranger** propose une adhésion volontaire à l'assurance maladie, dont les cotisations dépendent de la catégorie choisie et de la situation de l'assuré. Elle suit des règles de remboursement proches du régime français. À vérifier à la date de publication : barèmes, catégories, zones couvertes, conditions d'adhésion. Elle s'adresse à des personnes qui remplissent les conditions de résidence et d'ancienneté d'affiliation.
+La **Caisse des Français de l'étranger** propose une adhésion volontaire à l'assurance maladie, dont les cotisations dépendent de la catégorie choisie et de la situation de l'assuré. Elle suit des règles de remboursement proches du régime français. À vérifier à la date de publication : barèmes, catégories, zones couvertes, conditions d'adhésion. Elle s'adresse aux personnes qui remplissent ses conditions d'adhésion ; une adhésion tardive après le départ peut entraîner un délai de carence (à vérifier à la date de publication).
 
 Un **régime local** (assurance publique du pays, assurance obligatoire liée à l'emploi) peut coûter peu ou pas du tout à un salarié, mais couvre rarement l'ensemble de ce que vous attendez, et pas toujours dans les établissements que vous préférez.
 
