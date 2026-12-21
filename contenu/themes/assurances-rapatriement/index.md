@@ -22,6 +22,7 @@ Les trois options, le fonctionnement des contrats et la méthode pour comparer.
 - /assurances-rapatriement/assurance-sante-internationale/
 - /assurances-rapatriement/lire-tableau-de-garanties/
 - /assurances-rapatriement/comparer-devis-assurance-expatrie/
+- /assurances-rapatriement/prix-assurance-sante-internationale-expatrie/
 - /assurances-rapatriement/cfe-contrat-international-ou-local/
 :::
 
