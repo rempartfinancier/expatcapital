@@ -46,6 +46,7 @@ Le bien resté en France, le crédit, la SCI et les crypto-actifs.
 - /epargne-investissement/sci-expatrie/
 - /epargne-investissement/crypto-actifs-expatrie/
 - /epargne-investissement/scpi-non-resident/
+- /epargne-investissement/guide-achat-scpi-non-resident/
 :::
 
 :::rubrique Retraite et situations particulières
