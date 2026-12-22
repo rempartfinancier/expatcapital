@@ -27,6 +27,7 @@ Par où commencer, puis ce que deviennent l'assurance-vie, le PEA, le PER et le 
 - /epargne-investissement/compte-titres-non-resident/
 - /epargne-investissement/assurance-vie-luxembourgeoise/
 - /epargne-investissement/assurance-vie-luxembourgeoise-ou-francaise-expatrie/
+- /epargne-investissement/guide-achat-assurance-vie-expatrie/
 :::
 
 :::rubrique L'argent au quotidien et la devise
