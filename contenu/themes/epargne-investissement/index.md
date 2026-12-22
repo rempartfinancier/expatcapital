@@ -28,6 +28,7 @@ Par où commencer, puis ce que deviennent l'assurance-vie, le PEA, le PER et le 
 - /epargne-investissement/assurance-vie-luxembourgeoise/
 - /epargne-investissement/assurance-vie-luxembourgeoise-ou-francaise-expatrie/
 - /epargne-investissement/guide-achat-assurance-vie-expatrie/
+- /epargne-investissement/guide-achat-assurance-vie-luxembourgeoise/
 :::
 
 :::rubrique L'argent au quotidien et la devise
