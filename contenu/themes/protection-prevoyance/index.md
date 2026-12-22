@@ -22,6 +22,7 @@ Décès, invalidité, arrêt de travail, et ce que prévoit déjà votre employe
 - /protection-prevoyance/capital-deces-calcul/
 - /protection-prevoyance/garantie-invalidite/
 - /protection-prevoyance/prevoyance-employeur-contrat-expatriation/
+- /protection-prevoyance/guide-achat-prevoyance-expatrie/
 :::
 
 :::rubrique Selon votre statut
