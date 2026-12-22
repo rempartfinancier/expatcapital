@@ -55,6 +55,7 @@ Le bien resté en France, le crédit, la SCI et les crypto-actifs.
 Cotiser, percevoir sa retraite à l'étranger, financer les études des enfants, gérer des actions gratuites.
 - /epargne-investissement/retraite-francaise-cotiser-etranger/
 - /epargne-investissement/retraite-francaise-versee-etranger/
+- /epargne-investissement/guide-achat-per-expatrie/
 - /epargne-investissement/epargne-etudes-enfants/
 - /epargne-investissement/actions-gratuites-stock-options/
 :::
