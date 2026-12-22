@@ -32,6 +32,7 @@ Qui décide du transfert, ce qu'il coûte, et les premiers gestes en cas de déc
 - /assurances-rapatriement/cout-rapatriement-sanitaire/
 - /assurances-rapatriement/deces-a-etranger/
 - /assurances-rapatriement/assurance-voyage-ou-expatriation/
+- /assurances-rapatriement/guide-achat-assistance-rapatriement/
 :::
 
 :::rubrique Selon votre situation
