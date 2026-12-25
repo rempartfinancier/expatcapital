@@ -100,7 +100,7 @@ Une commission n'est pas gratuite : elle fait partie de la prime que vous payez.
 
 **Comment contrôler l'immatriculation.** Un intermédiaire en assurance établi en France est immatriculé au registre de l'ORIAS, public et consultable en ligne. Relevez sur le devis sa dénomination, son SIREN et son numéro d'immatriculation, cherchez-les dans le registre et vérifiez que le statut est « Inscrit » et non « Radié ». Un intermédiaire établi dans un autre pays de l'Union est immatriculé dans son État d'origine : demandez-lui lequel consulter. Un intermédiaire établi hors de l'Union n'est pas soumis à cette directive : demandez quelle autorité le contrôle, et ne payez rien avant d'avoir la réponse par écrit.
 
-Ces vérifications valent aussi pour Expat Capital : statuts réglementés et numéros d'immatriculation [à compléter], à retrouver dans les mentions légales.
+Ces vérifications valent aussi pour Expat Capital : statuts réglementés et numéros d'immatriculation, à retrouver dans les mentions légales.
 
 ## Que change la zone où vous vivez dans la comparaison ?
 
@@ -143,6 +143,6 @@ C'est possible selon les conditions de résiliation, mais un nouveau questionnai
 
 Si une case reste vide, posez la question par écrit. Si deux contrats se valent, départagez-les par le scénario le plus probable pour vous, puis par la qualité de la réponse écrite de l'assureur, enfin par le prix. Conservez le dossier complet du contrat retenu : devis, conditions générales, échanges. Pour le transport médical, lisez [rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire votre grille. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire votre grille. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds et exclusions varient selon les assureurs ; seule la lecture des contrats et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

@@ -150,6 +150,6 @@ Selon la résidence fiscale de l'enfant, une donation ou un revenu peut être à
 
 Demandez à l'établissement visé ses frais annuels, par écrit, et la monnaie dans laquelle ils sont facturés. Reportez-les sur une frise de l'âge de votre enfant. Calculez ensuite le montant manquant par année, et répartissez l'épargne par horizon.
 
-Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons établir avec vous le plan, la répartition par horizon et la vérification des enveloppes, dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour replacer ce projet dans l'ensemble, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
+Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons établir avec vous le plan, la répartition par horizon et la vérification des enveloppes, dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour replacer ce projet dans l'ensemble, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

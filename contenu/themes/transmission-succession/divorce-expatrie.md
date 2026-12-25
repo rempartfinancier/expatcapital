@@ -151,6 +151,6 @@ Pour votre situation : retrouvez l'acte de mariage, le contrat éventuel et l'hi
 
 Pour aller plus loin : [le régime matrimonial d'un expatrié](/transmission-succession/regime-matrimonial-expatrie/), [les comptes et contrats à déclarer](/fiscalite-residence/declarer-comptes-contrats-etranger/) et [la clause bénéficiaire](/transmission-succession/clause-beneficiaire-assurance-vie/).
 
-Le cabinet ne conduit pas de procédure de divorce. Si vous souhaitez faire le point sur vos contrats, votre prévoyance et vos biens avant ou après la procédure, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Le cabinet ne conduit pas de procédure de divorce. Si vous souhaitez faire le point sur vos contrats, votre prévoyance et vos biens avant ou après la procédure, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil juridique ou fiscal personnalisé. Les règlements, conventions et règles locales sont à vérifier à la date de publication ; la décision relève du juge compétent et de vos conseils.

@@ -145,7 +145,7 @@ Faites examiner votre cas au regard des critères des deux pays et de la convent
 Répartissez par usage et par devise, retraite chilienne comprise. **Résultat : un plan écrit.**
 :::
 
-Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
+Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
 
 ## Sources officielles
 

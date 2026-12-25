@@ -171,7 +171,7 @@ Comptez vos jours de présence et faites examiner votre situation au regard de l
 Faites relire vos dispositions par un notaire norvégien et un notaire français. **Résultat : des dispositions cohérentes avec les deux droits.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

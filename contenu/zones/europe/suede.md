@@ -171,7 +171,7 @@ Informez la caisse suédoise, comparez les contrats et obtenez les exclusions pa
 Faites examiner votre situation au regard de la convention, et faites relire vos dispositions par un notaire suédois et un notaire français. **Résultat : un pays de résidence fiscale établi et une loi successorale identifiée.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

@@ -135,7 +135,7 @@ Il n'existe pas de réponse unique. Cela dépend de votre pays, de votre montant
 
 ## Par où commencer ?
 
-Un compte-titres ne s'évalue pas par ses produits mais par la relation avec l'établissement. Écrivez-lui pour connaître sa position, comparez les grilles de frais et conservez les réponses. Identifiez ensuite la retenue française sur les dividendes et la fiscalité de votre pays de résidence. Pour situer ce compte parmi vos autres placements, voyez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Aucun rendement n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+Un compte-titres ne s'évalue pas par ses produits mais par la relation avec l'établissement. Écrivez-lui pour connaître sa position, comparez les grilles de frais et conservez les réponses. Identifiez ensuite la retenue française sur les dividendes et la fiscalité de votre pays de résidence. Pour situer ce compte parmi vos autres placements, voyez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Aucun rendement n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

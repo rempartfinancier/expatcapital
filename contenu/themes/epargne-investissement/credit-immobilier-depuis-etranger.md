@@ -158,6 +158,6 @@ La banque peut exiger le remboursement anticipé et faire jouer sa garantie sur 
 
 Commencez par votre budget, avec une pondération prudente de vos revenus en devise, puis par le comparatif de trois offres écrites. Ne signez pas de compromis avant d'avoir un accord de principe. Le coût total (taux, assurance, garantie, frais, change) compte plus que le taux seul.
 
-Cet article est général : il ne constitue pas un conseil personnalisé. Si votre projet est en cours, nous pouvons en examiner les hypothèses avec vous dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour décider si l'achat se justifie, lisez [garder, louer ou vendre un bien en France pendant l'expatriation](/epargne-investissement/bien-immobilier-france-expatriation/).
+Cet article est général : il ne constitue pas un conseil personnalisé. Si votre projet est en cours, nous pouvons en examiner les hypothèses avec vous dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour décider si l'achat se justifie, lisez [garder, louer ou vendre un bien en France pendant l'expatriation](/epargne-investissement/bien-immobilier-france-expatriation/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

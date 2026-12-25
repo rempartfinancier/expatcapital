@@ -102,7 +102,7 @@ Aucun chiffre n'est donné ici : les coûts dépendent de l'établissement, du c
 - **Les frais de change,** à chaque versement, rachat ou virement dans une autre devise. Ils prennent souvent la forme d'une marge sur le taux plutôt que d'un frais affiché. Voir [le coût réel des virements internationaux](/epargne-investissement/virements-internationaux-cout-reel/).
 - **Les frais liés à votre statut de non-résident,** que certains établissements appliquent à la tenue de compte ou aux opérations.
 - **Le coût fiscal :** retenue à la source, impôt dans le pays de résidence, éventuel impôt de sortie.
-- **Le coût de l'accompagnement.** Les honoraires du cabinet et toute commission éventuelle d'un assureur sont annoncés par écrit avant tout engagement : [à compléter]. Une commission peut orienter un conseil, c'est pourquoi les options sont comparées par écrit, y compris une option sans commission lorsqu'elle existe.
+- **Le coût de l'accompagnement.** Les honoraires du cabinet et toute commission éventuelle d'un assureur sont annoncés par écrit avant tout engagement. Une commission peut orienter un conseil, c'est pourquoi les options sont comparées par écrit, y compris une option sans commission lorsqu'elle existe.
 
 Un coût élevé réduit ce que vous conservez, quel que soit le résultat du placement.
 
@@ -164,7 +164,7 @@ Listez vos comptes, contrats et titres, avec pays, date d'ouverture, valeur appr
 Pour chaque ligne, demandez par écrit à l'établissement s'il la conserve, l'alimente et la sert depuis votre pays. **Résultat : une réponse écrite par ligne, à classer en conserver, adapter, vendre ou revoir plus tard.**
 :::
 
-Si vous n'avez pas encore quitté la France, le parcours [avant le départ](/accompagnement/avant-le-depart/) range ces décisions dans le calendrier. Si vous êtes installé, [le point des douze premiers mois](/accompagnement/deja-installe/) fait la même chose. Les honoraires d'un accompagnement, s'ils vous intéressent, sont annoncés par écrit avant tout engagement : [à compléter].
+Si vous n'avez pas encore quitté la France, le parcours [avant le départ](/accompagnement/avant-le-depart/) range ces décisions dans le calendrier. Si vous êtes installé, [le point des douze premiers mois](/accompagnement/deja-installe/) fait la même chose. Les honoraires d'un accompagnement, s'ils vous intéressent, sont annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

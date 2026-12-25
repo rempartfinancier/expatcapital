@@ -148,4 +148,4 @@ Dressez la liste de vos biens immobiliers français au 1er janvier, avec leur va
 
 Pour replacer l'IFI dans l'ensemble de vos obligations : [ce que vous payez encore en France](/fiscalite-residence/non-resident-fiscal-france/).
 
-Aucun résultat fiscal n'est garanti : l'assiette, les évaluations et les conventions se vérifient au cas par cas, la résidence fiscale étant déterminée selon les règles nationales et les conventions. Pour faire examiner votre patrimoine immobilier français, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat fiscal n'est garanti : l'assiette, les évaluations et les conventions se vérifient au cas par cas, la résidence fiscale étant déterminée selon les règles nationales et les conventions. Pour faire examiner votre patrimoine immobilier français, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

@@ -157,4 +157,4 @@ Avant de signer : identifiez votre canton ou votre régime, puis lisez la fiche 
 
 Pour poursuivre : [télétravail depuis l'étranger](/fiscalite-residence/teletravail-depuis-etranger/), [lire une convention fiscale](/fiscalite-residence/lire-convention-fiscale/) et [prévoyance d'un expatrié](/protection-prevoyance/prevoyance-expatrie/).
 
-Aucun résultat n'est garanti : le régime d'un frontalier dépend de la convention applicable, de la résidence fiscale et de l'affiliation, au cas par cas. Pour faire le point avant la signature d'un contrat, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat n'est garanti : le régime d'un frontalier dépend de la convention applicable, de la résidence fiscale et de l'affiliation, au cas par cas. Pour faire le point avant la signature d'un contrat, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

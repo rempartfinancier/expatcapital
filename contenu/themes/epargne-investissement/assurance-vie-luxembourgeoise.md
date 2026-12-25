@@ -16,7 +16,7 @@ prioritaire: oui
 
 Vous vivez à Dubaï, à Singapour ou à Montréal, avec un patrimoine qui a dépassé les premières dizaines de milliers d'euros. On vous a parlé de l'assurance-vie luxembourgeoise, parfois comme d'une évidence pour les expatriés, parfois comme d'une opacité. Les deux discours omettent le plus utile : ce que ce contrat garantit vraiment, ce qu'il coûte, et pour qui il n'a pas de sens.
 
-Cet article décrit le fonctionnement, le « triangle de sécurité » qui fait sa réputation, les frais et conditions d'accès, la fiscalité selon votre résidence et les cas où un autre contrat vaut mieux. Il ne promet aucun rendement et ne présente aucun avantage fiscal comme acquis. Les points propres à un assureur ou à une période sont marqués « à vérifier à la date de publication ». Le cabinet n'a pas de contrat ou de partenaire à vous proposer dans cet article : les éléments propres à l'offre du cabinet sont marqués [à compléter].
+Cet article décrit le fonctionnement, le « triangle de sécurité » qui fait sa réputation, les frais et conditions d'accès, la fiscalité selon votre résidence et les cas où un autre contrat vaut mieux. Il ne promet aucun rendement et ne présente aucun avantage fiscal comme acquis. Les points propres à un assureur ou à une période sont marqués « à vérifier à la date de publication ». Le cabinet n'a pas de contrat ou de partenaire à vous proposer dans cet article.
 
 ## Qu'est-ce qu'une assurance-vie luxembourgeoise ?
 
@@ -152,12 +152,12 @@ Le contrat suit la fiscalité française des contrats souscrits à l'étranger, 
 ### Quelle différence avec une assurance-vie française ?
 Les supports, les devises, le ticket d'entrée et le mécanisme de sécurité diffèrent. Un contrat français bénéficie d'un fonds de garantie des assurances de personnes et d'un fonds en euros. Le contrat luxembourgeois repose sur la séparation des actifs. Chaque cadre a ses limites.
 ### Le cabinet vous en propose-t-il un ?
-Les informations sur l'offre, les partenaires et les honoraires du cabinet sont : [à compléter]. Aucune recommandation de contrat n'est faite dans cet article.
+Aucune recommandation de contrat n'est faite dans cet article.
 :::
 
 ## Que faire maintenant ?
 
-Une assurance-vie luxembourgeoise répond à des besoins précis et ne se choisit pas par réflexe. Si vous détenez déjà un contrat français, commencez par lire [l'assurance-vie après un départ](/epargne-investissement/assurance-vie-apres-depart/). Pour situer le contrat dans votre ensemble, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/), puis comparez avec [la grille placement local ou placement en France](/epargne-investissement/placement-local-ou-france/). Pour la transmission, lisez [la clause bénéficiaire](/transmission-succession/clause-beneficiaire-assurance-vie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : les honoraires sont annoncés par écrit avant tout engagement [à compléter].
+Une assurance-vie luxembourgeoise répond à des besoins précis et ne se choisit pas par réflexe. Si vous détenez déjà un contrat français, commencez par lire [l'assurance-vie après un départ](/epargne-investissement/assurance-vie-apres-depart/). Pour situer le contrat dans votre ensemble, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/), puis comparez avec [la grille placement local ou placement en France](/epargne-investissement/placement-local-ou-france/). Pour la transmission, lisez [la clause bénéficiaire](/transmission-succession/clause-beneficiaire-assurance-vie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : les honoraires sont annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

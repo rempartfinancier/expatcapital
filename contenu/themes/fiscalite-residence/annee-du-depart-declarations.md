@@ -153,4 +153,4 @@ Six mois avant le départ, dressez l'inventaire de vos revenus et de vos comptes
 
 Pour approfondir : [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/), [lire une convention](/fiscalite-residence/lire-convention-fiscale/) et [revenir en France](/fiscalite-residence/retour-en-france-fiscal-patrimonial/) si votre projet est limité dans le temps.
 
-L'année du départ se règle sur pièces, cas par cas, et aucun résultat fiscal n'est garanti. Pour faire le point avant ou après votre date de départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+L'année du départ se règle sur pièces, cas par cas, et aucun résultat fiscal n'est garanti. Pour faire le point avant ou après votre date de départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

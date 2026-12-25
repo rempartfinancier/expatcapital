@@ -19,7 +19,6 @@ Le site Expat Capital est édité par :
 - Siège social : 25 bis rue de la Côte, 78220 Viroflay
 - Directeur de la publication : Alexandre Pollet
 - Téléphone : +33 1 84 16 37 91
-- E-mail : [à compléter]
 
 EXP Capital édite le site sous la marque Expat Capital.
 
@@ -29,9 +28,8 @@ Les activités de conseil en patrimoine et d'intermédiation en assurance sont e
 
 - Numéro ORIAS : 25005915 ([www.orias.fr](https://www.orias.fr/))
 - Statut exercé : mandataire d'intermédiaire d'assurance
-- Autorité de contrôle : [à compléter]
-- Assurance de responsabilité civile professionnelle et garantie financière : [à compléter]
-- Associations professionnelles : [à compléter]
+- Autorité de contrôle : Autorité de contrôle prudentiel et de résolution (ACPR), 4 place de Budapest, CS 92459, 75436 Paris Cedex 09
+- Assurance de responsabilité civile professionnelle : Matrisk, attestation n° MRCSMD2202506FR00000000066251A00
 
 Vous pouvez vérifier ces informations sur les registres publics correspondants.
 
@@ -39,8 +37,7 @@ Vous pouvez vérifier ces informations sur les registres publics correspondants.
 
 Conformément au Code de la consommation, tout client peut recourir gratuitement à un médiateur, après une réclamation écrite restée sans réponse satisfaisante.
 
-- Médiateur : [à compléter]
-- Coordonnées : [à compléter]
+- Pour les litiges liés à l'assurance : La Médiation de l'Assurance ([www.mediation-assurance.org](https://www.mediation-assurance.org/))
 
 ## Qui héberge le site ?
 

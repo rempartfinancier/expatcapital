@@ -160,4 +160,4 @@ Commencez par l'inventaire de vos comptes et contrats, avec les dates d'ouvertur
 
 Trois lectures prolongent celle-ci : [l'année du départ](/fiscalite-residence/annee-du-depart-declarations/), [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/) et [ce que vous payez encore en France](/fiscalite-residence/non-resident-fiscal-france/).
 
-Aucune lecture générale ne remplace l'examen de votre situation : la résidence fiscale se détermine selon les règles nationales et les conventions, et aucune issue n'est garantie. Pour un point sur vos comptes et contrats à l'étranger, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucune lecture générale ne remplace l'examen de votre situation : la résidence fiscale se détermine selon les règles nationales et les conventions, et aucune issue n'est garantie. Pour un point sur vos comptes et contrats à l'étranger, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

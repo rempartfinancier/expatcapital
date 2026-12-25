@@ -151,7 +151,7 @@ Vous redevenez résident et les règles de sortie des résidents s'appliquent. L
 
 ## Par où commencer ?
 
-Votre PER ne se débloque pas en partant, mais il ne disparaît pas. Trois gestes. Écrivez au gestionnaire pour connaître sa position sur les non-résidents. Notez la part de vos versements déduits, utile pour toute simulation de sortie. Identifiez la convention fiscale entre la France et votre pays. Pour replacer le PER parmi vos autres placements, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+Votre PER ne se débloque pas en partant, mais il ne disparaît pas. Trois gestes. Écrivez au gestionnaire pour connaître sa position sur les non-résidents. Notez la part de vos versements déduits, utile pour toute simulation de sortie. Identifiez la convention fiscale entre la France et votre pays. Pour replacer le PER parmi vos autres placements, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

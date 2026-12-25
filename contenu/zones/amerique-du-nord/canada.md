@@ -175,7 +175,7 @@ Notez la date de votre arrivée, de votre logement et de vos liens. **Résultat 
 Faites relire vos dispositions par un notaire de chaque pays. **Résultat : des dispositions cohérentes entre la France et le Canada.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (conseil en immigration, fiscaliste, notaire) qui conservent leurs propres responsabilités. Les comptes REER et CELI sont traités dans la fiche [401(k), IRA, REER, CELI vus de France](/amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/).
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (conseil en immigration, fiscaliste, notaire) qui conservent leurs propres responsabilités. Les comptes REER et CELI sont traités dans la fiche [401(k), IRA, REER, CELI vus de France](/amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/).
 
 ## Sources officielles
 

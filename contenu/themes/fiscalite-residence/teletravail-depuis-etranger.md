@@ -24,7 +24,7 @@ Cet article reprend ces cinq couches, donne un tableau des risques par durée et
 
 Ce n'est pas prudent. Le pays depuis lequel vous travaillez change des règles qui engagent votre employeur : cotisations sociales, droit du travail applicable, risque de création d'un établissement stable de l'entreprise à l'étranger (avec des conséquences en impôt sur les sociétés), obligations de paie. Il doit donc donner son accord, de préférence par écrit, avec le pays, les dates et la part de télétravail.
 
-Le contrat de travail, un avenant ou la charte de télétravail fixe le cadre. Votre employeur peut aussi refuser pour des raisons de sécurité des données ou de conformité. Les règles propres à votre entreprise ne sont pas décrites ici : [à compléter] selon votre situation.
+Le contrat de travail, un avenant ou la charte de télétravail fixe le cadre. Votre employeur peut aussi refuser pour des raisons de sécurité des données ou de conformité. Les règles propres à votre entreprise ne sont pas décrites ici : vérifiez-les selon votre situation.
 
 ## Faut-il un visa, et un visa de télétravail change-t-il quelque chose ?
 
@@ -140,4 +140,4 @@ Obtenez l'accord écrit de l'employeur, avec le pays, les dates et la part de t�
 
 Pour approfondir : [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/), [lire une convention](/fiscalite-residence/lire-convention-fiscale/) et [l'année du départ](/fiscalite-residence/annee-du-depart-declarations/).
 
-Aucun résultat n'est garanti : la résidence fiscale se détermine selon les règles nationales et les conventions, et chaque dérogation dépend d'une décision d'institution. Pour faire le point sur votre projet de télétravail à l'étranger, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat n'est garanti : la résidence fiscale se détermine selon les règles nationales et les conventions, et chaque dérogation dépend d'une décision d'institution. Pour faire le point sur votre projet de télétravail à l'étranger, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

@@ -140,4 +140,4 @@ Calculez votre imposition sur une année type, en comparant micro-foncier et ré
 
 Si vous envisagez de vendre, lisez [vendre un bien en France quand on est non-résident](/fiscalite-residence/vendre-bien-france-non-resident/). Pour l'ensemble de vos revenus de source française, lisez [non-résident fiscal : ce que vous payez encore en France](/fiscalite-residence/non-resident-fiscal-france/).
 
-Aucun résultat fiscal n'est garanti : chaque situation se tranche sur ses faits, la résidence fiscale étant déterminée par les règles nationales et les conventions. Pour comparer vos options avant de signer ou de déclarer, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat fiscal n'est garanti : chaque situation se tranche sur ses faits, la résidence fiscale étant déterminée par les règles nationales et les conventions. Pour comparer vos options avant de signer ou de déclarer, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

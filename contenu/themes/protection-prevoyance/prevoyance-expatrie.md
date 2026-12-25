@@ -165,6 +165,6 @@ Commencez par la liste de ce qui s'arrête : c'est la partie la plus rapide et l
 
 Ensuite, chiffrez votre besoin net et comparez des offres sur les mêmes bases. Une couverture ne se juge pas à son prix, mais à la distance entre ce qu'elle verse et ce dont votre foyer a besoin.
 
-Expat Capital peut vous aider à dresser cette liste et à comparer les offres . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Pour voir la démarche complète, consultez [notre accompagnement](/accompagnement/). Pour un bilan de votre situation, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous).
+Expat Capital peut vous aider à dresser cette liste et à comparer les offres . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit. Pour voir la démarche complète, consultez [notre accompagnement](/accompagnement/). Pour un bilan de votre situation, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous).
 
 Pour poursuivre dans le même thème, retrouvez les [autres articles protection et prévoyance](/protection-prevoyance/), dont la [protection d'une famille expatriée](/protection-prevoyance/famille-expatriee-protection/) et la [dépendance](/protection-prevoyance/dependance-expatrie/), risque à préparer à plus long terme.

@@ -38,3 +38,7 @@ Branche `refonte-site`. Aucun push, `main` intact. Ces décisions ont été pris
 - Build vert : 209 pages, 404, 901 redirections 301 sans chaîne ; 57 tests passent.
 - Pages supprimées de la livraison : `composants.md` (démonstration), New York, Californie, Floride (fusionnées dans le guide États-Unis), Paraguay, fiche fiscalité Brésil en double.
 - Points qui restent à faire valider par un notaire, un fiscaliste ou un conseiller local sont listés dans les rapports `docs/refonte/relecture-*.md`.
+
+## Décembre 2026 : plus de « [à compléter] » publié
+
+Remplace les décisions 3 (tarifs), 22 et 23 (appel, hébergeur) et 8 (marqueur) : une donnée inconnue n'est pas publiée. La ligne est retirée ou la phrase réécrite, et le build refuse la mention.

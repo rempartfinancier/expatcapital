@@ -157,6 +157,6 @@ Demandez la fiscalité applicable à votre résidence pour les revenus, les gain
 Notez la décision, le montant, la date, et le plan de sortie si vous déménagez. **Résultat : une décision que vous pourrez relire dans trois ans.**
 :::
 
-Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation. Si vous souhaitez appliquer la grille à votre cas, nous pouvons le faire avec vous dans le cadre de [notre accompagnement](/accompagnement/), après un échange de départ. Les tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour le plan d'ensemble, lisez [épargner et investir quand on vit à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/).
+Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation. Si vous souhaitez appliquer la grille à votre cas, nous pouvons le faire avec vous dans le cadre de [notre accompagnement](/accompagnement/), après un échange de départ. Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour le plan d'ensemble, lisez [épargner et investir quand on vit à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

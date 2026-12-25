@@ -137,7 +137,7 @@ Souvent oui, comme tout compte financier détenu à l'étranger. La règle dépe
 
 ## Par où commencer ?
 
-Le PEA ne se perd pas parce que vous partez. Il se gère dans un ordre : pays de destination, réponse écrite de l'établissement, règles du pays de résidence, puis décision. L'attente a un coût : un plan bloqué sur une adresse périmée, ou un retrait avant cinq ans qui clôture le plan. Pour situer ce plan avec vos autres placements, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Pour dater votre départ fiscal, lisez [cesser d'être résident fiscal français](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+Le PEA ne se perd pas parce que vous partez. Il se gère dans un ordre : pays de destination, réponse écrite de l'établissement, règles du pays de résidence, puis décision. L'attente a un coût : un plan bloqué sur une adresse périmée, ou un retrait avant cinq ans qui clôture le plan. Pour situer ce plan avec vos autres placements, ouvrez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Pour dater votre départ fiscal, lisez [cesser d'être résident fiscal français](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

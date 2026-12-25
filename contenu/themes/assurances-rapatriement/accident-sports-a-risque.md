@@ -138,6 +138,6 @@ Faites l'inventaire de vos activités pendant une semaine type et une année typ
 - [Assurance santé internationale : comment elle fonctionne](/assurances-rapatriement/assurance-sante-internationale/) pour les soins.
 - [Garantie invalidité](/protection-prevoyance/garantie-invalidite/) pour la protection de votre revenu.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à relire vos contrats au regard de vos activités réelles et à repérer ce qui n'est pas couvert. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à relire vos contrats au regard de vos activités réelles et à repérer ce qui n'est pas couvert. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Garanties, exclusions, plafonds et délais de déclaration varient selon l'assureur et le contrat : seuls les conditions générales et l'examen de votre situation permettent de conclure. Aucune prise en charge ni indemnisation n'est promise.

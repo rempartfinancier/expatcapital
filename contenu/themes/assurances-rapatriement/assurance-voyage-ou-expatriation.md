@@ -125,6 +125,6 @@ Elle relève des contrats voyage, souvent en option, et suppose un motif prévu 
 - [CFE, contrat international ou assurance locale : le tableau de décision](/assurances-rapatriement/cfe-contrat-international-ou-local/) pour choisir votre régime.
 - [Rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/) pour ce qui est garanti en cas d'urgence.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à décrire votre projet de façon à obtenir des réponses comparables des assureurs. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à décrire votre projet de façon à obtenir des réponses comparables des assureurs. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Garanties, durées, exclusions et délais de carence varient selon l'assureur et le contrat : seuls les conditions générales et l'examen de votre situation permettent de conclure. Aucune prise en charge n'est promise.

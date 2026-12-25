@@ -142,6 +142,6 @@ Commencez par ce qui ne coûte rien : rédigez la liste des personnes à couvrir
 
 Si vous avez plus de 60 ans, ou une pathologie suivie, la lecture change : voyez [assurance santé après 60 ans](/assurances-rapatriement/assurance-sante-apres-60-ans/) et [traitement au long cours](/assurances-rapatriement/traitement-long-cours/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger sur la protection et le patrimoine. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger sur la protection et le patrimoine. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds, carences et exclusions varient selon les assureurs : seule la lecture du contrat et l'examen de votre situation permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

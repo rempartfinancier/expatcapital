@@ -45,9 +45,9 @@ Nous commençons par établir votre résidence fiscale et ce qui s'applique dans
 
 :::faq
 ### Combien cela coûte-t-il ?
-Le prix est annoncé par écrit dans un devis, avant tout engagement. La grille par étape est [à compléter] ; la structure est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
+Le prix est annoncé par écrit dans un devis, avant tout engagement. La structure des honoraires est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
 ### Comment êtes-vous rémunérés ?
-Par des honoraires et, lorsqu'un contrat est souscrit à votre demande par l'intermédiaire du cabinet, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), par une commission éventuelle versée par l'assureur ou l'établissement. Dans les deux cas, elle vous est déclarée par écrit avant toute signature. Nature et taux : [à compléter].
+Par des honoraires et, lorsqu'un contrat est souscrit à votre demande par l'intermédiaire du cabinet, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), par une commission éventuelle versée par l'assureur ou l'établissement. Dans les deux cas, elle vous est déclarée par écrit avant toute signature.
 ### Garantissez-vous un rendement ou une économie d'impôt ?
 Non. Aucun rendement n'est garanti, et un placement peut perdre de la valeur. Les décisions fiscales et juridiques relèvent des administrations et des tribunaux. Nous vous disons ce qui est établi, ce qui est probable et ce qui reste incertain.
 :::
@@ -65,7 +65,7 @@ Elle concerne les séjours temporaires dans l'Union européenne, en Norvège, en
 
 :::faq
 ### Qui êtes-vous ?
-Les informations sur le cabinet figurent sur les pages [à propos](/a-propos/) et [mentions légales](/mentions-legales/). Équipe, immatriculations et médiateur : [à compléter].
+Les informations sur le cabinet figurent sur les pages [à propos](/a-propos/) et [mentions légales](/mentions-legales/).
 ### Que faites-vous de mes données personnelles ?
 Elles servent uniquement à répondre à votre demande et à vous accompagner. Le détail figure sur la page [confidentialité](/confidentialite/). La prise de rendez-vous passe par Cal.com, chargé seulement après votre clic.
 :::

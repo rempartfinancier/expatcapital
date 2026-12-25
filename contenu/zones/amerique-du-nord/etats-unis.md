@@ -227,7 +227,7 @@ Faites examiner assurance-vie, OPCVM et comptes au regard du régime américain.
 Faites relire vos dispositions par un notaire français et un avocat américain. **Résultat : des dispositions cohérentes dans les deux pays.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat en immigration, avocat fiscaliste, notaire) qui conservent leurs propres responsabilités. Pour un compte ou un plan de retraite américain, voyez la fiche [401(k), IRA, REER, CELI vus de France](/amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/).
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat en immigration, avocat fiscaliste, notaire) qui conservent leurs propres responsabilités. Pour un compte ou un plan de retraite américain, voyez la fiche [401(k), IRA, REER, CELI vus de France](/amerique-du-nord/etats-unis/401k-ira-reer-celi-vus-de-france/).
 
 ## Sources officielles
 

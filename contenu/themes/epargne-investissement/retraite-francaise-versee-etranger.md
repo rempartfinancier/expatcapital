@@ -146,6 +146,6 @@ La pension est calculée en euros. La monnaie du compte de réception et les fra
 
 Commencez par un inventaire : la liste de vos caisses, de leurs coordonnées, du montant de chaque pension et du compte sur lequel chacune est versée. Lisez ensuite la convention fiscale de votre futur pays de résidence, pour la pension, avant de fixer la date du départ. Enfin, réglez la couverture santé avant le premier mois de séjour.
 
-Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons examiner avec vous l'imposition de vos pensions et la cohérence de votre départ dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Si votre carrière a été internationale, lisez [la retraite française quand on cotise à l'étranger](/epargne-investissement/retraite-francaise-cotiser-etranger/).
+Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons examiner avec vous l'imposition de vos pensions et la cohérence de votre départ dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Si votre carrière a été internationale, lisez [la retraite française quand on cotise à l'étranger](/epargne-investissement/retraite-francaise-cotiser-etranger/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

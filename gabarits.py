@@ -339,6 +339,12 @@ def fil_ariane(fil):
     return f'<nav class="conteneur fil" aria-label="Fil d\'Ariane"><ol>{lis}</ol></nav>'
 
 
+def image_partage(corps):
+    """Première photo de la page, sinon une photo du site."""
+    m = re.search(r'src="(/assets/photos/[^"]+\.jpg)"', corps)
+    return CONFIG["site_url"] + (m.group(1) if m else "/assets/photos/hub-epargne.jpg")
+
+
 def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None):
     noindex = CONFIG["noindex"] if noindex is None else noindex
     canon = CONFIG["site_url"] + url
@@ -362,6 +368,8 @@ def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None)
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}">
+<meta property="og:image" content="{e(image_partage(corps))}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F7F7F7">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css{v}">
@@ -531,6 +539,10 @@ def page_article(d, liens=None):
     if lies or hub:
         retour = (f'<p class="retour">Tout le thème : <a href="{e(hub["url"])}">{e(hub["titre"])}</a></p>' if hub else "")
         suite = f'<section class="conteneur suite"><h2>Pour aller plus loin</h2>{cartes(lies, "accueil")}{retour}</section>'
+    voisines = liens.get("voisines") or []
+    if voisines:
+        items = "".join(f'<li><a href="{e(v["url"])}">{e(v["titre"])}</a></li>' for v in voisines)
+        suite += f'<nav class="conteneur voisines" aria-label="Pages voisines"><h2>Pages voisines</h2><ul>{items}</ul></nav>'
     cta = f'<div class="conteneur">{bloc_cta()}</div>'
     genre = "Article" if d.get("type") in ("article", "guide-pays", "fiche", "parcours") else "WebPage"
     return gabarit(d["titre"], d.get("desc", ""), d["url"], entete + corps + suite + cta, f"page-article t-{t or 'neutre'}",

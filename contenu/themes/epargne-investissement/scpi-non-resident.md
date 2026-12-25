@@ -128,6 +128,6 @@ Les revenus, et parfois les parts elles-mêmes, doivent généralement être dé
 
 Commencez par trois vérifications, dans cet ordre : votre résidence fiscale actuelle et la convention applicable, l'acceptation de votre pays par les sociétés de gestion qui vous intéressent, et votre horizon, qui doit être long. Comparez ensuite les trois modes de détention sur le coût total et la liquidité.
 
-Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation de produit. Nous pouvons comparer avec vous les trois modes dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous).
+Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation de produit. Nous pouvons comparer avec vous les trois modes dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

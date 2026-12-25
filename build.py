@@ -90,7 +90,6 @@ CLES_ENTETE = {"title", "description", "url", "type", "theme", "zones", "pays", 
                "prioritaire", "hero", "h1", "surtitre", "cta", "cta2", "noindex"}
 URLS_RESERVEES = {"/plan-du-site/"}
 PAGES_REQUISES = ["/", "/zones/"] + [t["url"] for t in THEMES] + [z["url"] for z in ZONES]
-A_COMPLETER = ("/mentions-legales/", "/accompagnement/")  # données cabinet jamais inventées
 
 ENCADRES = {"retenir": "À retenir", "attention": "Attention", "exemple": "Exemple chiffré", "verifier": "À vérifier", "note": "En marge"}
 BLOCS_SUPPRIMES = {"piliers", "diagnostic", "ressources"}
@@ -745,6 +744,24 @@ def articles_lies(d, docs, nb=3):
     return [c[4] for c in candidats[:nb]]
 
 
+def pages_voisines(docs, n=2):
+    """Anneau par pays d'une même zone (guides) ou par zone et thème (fiches et articles) :
+    chaque page reçoit des liens de ses voisines, même si aucun hub ne la met en avant."""
+    groupes = {}
+    for d in docs:
+        if d["type"] in ("article", "fiche", "guide-pays"):
+            zone = tuple(d["zones"][:1])
+            cle = ("guide", zone) if d["type"] == "guide-pays" else ("contenu", zone, tuple(d["theme"][:1]))
+            groupes.setdefault(cle, []).append(d)
+    voisines = {}
+    for membres in groupes.values():
+        membres.sort(key=lambda d: (d["titre"], d["url"]))
+        for i, d in enumerate(membres):
+            urls = [membres[(i + k) % len(membres)]["url"] for k in range(-n, n + 1) if k]
+            voisines[d["url"]] = [u for u in dict.fromkeys(urls) if u != d["url"]]
+    return voisines
+
+
 def libelle_fil(titre):
     if len(titre) <= 40:
         return titre
@@ -813,8 +830,8 @@ def controles_document(d, rapport):
             rapport.erreur("structure", f"{d['fichier']} : FAQ (:::faq) absente")
         if not (re.search(r"^:::(figure|tableau)\b", corps, re.MULTILINE) or re.search(r"^Tableau\s*:", corps, re.MULTILINE)):
             rapport.erreur("structure", f"{d['fichier']} : ni :::figure ni tableau")
-    if d["url"] in A_COMPLETER and "[à compléter]" not in corps:
-        rapport.erreur("a-completer", f"{d['fichier']} : la mention « [à compléter] » doit rester (données cabinet)")
+    if re.search(r"\[[^\]]*à compléter", corps, re.IGNORECASE):
+        rapport.erreur("a-completer", f"{d['fichier']} : mention « [à compléter] » publiée (rédiger une phrase vraie ou retirer la ligne)")
 
 
 # ---------------------------------------------------------------- redirections et vercel.json
@@ -1224,6 +1241,7 @@ def main(argv=None):
     liste_hub = {t["slug"]: [x for x in par_theme[t["slug"]] if x["type"] in ("article", "fiche")] for t in THEMES}
 
     pages = {}
+    voisines = pages_voisines(docs)
     for d in docs:
         v = vues[d["url"]]
         if d["url"] == "/":
@@ -1251,7 +1269,9 @@ def main(argv=None):
             pages[d["url"]] = gab.page_simple(v)
         else:
             hub = vues.get(f"/{d['theme'][0]}/") if d["theme"] else None
-            pages[d["url"]] = gab.page_article(v, {"hub": hub, "lies": [vues[x["url"]] for x in d["lies"]]})
+            deja = {x["url"] for x in d["lies"]}
+            pages[d["url"]] = gab.page_article(v, {"hub": hub, "lies": [vues[x["url"]] for x in d["lies"]],
+                                                   "voisines": [vues[u] for u in voisines.get(d["url"], []) if u not in deja]})
     plan = doc_synthetique("Plan du site", DESC_PLAN, "/plan-du-site/", [(None, "Plan du site")])
     pages["/plan-du-site/"] = gab.page_plan(plan, groupes_plan(docs))
     page_404 = gab.page_404(doc_synthetique("Page introuvable", DESC_404, "/404.html", []))

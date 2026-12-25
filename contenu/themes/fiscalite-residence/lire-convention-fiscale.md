@@ -167,4 +167,4 @@ Pour votre situation : listez vos revenus par pays et par nature, puis ouvrez la
 
 Pour aller plus loin : [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/), [ce que vous payez encore en France](/fiscalite-residence/non-resident-fiscal-france/) et [déclarer ses comptes et contrats à l'étranger](/fiscalite-residence/declarer-comptes-contrats-etranger/).
 
-Aucune lecture générale ne garantit un résultat fiscal : chaque cas se tranche sur le texte applicable et sur vos faits. Si vous souhaitez une vue d'ensemble de vos pays, de vos revenus et des déclarations à prévoir, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucune lecture générale ne garantit un résultat fiscal : chaque cas se tranche sur le texte applicable et sur vos faits. Si vous souhaitez une vue d'ensemble de vos pays, de vos revenus et des déclarations à prévoir, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

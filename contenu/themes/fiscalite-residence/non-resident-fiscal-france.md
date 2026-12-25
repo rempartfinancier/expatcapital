@@ -147,4 +147,4 @@ Faites la liste de vos revenus de source française, ligne par ligne, avec le pa
 
 Pour les situations les plus fréquentes : [revenus fonciers d'un non-résident](/fiscalite-residence/revenus-fonciers-non-resident/), [vendre un bien en France](/fiscalite-residence/vendre-bien-france-non-resident/), [IFI d'un non-résident](/fiscalite-residence/ifi-non-resident/) et [déclarer ses comptes et contrats à l'étranger](/fiscalite-residence/declarer-comptes-contrats-etranger/).
 
-Aucun résultat fiscal n'est garanti à l'avance : chaque cas se tranche sur ses faits et sur la convention applicable. Pour une vue d'ensemble de vos revenus de source française et de vos obligations, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat fiscal n'est garanti à l'avance : chaque cas se tranche sur ses faits et sur la convention applicable. Pour une vue d'ensemble de vos revenus de source française et de vos obligations, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

@@ -135,6 +135,6 @@ Les versements ne se déclarent pas un par un en général, mais les comptes, le
 
 Fixez d'abord le montant que vous pouvez maintenir, la devise de votre projet et l'enveloppe qui accepte votre résidence. Calculez ensuite le coût total d'un versement. Si ce coût dépasse quelques points de pourcentage, espacez les versements.
 
-Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation de produit. Nous pouvons établir avec vous un plan de versements cohérent avec votre devise, votre résidence et votre horizon, dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour l'ordre des décisions, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
+Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation de produit. Nous pouvons établir avec vous un plan de versements cohérent avec votre devise, votre résidence et votre horizon, dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour l'ordre des décisions, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

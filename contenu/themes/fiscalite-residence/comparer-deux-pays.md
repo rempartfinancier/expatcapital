@@ -153,6 +153,6 @@ Pour votre situation : écrivez votre page de départ, fixez deux ou trois crit�
 
 Pour aller plus loin : [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/), [l'année du départ et les déclarations](/fiscalite-residence/annee-du-depart-declarations/) et [la prévoyance de l'expatrié](/protection-prevoyance/prevoyance-expatrie/).
 
-Si vous souhaitez reprendre votre grille avec un regard extérieur, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Nous regardons ensemble vos pays, vos revenus et vos contrats français, sans promesse de résultat. Honoraires : [à compléter].
+Si vous souhaitez reprendre votre grille avec un regard extérieur, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Nous regardons ensemble vos pays, vos revenus et vos contrats français, sans promesse de résultat. Les honoraires sont annoncés par écrit avant tout engagement.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil fiscal ou juridique personnalisé. Les règles locales, les taux et les seuils sont à vérifier à la date de publication auprès des administrations compétentes.

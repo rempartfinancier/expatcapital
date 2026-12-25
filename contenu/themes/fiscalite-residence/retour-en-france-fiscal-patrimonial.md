@@ -191,4 +191,4 @@ Fixez la date de retour sur des faits, puis dressez l'inventaire de ce que vous 
 
 Pour poursuivre : [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/), [déclarer ses comptes et contrats à l'étranger](/fiscalite-residence/declarer-comptes-contrats-etranger/) et [lire une convention fiscale](/fiscalite-residence/lire-convention-fiscale/).
 
-Aucun résultat fiscal n'est garanti : la résidence fiscale se détermine selon les règles nationales et les conventions, et le cas par cas est indispensable. Pour faire le point sur votre retour avant la date, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat fiscal n'est garanti : la résidence fiscale se détermine selon les règles nationales et les conventions, et le cas par cas est indispensable. Pour faire le point sur votre retour avant la date, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

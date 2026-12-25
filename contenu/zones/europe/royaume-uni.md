@@ -169,7 +169,7 @@ Faites simuler votre situation par un conseiller fiscal, en France et au Royaume
 Faites relire vos dispositions par un notaire français et un solicitor. **Résultat : un plan écrit, adapté à la date où votre patrimoine devient exposé.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (conseil en immigration, fiscaliste, notaire, solicitor) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (conseil en immigration, fiscaliste, notaire, solicitor) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 
