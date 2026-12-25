@@ -37,7 +37,7 @@ Vous pouvez vérifier ces informations sur les registres publics correspondants.
 
 Conformément au Code de la consommation, tout client peut recourir gratuitement à un médiateur, après une réclamation écrite restée sans réponse satisfaisante.
 
-- Pour les litiges liés à l'assurance : La Médiation de l'Assurance ([www.mediation-assurance.org](https://www.mediation-assurance.org/))
+Adressez d'abord votre réclamation par écrit à EXP Capital, 25 bis rue de la Côte, 78220 Viroflay.
 
 ## Qui héberge le site ?
 
