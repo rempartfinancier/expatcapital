@@ -30,7 +30,7 @@ Vous pouvez demander ces éléments par écrit et les vérifier sur les registre
 
 - **Un bilan avant toute proposition.** Nous comprenons d'abord votre situation : pays de résidence, patrimoine, famille, contrats existants. Aucune solution n'est avancée avant ce bilan.
 - **Des documents écrits.** Nos analyses et nos recommandations vous sont remises par écrit, pour que vous puissiez les relire, les comparer et les faire examiner par un tiers.
-- **Une rémunération annoncée à l'avance.** Honoraires et commissions éventuelles vous sont présentés avant votre accord. La grille est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
+- **Une rémunération annoncée à l'avance.** Honoraires et commissions éventuelles vous sont présentés avant votre accord. Le mode de rémunération est décrit à la rubrique [tarifs](/accompagnement/#tarifs).
 - **Aucune garantie de résultat.** Nous ne garantissons ni rendement, ni résultat fiscal, ni résultat juridique. Nous expliquons les options, leurs avantages et leurs limites.
 
 Les sources des articles sont indiquées, et les chiffres qui n'ont pas été lus à la source officielle sont marqués « à vérifier à la date de publication ». Chaque article et chaque guide indique sa date de mise à jour.

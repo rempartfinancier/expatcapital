@@ -45,7 +45,7 @@ Le site est hébergé par : Vercel Inc. Adresse de l'hébergeur : 340 Pine Stree
 
 ## Comment les rendez-vous sont-ils pris ?
 
-Les rendez-vous sont pris par l'intermédiaire de Cal.com, service de réservation en ligne, chargé seulement après votre clic sur « Afficher le calendrier ». Cal.com reçoit les données saisies lors de la réservation (nom, adresse e-mail, créneau choisi, message éventuel). Son rôle juridique et le lieu de traitement sont précisés dans la [politique de confidentialité](/confidentialite/).
+Les rendez-vous sont pris par l'intermédiaire de Cal.com, service de réservation en ligne, chargé seulement après votre clic sur « Afficher le calendrier ». Cal.com reçoit les données saisies lors de la réservation (nom, adresse e-mail, créneau choisi, message éventuel).
 
 ## Que dit le droit d'auteur ?
 

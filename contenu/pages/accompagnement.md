@@ -140,10 +140,6 @@ Ces frais pèsent sur le coût réel d'une solution. Ils vous sont indiqués par
 ## Questions sur l'accompagnement
 
 :::faq
-### L'appel de 30 minutes est-il payant ?
-Il est sans engagement : ni devis ni mission ne démarrent sans votre accord écrit.
-### Puis-je ne commander que le bilan ?
-Vous décidez à l'issue du bilan de poursuivre ou non.
 ### Qui règle les notaires et les avocats ?
 Vous, directement. Vous restez libre de les choisir.
 ### Que se passe-t-il si je ne donne pas suite après le devis ?
