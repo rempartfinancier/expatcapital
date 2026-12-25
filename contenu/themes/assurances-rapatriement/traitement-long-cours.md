@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 100
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Une expatriation avec un traitement chronique se prépare sur trois fronts en parallèle : le médicament existe-t-il sur place, votre ordonnance y est-elle acceptée, et votre assurance rembourse-t-elle le suivi et le traitement ? Chacun peut bloquer indépendamment des deux autres. Le point de départ est un rendez-vous dédié avec le médecin qui vous suit, qui rédige un compte rendu et une ordonnance par principe actif. L'assureur doit connaître la pathologie dès la souscription : une omission peut remettre en cause le remboursement au moment où vous en avez besoin.
 
@@ -137,6 +137,6 @@ Trois gestes dans les trois semaines qui suivent la décision de partir : prendr
 - [Lire un tableau de garanties : franchises, plafonds, carences, exclusions](/assurances-rapatriement/lire-tableau-de-garanties/) pour lire exclusions et plafonds.
 - [Rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/) pour le plan B.
 
-Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à constituer le dossier de souscription et à comparer les réponses des assureurs sur le même dossier. Les conseils médicaux relèvent de votre médecin. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à constituer le dossier de souscription et à comparer les réponses des assureurs sur le même dossier. Les conseils médicaux relèvent de votre médecin. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue ni un avis médical ni un conseil personnalisé. Les règles de prescription, de transport de médicaments et de remboursement évoluent et varient selon le pays et l'assureur : à vérifier à la date de publication. Aucune prise en charge n'est promise.

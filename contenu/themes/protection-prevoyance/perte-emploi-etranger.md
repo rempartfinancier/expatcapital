@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 60
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Perdre son emploi à l'étranger met en jeu trois protections : la couverture santé, l'allocation chômage et le droit de rester dans le pays. Dans l'Union européenne, des règles de coordination évitent que tout s'arrête avec le contrat : le pays où vous avez travaillé en dernier verse en principe l'allocation en comptant vos périodes ailleurs. Hors de l'Union, tout dépend du pays et de votre titre de séjour, souvent rattaché à l'employeur. Votre contrat, local, détaché ou en mobilité, décide du reste. Les délais et durées cités sont à vérifier à la date de publication.
@@ -150,4 +150,4 @@ Si la perte d'emploi est une hypothèse, préparez les documents maintenant : co
 
 Une réserve de trésorerie réduit la pression de ces premières semaines : voir [Épargne de précaution à l'étranger : combien, où, en quelle devise](/epargne-investissement/epargne-de-precaution-expatrie/). Pour un retour en France, voir [Retour en France : réaffiliation santé et période de transition](/assurances-rapatriement/retour-en-france-reaffiliation-sante/).
 
-Expat Capital peut vous aider à poser ces dates et à organiser la suite . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à poser ces dates et à organiser la suite . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

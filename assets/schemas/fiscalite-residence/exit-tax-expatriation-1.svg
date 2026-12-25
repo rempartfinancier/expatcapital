@@ -35,6 +35,6 @@
   <text x="360" y="316" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">au départ, même sans vente</text>
   <rect x="190" y="350" width="340" height="80" rx="4" fill="var(--clair,#F7F7F7)" stroke="var(--royal,#1F2470)"/>
   <text x="360" y="380" text-anchor="middle" fill="var(--royal,#1F2470)" stroke="none" font-weight="600">Sursis de paiement possible</text>
-  <text x="360" y="402" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">De plein droit dans l'UE ou l'EEE ;</text>
+  <text x="360" y="402" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">De plein droit dans l'UE (et certains États) ;</text>
   <text x="360" y="420" text-anchor="middle" fill="var(--nuit,#14163F)" stroke="none">sur demande, avec garanties, ailleurs</text>
 </svg>

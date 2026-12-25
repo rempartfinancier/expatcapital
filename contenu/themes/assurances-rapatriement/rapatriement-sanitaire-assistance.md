@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 40
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 **Résumé.** L'assistance est un service : une centrale joignable à toute heure organise et prend en charge une prestation, comme un avis médical, un transport ou la venue d'un proche. Elle ne rembourse pas les soins. Le transport sanitaire répond à une nécessité médicale, pas à une préférence : dans la plupart des contrats, c'est l'assisteur qui choisit le moyen et la destination, après avis des médecins. Un transport organisé seul peut ne pas être remboursé. Les garanties, plafonds et exclusions varient selon l'assureur : seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert.
@@ -147,6 +147,6 @@ Nous ne donnons pas de prix type : il varie selon la zone, l'âge, la durée, le
 
 Commencez par l'inventaire : il ne coûte que le temps de rassembler les notices. Notez le numéro d'appel de chaque contrat dans un document que vos proches peuvent retrouver, avec la destination de rapatriement qui vous convient. Puis lisez [lire un tableau de garanties](/assurances-rapatriement/lire-tableau-de-garanties/) avant de comparer des offres.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire vos garanties actuelles. La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire vos garanties actuelles. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds et exclusions varient selon les assureurs et les contrats ; seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

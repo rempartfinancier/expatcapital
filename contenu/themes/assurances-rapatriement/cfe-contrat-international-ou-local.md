@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 30
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 **Résumé.** Trois solutions reviennent quand on s'installe à l'étranger : l'adhésion volontaire à la Caisse des Français de l'étranger (CFE), un contrat d'assurance santé internationale, un contrat d'assurance locale. Aucune n'est la meilleure en soi. Le choix se tranche sur cinq critères : votre âge et votre état de santé, votre pays de résidence, la composition de votre famille, la durée prévue du séjour et la fréquence de vos retours en France. Ce tableau de décision vous aide à poser les bonnes questions. Il ne remplace ni la lecture des conditions de chaque organisme ni l'examen de votre cas : cotisations, délais d'adhésion et garanties sont à vérifier à la date de publication.
@@ -132,6 +132,6 @@ C'est un choix. Un intermédiaire doit vous indiquer son statut et son mode de r
 
 Trois étapes concrètes : écrire votre profil sur une page, demander à la CFE ses conditions à jour, obtenir deux ou trois devis internationaux ou locaux sur une base identique. Vous aurez alors de quoi décider sur pièces, et non sur des impressions. Pour lire les devis, partez de [lire un tableau de garanties](/assurances-rapatriement/lire-tableau-de-garanties/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Pour situer votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Pour situer votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, cotisations et délais varient selon les organismes et les contrats ; seule la lecture des conditions et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

@@ -7,7 +7,7 @@ theme: fiscalite-residence
 zones: toutes
 ordre: 70
 parent: /fiscalite-residence/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 :::encadre retenir
@@ -24,7 +24,7 @@ Cet article suit l'ordre d'une vente : qui impose, comment se calcule la plus-va
 
 Oui. La plus-value réalisée sur un immeuble situé en France, ou sur des droits relatifs à un immeuble situé en France (parts de certaines sociétés à prépondérance immobilière), est de source française. La convention fiscale avec votre pays de résidence n'écarte pas ce droit d'imposer, qui revient à l'État de situation du bien dans la plupart des traités. Voir [lire une convention fiscale](/fiscalite-residence/lire-convention-fiscale/).
 
-Le non-résident est soumis à un **prélèvement proportionnel** sur la plus-value nette imposable, au taux de 19 % selon le texte en vigueur (taux majoré pour les personnes établies dans un État ou territoire non coopératif). À ce prélèvement s'ajoutent les **prélèvements sociaux** et, au-delà d'un seuil de plus-value nette imposable, une **surtaxe**. Les taux et les seuils sont à vérifier à la date de publication.
+Le non-résident est soumis à un **prélèvement proportionnel** sur la plus-value nette imposable, au taux de 19 % pour les personnes physiques, quel que soit leur État de résidence (article 244 bis A). À ce prélèvement s'ajoutent les **prélèvements sociaux** et, au-delà d'un seuil de plus-value nette imposable, une **surtaxe**. Les taux et les seuils sont à vérifier à la date de publication.
 
 Votre pays de résidence peut aussi imposer cette plus-value. Il accorde alors, selon la convention et sa loi interne, un crédit pour l'impôt payé en France. Pensez à demander ce crédit dans votre déclaration locale.
 
@@ -44,13 +44,13 @@ Tableau : Exonérations et conditions de la plus-value immobilière d'un non-ré
 
 | Situation | Exonération possible | Points à retenir |
 |---|---|---|
-| Ancienne résidence principale vendue vite | Exonération totale (article 150 U, II, 1° bis du CGI) | Vente au plus tard le 31 décembre de l'année suivant le départ, départ vers l'UE ou un État lié par des conventions d'assistance, bien laissé vacant entre-temps ; conditions à vérifier à la date de publication |
-| Logement en France d'un ressortissant de l'UE ou de l'EEE (ou d'un État lié par une convention d'assistance administrative) | Exonération dans la limite de 150 000 € de plus-value nette, une seule fois (article 150 U, II, 2° du CGI) | Deux ans de domicile continu en France ; vente au plus tard le 31 décembre de la dixième année suivant le départ, ou sans délai si le bien est à votre libre disposition depuis le 1er janvier de l'année précédente ; conditions à vérifier à la date de publication |
+| Ancienne résidence principale vendue vite | Exonération totale (article 244 bis A, I, 1 du CGI) | Résidence principale au jour du départ ; départ vers l'UE ou un État lié par des conventions d'assistance administrative et de recouvrement, hors États non coopératifs ; vente au plus tard le 31 décembre de l'année suivant le départ ; bien jamais mis à disposition d'un tiers entre-temps |
+| Logement en France d'un ressortissant de l'UE ou d'un État de l'EEE lié par une convention d'assistance administrative | Exonération dans la limite de 150 000 € de plus-value nette, pour une seule résidence (article 150 U, II, 2° du CGI) | Deux ans de domicile fiscal continu en France à un moment quelconque avant la vente ; vente au plus tard le 31 décembre de la dixième année suivant le départ, ou sans condition de délai si le bien est à votre libre disposition depuis le 1er janvier de l'année précédant la vente ; bien non détenu par une société de personnes |
 | Bien détenu depuis longtemps | Exonération d'impôt après 22 ans, de prélèvements sociaux après 30 ans | Calcul à l'année, date d'acquisition à justifier |
 | Prix de cession faible | Exonération si le prix de cession n'excède pas un seuil (15 000 euros par cession, à vérifier) | Rare pour un bien immobilier bâti |
 | Autres cas | Exonérations propres à certaines situations (expropriation, échange de parcelles, etc.) | À examiner au cas par cas |
 
-La résidence principale qui l'est restée jusqu'à la vente est exonérée d'impôt en principe pour tous, résident ou non. Pour un non-résident, la condition est qu'elle ait bien été la résidence principale au jour de la cession ; ce n'est en général plus le cas après le départ, d'où les deux dispositifs spécifiques du tableau, qui ne se cumulent pas pour une même vente. Source : impots.gouv.fr, espace international, « Plus-values immobilières », consulté le 4 décembre 2026. La condition de délai de dix ans s'applique aux cessions depuis 2019 ; elle était de cinq ans auparavant. Point à faire valider avant publication par un notaire ou un fiscaliste.
+L'exonération de la résidence principale au jour de la vente (article 150 U, II, 1°) est réservée aux résidents fiscaux français : un non-résident ne peut pas l'invoquer (article 244 bis A, II ; BOFiP, BOI-RFPI-PVINR-10-20). Il dispose des deux dispositifs spécifiques du tableau. Ils ne se cumulent pas : avoir utilisé l'un interdit d'utiliser l'autre ensuite (article 244 bis A). Source : impots.gouv.fr, espace international, « Plus-values immobilières », consulté le 4 décembre 2026. La condition de délai de dix ans s'applique aux cessions depuis 2019 ; elle était de cinq ans auparavant.
 
 :::encadre attention
 Ces dispositifs ont des délais stricts : fin de l'année suivant le départ pour l'exonération totale, fin de la dixième année pour l'exonération plafonnée, sauf libre disposition du bien. Louer ou prêter l'ancienne résidence principale entre le départ et la vente fait perdre l'exonération totale. Datez votre départ avant de fixer la date de la vente.
@@ -65,15 +65,15 @@ Pour un non-résident, l'impôt sur la plus-value est calculé et payé à l'occ
 - la preuve de votre affiliation à un régime de sécurité sociale, pour l'application du taux réduit des prélèvements sociaux ;
 - le cas échéant, les pièces qui justifient une exonération.
 
-**Le représentant fiscal.** Selon votre pays de résidence, la loi peut exiger la désignation d'un représentant fiscal accrédité, établi en France, qui garantit le paiement de l'impôt et s'engage pour l'administration. Il est en principe imposé aux personnes domiciliées hors de l'UE et de l'EEE, sous réserve des États liés à la France par une convention d'assistance administrative (conditions à vérifier). Le représentant n'est pas exigé, en principe, si le prix de cession ne dépasse pas 150 000 euros ou si la plus-value est exonérée en raison de la durée de détention (article 244 bis A du CGI, à vérifier à la date de publication). Sa rémunération est libre : demandez un devis écrit, et ne confondez pas son rôle avec celui du notaire. Honoraires du représentant et du notaire : [à compléter] selon les professionnels choisis.
+**Le représentant fiscal.** Selon votre pays de résidence, la loi peut exiger la désignation d'un représentant fiscal accrédité, établi en France, qui garantit le paiement de l'impôt et s'engage pour l'administration. Les personnes domiciliées dans l'UE, en Islande ou en Norvège en sont dispensées. Ailleurs, la dispense est automatique notamment si le prix de cession ne dépasse pas 150 000 euros par vendeur (un couple marié, ou pacsé à imposition commune, compte pour un seul vendeur), si la plus-value est totalement exonérée par la durée de détention ou s'il s'agit de l'ancienne résidence principale exonérée (article 244 bis A du CGI ; BOFiP, BOI-RFPI-PVINR-30-20). Sa rémunération est libre : demandez un devis écrit, et ne confondez pas son rôle avec celui du notaire. Honoraires du représentant et du notaire : [à compléter] selon les professionnels choisis.
 
 ## Selon la zone : le taux et le représentant dépendent de votre pays de résidence
 
 :::zones
-- Europe : résidents de l'UE et de l'EEE en général dispensés de représentant fiscal, éligibles, sous conditions, à l'exonération totale de l'ancienne résidence principale vendue au plus tard le 31 décembre de l'année suivant le départ, et au prélèvement de solidarité réduit s'ils sont affiliés à un régime de l'UE, de l'EEE ou de la Suisse.
-- Amérique latine : représentant fiscal en principe exigé pour un résident hors UE et EEE, sauf exception liée à une convention d'assistance ; taux global des prélèvements sociaux sauf affiliation éligible ; à vérifier pays par pays.
+- Europe : résidents de l'UE, d'Islande et de Norvège dispensés de représentant fiscal ; un résident suisse ou britannique doit en désigner un, sauf dispense. Exonération totale de l'ancienne résidence principale sous la condition des deux conventions d'assistance ; prélèvement de solidarité de 7,5 % seul en cas d'affiliation à un régime de l'UE, de l'EEE, de la Suisse ou du Royaume-Uni, hors prise en charge par un régime français.
+- Amérique latine : représentant fiscal en principe exigé, sauf cas de dispense ; taux global des prélèvements sociaux sauf affiliation éligible ; à vérifier pays par pays.
 - Amérique du Nord : mêmes principes que pour tout État tiers ; crédit d'impôt à demander localement, les États-Unis imposant la plus-value mondiale de leurs résidents et citoyens.
-- Afrique : représentant fiscal en principe exigé hors UE et EEE ; crédit selon la convention existante, à vérifier ; attention aux États qualifiés de non coopératifs.
+- Afrique : représentant fiscal en principe exigé, sauf cas de dispense ; crédit selon la convention existante, à vérifier ; l'exonération de l'ancienne résidence principale est exclue en cas de départ vers un État non coopératif.
 - Moyen-Orient : mêmes principes que pour tout État tiers ; plusieurs États n'imposent pas la plus-value, la France reste seule à taxer.
 - Asie-Pacifique : mêmes principes que pour tout État tiers ; fiscalité locale des plus-values étrangères variable, crédit selon la convention.
 :::
@@ -135,7 +135,7 @@ Le taux de 19 % est le même que pour les résidents, mais la structure diffère
 
 ### Puis-je vendre ma résidence principale en France sans impôt après mon départ ?
 
-Une exonération existe sous conditions, avec un plafond et un délai. Elle n'est pas automatique. Voir le tableau ci-dessus et vérifiez la date limite à la date de publication.
+Sous conditions seulement. L'ancienne résidence principale est totalement exonérée si vous vendez au plus tard le 31 décembre de l'année suivant le départ, sans avoir mis le bien à disposition d'un tiers, et si votre État de résidence remplit les conditions. À défaut, une exonération plafonnée à 150 000 euros de plus-value peut s'appliquer. Voir le tableau ci-dessus.
 
 ### Qu'est-ce qu'un représentant fiscal ?
 

@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 50
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Un indépendant expatrié n'a aucune garantie par défaut : pas d'employeur pour maintenir le revenu, pas de contrat collectif, pas de retour garanti. Sa protection a deux niveaux : la protection sociale obligatoire, qui suit en principe le pays où il exerce, et ce qu'il met en place lui-même (santé complémentaire, prévoyance, responsabilité professionnelle, réserve de trésorerie). Commencez par savoir de quel régime vous relevez, puis traitez la prévoyance avant l'épargne. Les durées et seuils cités sont à vérifier à la date de publication.
@@ -159,4 +159,4 @@ Commencez par le tableau des sept risques : une demi-heure suffit pour repérer 
 
 Ensuite, demandez par écrit à votre assureur professionnel si le contrat suit votre activité dans le nouveau pays, et à votre caisse quel régime s'applique. Les deux réponses sont indispensables pour choisir la suite.
 
-Expat Capital peut vous aider à dresser ce tableau et à comparer les garanties . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à dresser ce tableau et à comparer les garanties . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

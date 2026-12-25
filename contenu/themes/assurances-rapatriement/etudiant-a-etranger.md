@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 130
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Pour un séjour d'études temporaire dans l'Union européenne, vous demandez la carte européenne d'assurance maladie à votre caisse française. Si vous résidez dans le pays d'études, la Sécurité sociale française ne s'applique plus : il faut vous affilier au système local, ou souscrire une assurance privée. Au-delà de trois mois, le pays peut vous demander une preuve d'inscription, une assurance maladie complète et des ressources suffisantes. La carte européenne ne couvre ni le rapatriement ni la responsabilité civile : ces deux garanties se prévoient à part.
 
@@ -139,6 +139,6 @@ Trois gestes, dans l'ordre : demander à l'établissement et au bailleur leurs e
 - [Accident et sports à risque](/assurances-rapatriement/accident-sports-a-risque/) pour les activités du séjour.
 - [Épargne de précaution d'un expatrié](/epargne-investissement/epargne-de-precaution-expatrie/) pour prévoir un matelas de sécurité.
 
-Expat Capital accompagne les Français qui vivent à l'étranger, y compris les familles dont un enfant part étudier. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger, y compris les familles dont un enfant part étudier. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Les règles de séjour, d'affiliation et d'aides évoluent : à vérifier à la date de publication. Garanties et délais de carence varient selon l'assureur : seuls les conditions générales et l'examen de votre situation permettent de conclure. Aucune prise en charge n'est promise.

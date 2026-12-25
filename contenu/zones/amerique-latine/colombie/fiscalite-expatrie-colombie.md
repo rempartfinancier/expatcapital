@@ -8,7 +8,7 @@ zones: amerique-latine
 pays: colombie
 ordre: 2
 parent: /amerique-latine/colombie/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **En bref.** Votre impôt dépend de votre résidence fiscale, de l'origine de vos revenus et de la convention fiscale entre la France et la Colombie, et non de votre visa. Côté colombien, le critère de présence de plus de 183 jours sur douze mois est le plus connu, mais il doit être confirmé auprès de la DIAN (à vérifier à la date de publication). Côté français, partir ne suffit pas toujours : un logement, une activité ou des revenus restés en France peuvent maintenir votre résidence fiscale.
 
@@ -104,7 +104,7 @@ Les obligations déclaratives ne se résument pas à l'impôt. Certaines doivent
 
 - **En France** : vous devez signaler votre changement de domicile fiscal et continuer à déclarer les revenus de source française tant que vous en percevez. Des formulaires spécifiques existent pour les non-résidents (à vérifier sur impots.gouv.fr).
 - **En Colombie** : la déclaration annuelle dépend de votre statut et de vos revenus. Elle a ses propres dates limites et ses formulaires, à vérifier auprès de la DIAN.
-- **Les comptes et actifs détenus à l'étranger** : ils peuvent faire l'objet d'une déclaration dans les deux pays. Un résident fiscal français déclare chaque année ses comptes ouverts, utilisés ou clos à l'étranger sur le formulaire 3916 ou 3916-bis, avec sa déclaration de revenus (impots.gouv.fr). Côté colombien, les actifs à déclarer sont à confirmer auprès de la DIAN.
+- **Les comptes et actifs détenus à l'étranger** : ils peuvent faire l'objet d'une déclaration dans les deux pays. Un résident fiscal français déclare chaque année ses comptes ouverts, détenus, utilisés ou clos à l'étranger sur le formulaire 3916 ou 3916-bis, avec sa déclaration de revenus (impots.gouv.fr). Côté colombien, les actifs à déclarer sont à confirmer auprès de la DIAN.
 
 Ces déclarations peuvent être obligatoires alors que vous n'avez pas d'impôt à payer. Un oubli peut entraîner des pénalités, même si le revenu concerné n'est pas taxé.
 

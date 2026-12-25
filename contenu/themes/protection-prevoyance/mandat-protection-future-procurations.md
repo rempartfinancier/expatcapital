@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 130
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Une procuration permet à une personne d'agir en votre nom tant que vous êtes capable de décider. Le mandat de protection future, en droit français, désigne à l'avance qui agira si vous ne pouvez plus le faire. Pour un expatrié, la difficulté est double : l'acte sera-t-il reconnu dans le pays où vous vivez et par les banques de chaque pays, et la personne désignée pourra-t-elle agir à distance ? Sans écrit, un juge ouvre une mesure de protection, avec des délais et sans que vos choix soient connus. Les règles citées sont à vérifier à la date de publication avec un notaire et un juriste du pays concerné.
@@ -163,4 +163,4 @@ Dressez la carte de vos comptes et de vos biens par pays : c'est le travail pré
 
 Interrogez ensuite, pour chaque pays où vous avez des comptes ou des biens, un juriste ou une banque sur la reconnaissance, la forme et la langue des documents.
 
-Expat Capital peut vous aider à dresser cette carte et à coordonner les spécialistes . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à dresser cette carte et à coordonner les spécialistes . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 70
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 **Résumé.** Un devis résume des arbitrages : une prime basse peut cacher une franchise élevée, un plafond annuel bas, une zone réduite ou de longues exclusions. Pour comparer, il faut des devis établis sur les mêmes hypothèses, une grille unique remplie à partir des documents, un test sur trois scénarios réels, puis le contrôle de qui vend le contrat et comment il est rémunéré. Le prix vient en dernier. Les garanties varient selon l'assureur : seule la lecture des contrats et l'examen de votre cas permettent de dire ce qui est couvert.
 
@@ -143,6 +143,6 @@ C'est possible selon les conditions de résiliation, mais un nouveau questionnai
 
 Si une case reste vide, posez la question par écrit. Si deux contrats se valent, départagez-les par le scénario le plus probable pour vous, puis par la qualité de la réponse écrite de l'assureur, enfin par le prix. Conservez le dossier complet du contrat retenu : devis, conditions générales, échanges. Pour le transport médical, lisez [rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire votre grille. La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire votre grille. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds et exclusions varient selon les assureurs ; seule la lecture des contrats et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

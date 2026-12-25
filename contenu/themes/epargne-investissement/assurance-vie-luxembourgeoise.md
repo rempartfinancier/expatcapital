@@ -7,7 +7,7 @@ theme: epargne-investissement
 zones: toutes
 ordre: 3
 parent: /epargne-investissement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 :::encadre retenir
@@ -108,7 +108,7 @@ Elle n'a en général pas de sens dans quatre situations :
 - **Un résident d'un pays où ce contrat est mal traité fiscalement ou difficile à déclarer.**
 - **Un besoin de sécurité du capital garanti,** que seul un fonds en euros ou un dépôt couvert par une garantie des dépôts apporte selon des règles précises.
 
-La question à se poser est comparative : un contrat luxembourgeois répond-il à un besoin précis que ni votre contrat français existant ni un contrat du pays de résidence ne couvrent ? Sinon, le coût et la complexité ne se justifient pas. Le cabinet ne commente ici aucun produit en particulier, et les statuts qui permettent ou non de le proposer sont à préciser : [statut à confirmer].
+La question à se poser est comparative : un contrat luxembourgeois répond-il à un besoin précis que ni votre contrat français existant ni un contrat du pays de résidence ne couvrent ? Sinon, le coût et la complexité ne se justifient pas. Le cabinet, EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), ne commente ici aucun produit en particulier.
 
 ## Comment vérifier un contrat luxembourgeois avant de signer ?
 

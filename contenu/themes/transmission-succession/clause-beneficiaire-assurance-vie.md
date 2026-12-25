@@ -7,7 +7,7 @@ theme: transmission-succession
 zones: toutes
 ordre: 70
 parent: /transmission-succession/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 
@@ -134,4 +134,4 @@ Pas automatiquement. Dites-leur où chercher. En France, une recherche peut auss
 
 Demandez à chaque assureur la clause en vigueur de chaque contrat. Comparez-la avec votre situation familiale actuelle. Si un décalage apparaît, faites rédiger une clause nominative avec un conseil. Placez ce travail dans l'ensemble de votre transmission : [vue d'ensemble](/transmission-succession/transmission-expatrie-vue-densemble/), [testament international](/transmission-succession/testament-international/), [démembrement de propriété](/transmission-succession/demembrement-propriete/).
 
-Expat Capital n'est pas assureur et ne remplace pas votre notaire ou votre avocat. Nous aidons à relire, à poser les questions utiles et à coordonner les conseils concernés. La mise en œuvre éventuelle par des partenaires habilités reste [statut à confirmer]. Seuils, taux et règles fiscales cités sont à vérifier à la date de publication.
+Expat Capital n'est pas assureur et ne remplace pas votre notaire ou votre avocat. Nous aidons à relire, à poser les questions utiles et à coordonner les conseils concernés. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Seuils, taux et règles fiscales cités sont à vérifier à la date de publication.

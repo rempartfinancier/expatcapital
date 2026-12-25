@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 90
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** La maternité est le poste où les contrats d'assurance santé internationale diffèrent le plus : exclue, couverte après un délai d'attente, ou proposée en option. Ce délai se compte en mois et court à partir de la souscription : un contrat signé une fois la grossesse connue la prend rarement en charge. Avant de signer, demandez par écrit la durée du délai, la date qui sert de référence, la couverture du nouveau-né et les démarches de déclaration. Après la naissance, l'acte local s'obtient sur place ; sa transcription par le consulat de France est recommandée.
 
@@ -147,6 +147,6 @@ Pour la suite, trois lectures :
 - [Enfants scolarisés à l'étranger : santé et assurance scolaire](/assurances-rapatriement/enfants-scolarises-assurance/) pour la suite, à la rentrée.
 - [Comparer des devis d'assurance expatrié : la méthode](/assurances-rapatriement/comparer-devis-assurance-expatrie/) pour comparer à garanties égales.
 
-Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à poser les bonnes questions à l'assureur et à comparer les contrats sur les mêmes garanties. Pour un premier échange, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à poser les bonnes questions à l'assureur et à comparer les contrats sur les mêmes garanties. Pour un premier échange, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue ni un avis médical ni un conseil personnalisé. Garanties, délais de carence et conditions varient selon l'assureur et le contrat : seuls les conditions générales, la notice d'information et l'examen de votre situation permettent de conclure. Aucune prise en charge n'est promise.

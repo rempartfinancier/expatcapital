@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 20
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 **Résumé.** Une assurance santé internationale finance vos soins en dehors de votre pays d'origine. Elle peut jouer au premier euro, c'est-à-dire sans régime public en amont, ou compléter une affiliation existante (système local, Caisse des Français de l'étranger). Elle se juge sur ses plafonds, ses franchises, ses délais de carence, ses exclusions et sa zone de couverture, jamais sur la seule prime. Les garanties et les délais de carence varient selon l'assureur : seule la lecture du contrat et l'examen de votre cas permettent de dire ce qui est couvert.
@@ -142,6 +142,6 @@ Commencez par ce qui ne coûte rien : rédigez la liste des personnes à couvrir
 
 Si vous avez plus de 60 ans, ou une pathologie suivie, la lecture change : voyez [assurance santé après 60 ans](/assurances-rapatriement/assurance-sante-apres-60-ans/) et [traitement au long cours](/assurances-rapatriement/traitement-long-cours/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger sur la protection et le patrimoine. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger sur la protection et le patrimoine. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds, carences et exclusions varient selon les assureurs : seule la lecture du contrat et l'examen de votre situation permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

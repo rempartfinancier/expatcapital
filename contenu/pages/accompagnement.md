@@ -6,7 +6,7 @@ type: page
 theme:
 zones: toutes
 ordre: 2
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 :::encadre retenir
@@ -83,14 +83,14 @@ Source : Maquette d'un livrable Expat Capital, foyer fictif.
 
 Tableau : Répartition des rôles pendant l'accompagnement
 
-| Sujet | Vous | Expat Capital | Partenaire ou tiers |
+| Sujet | Vous | Expat Capital | Tiers |
 |---|---|---|---|
 | Bilan et plan d'action | Vous fournissez les informations et les documents | Nous rédigeons la synthèse et le plan | Aucun |
-| Contrats d'assurance et d'épargne | Vous choisissez et vous signez | Nous comparons les solutions par écrit | Partenaire habilité pour la mise en œuvre : [statut à confirmer] ; l'assureur accepte ou refuse le risque |
+| Contrats d'assurance et d'épargne | Vous choisissez et vous signez | Nous comparons les solutions par écrit | L'assureur accepte ou refuse le risque |
 | Déclarations fiscales | Vous signez et vous déposez | Nous analysons vos obligations dans chaque pays | Les administrations ; un expert local si le dossier l'exige |
 | Actes juridiques | Vous choisissez le professionnel et réglez ses honoraires | Nous pouvons vous orienter | Le notaire ou l'avocat réalise l'acte |
 
-Statut du cabinet : [statut à confirmer]. La mise en œuvre des contrats est confiée à des partenaires habilités. Leur identité, leur statut et la nature de leur lien avec le cabinet sont [statut à confirmer] : ils seront indiqués ici avant la mise en ligne définitive, et vous les connaîtrez par écrit avant toute signature.
+Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Le périmètre de ses interventions et la rémunération applicable vous sont communiqués par écrit avant tout engagement.
 
 ## Tarifs
 
@@ -115,7 +115,7 @@ Tableau : Modes de rémunération
 | Mode | Qui le verse | Ce qu'il rémunère | Quand vous le connaissez |
 |---|---|---|---|
 | Honoraires | Vous, selon le devis | Le bilan, le plan, la mise en œuvre, le suivi | Dans le devis, avant tout engagement |
-| Commission éventuelle | L'assureur ou l'établissement | La souscription d'un contrat que vous avez choisi, par l'intermédiaire d'un partenaire habilité ([statut à confirmer]) | Par écrit, avant toute signature |
+| Commission éventuelle | L'assureur ou l'établissement | La souscription d'un contrat que vous avez choisi, par l'intermédiaire du cabinet | Par écrit, avant toute signature |
 
 Nature, taux et modalités exacts des commissions : [à compléter]. Une commission n'est pas gratuite pour autant : elle est en général incluse dans les frais du contrat et elle peut orienter un conseil. C'est pourquoi nous la déclarons et nous comparons plusieurs solutions par écrit. Vous pouvez demander une comparaison avec une solution sans commission, lorsqu'il en existe une pour votre besoin.
 

@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 140
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Un enfant scolarisé à l'étranger a besoin de trois protections distinctes : une couverture santé (consultations, vaccins, urgences, dentaire), une garantie accident valable à l'école et en dehors, et une responsabilité civile qui joue dans le pays de résidence. L'assurance proposée par l'école couvre rarement les trois, et s'arrête souvent au temps scolaire. Avant l'inscription, demandez par écrit les exigences de l'établissement ; avant la souscription, déclarez l'état de santé de l'enfant avec exactitude, car une omission peut remettre en cause un remboursement.
 
@@ -133,6 +133,6 @@ Demandez à l'école ses exigences par écrit. Faites la liste des garanties don
 - [Famille expatriée : protéger ses proches](/protection-prevoyance/famille-expatriee-protection/) pour la protection d'ensemble de la famille.
 - [Épargne études des enfants](/epargne-investissement/epargne-etudes-enfants/) pour la suite, si vous financez les études.
 
-Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à dresser l'inventaire des garanties de la famille et à repérer ce qui manque. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à dresser l'inventaire des garanties de la famille et à repérer ce qui manque. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue pas un avis médical ni un conseil personnalisé. Garanties, exigences des établissements, limites d'âge et délais de carence varient selon l'assureur, l'école et le pays : à vérifier à la date de publication. Aucune prise en charge n'est promise.

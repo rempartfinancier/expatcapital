@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 20
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 
@@ -162,4 +162,4 @@ Reprenez le tableau de l'exemple avec vos chiffres. Une feuille suffit : cinq li
 
 Ensuite, demandez à votre employeur et à votre assureur de prêt, par écrit, ce qui continue de s'appliquer à l'étranger. Le manque que vous avez calculé devient alors une base de comparaison pour des devis : mêmes montants, mêmes durées, mêmes exclusions.
 
-Expat Capital peut vous aider à poser le calcul et à lire les offres . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Pour la démarche complète, voir [notre accompagnement](/accompagnement/), ou [réservez un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection se trouvent dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à poser le calcul et à lire les offres . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Pour la démarche complète, voir [notre accompagnement](/accompagnement/), ou [réservez un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection se trouvent dans le [hub protection et prévoyance](/protection-prevoyance/).

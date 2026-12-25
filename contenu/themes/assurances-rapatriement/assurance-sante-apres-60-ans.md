@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 80
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 **Résumé.** Après 60 ans, l'accès à une assurance santé internationale devient plus sélectif : âge limite de souscription, questionnaire médical, exclusions ou majorations de prime. Le moment de la souscription compte autant que le contrat lui-même. Trois sujets méritent une réponse écrite : ce que deviennent les affections déjà connues, comment la prime évolue avec l'âge, et dans quels cas l'assureur peut mettre fin au contrat. Aucun âge limite n'est donné ici : il varie selon l'assureur et se lit dans les conditions générales. Seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert.
 
@@ -109,6 +109,6 @@ En général non. Elle relève d'un contrat distinct, aux conditions d'âge prop
 
 Écrivez la liste de vos affections suivies et de vos traitements, demandez trois propositions sur une base identique, puis envoyez à chacune la liste de questions ci-dessus. Comparez ensuite avec la méthode de [comparer des devis d'assurance expatrié](/assurances-rapatriement/comparer-devis-assurance-expatrie/). Pour situer votre cas, vous pouvez aussi lire [CFE, contrat international ou assurance locale](/assurances-rapatriement/cfe-contrat-international-ou-local/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour situer votre cas. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Âges limites, primes, exclusions et délais varient selon les assureurs ; seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).
