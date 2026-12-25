@@ -141,7 +141,7 @@ Pour de gros montants ponctuels, des instruments existent (contrats à terme de 
 
 ## Par quoi commencer ?
 
-Le risque de change ne se règle pas par une prédiction, mais par une organisation. Dressez la liste de vos sommes par usage et par date, rapprochez-les de la monnaie de dépense, puis vérifiez le coût réel de chaque conversion. Deux lectures complètent celle-ci : [le plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/) pour l'ordre des décisions, et [la grille placement local ou placement en France](/epargne-investissement/placement-local-ou-france/) pour les placements locaux. Aucun rendement ni aucun taux futur n'est promis. Si vous voulez revoir votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : les honoraires sont annoncés par écrit avant tout engagement [à compléter].
+Le risque de change ne se règle pas par une prédiction, mais par une organisation. Dressez la liste de vos sommes par usage et par date, rapprochez-les de la monnaie de dépense, puis vérifiez le coût réel de chaque conversion. Deux lectures complètent celle-ci : [le plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/) pour l'ordre des décisions, et [la grille placement local ou placement en France](/epargne-investissement/placement-local-ou-france/) pour les placements locaux. Aucun rendement ni aucun taux futur n'est promis. Si vous voulez revoir votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : les honoraires sont annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

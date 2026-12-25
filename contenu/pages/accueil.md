@@ -31,6 +31,6 @@ La succession montre bien l'écart. Dans l'Union européenne, le règlement n° 
 - Nous ne promettons aucun rendement, ni aucun résultat fiscal ou juridique : ces décisions relèvent des administrations et des tribunaux.
 - Nous ne remplaçons pas un avocat, un notaire ou un expert-comptable local. Quand votre dossier l'exige, nous vous le disons et nous coordonnons notre travail avec le sien.
 - Nous ne vous poussons pas vers un produit : chaque solution est comparée par écrit, avec ses frais et ses limites.
-- Rien ne démarre sans votre accord écrit. Les honoraires sont annoncés par écrit avant tout engagement (grille : [à compléter], voir [les tarifs](/accompagnement/#tarifs)).
+- Rien ne démarre sans votre accord écrit. Les honoraires sont annoncés par écrit avant tout engagement (voir [les tarifs](/accompagnement/#tarifs)).
 
 Pour parler de votre cas, réservez un appel visio de 30 minutes, à l'heure qui vous convient compte tenu du décalage horaire. Préparez trois informations : votre pays de résidence, votre situation familiale et professionnelle, et la question qui vous préoccupe le plus. Aucun document n'est à envoyer avant l'appel. Vous pouvez aussi nous joindre au +33 1 84 16 37 91. Les réponses aux questions courantes sont dans la page [questions](/questions/).

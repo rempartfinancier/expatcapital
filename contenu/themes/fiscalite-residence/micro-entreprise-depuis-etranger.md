@@ -150,6 +150,6 @@ Pour votre situation : écrivez où vous exercerez, qui sont vos clients, quel p
 
 Pour aller plus loin : [le télétravail depuis l'étranger](/fiscalite-residence/teletravail-depuis-etranger/), [l'année du départ et les déclarations](/fiscalite-residence/annee-du-depart-declarations/) et [comparer deux pays avant de partir](/fiscalite-residence/comparer-deux-pays/).
 
-Si vous voulez faire le point sur votre activité, vos pays et vos contrats français, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Nous examinons votre situation sans promesse de résultat, et nous vous orientons vers le professionnel local si nécessaire. Honoraires : [à compléter].
+Si vous voulez faire le point sur votre activité, vos pays et vos contrats français, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Nous examinons votre situation sans promesse de résultat, et nous vous orientons vers le professionnel local si nécessaire. Les honoraires sont annoncés par écrit avant tout engagement.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil fiscal, social ou juridique personnalisé. Seuils, taux, conditions d'éligibilité et règles de coordination sont à vérifier à la date de publication auprès de l'URSSAF, de l'administration fiscale et des autorités du pays d'accueil.

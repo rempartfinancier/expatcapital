@@ -20,10 +20,9 @@ Le site couvre six zones, présentées de la même façon : l'[Europe](/europe/)
 Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance.
 
 - Dénomination et forme juridique : EXP Capital, société par actions simplifiée unipersonnelle (SASU)
-- Dirigeant et équipe : [à compléter]
+- Directeur de la publication : Alexandre Pollet
 - Statut réglementé : mandataire d'intermédiaire d'assurance
 - Numéros d'immatriculation : RCS Versailles 987 986 247 ; ORIAS n° 25005915 ([www.orias.fr](https://www.orias.fr/))
-- Parcours et photographie : [à compléter]
 
 Vous pouvez demander ces éléments par écrit et les vérifier sur les registres publics avant tout engagement. Les [mentions légales](/mentions-legales/) les rassemblent. Le site ne contient aucune photographie d'illustration : un portrait ne sera publié que s'il est celui d'une personne du cabinet.
 
@@ -31,7 +30,7 @@ Vous pouvez demander ces éléments par écrit et les vérifier sur les registre
 
 - **Un bilan avant toute proposition.** Nous comprenons d'abord votre situation : pays de résidence, patrimoine, famille, contrats existants. Aucune solution n'est avancée avant ce bilan.
 - **Des documents écrits.** Nos analyses et nos recommandations vous sont remises par écrit, pour que vous puissiez les relire, les comparer et les faire examiner par un tiers.
-- **Une rémunération annoncée à l'avance.** Honoraires et commissions éventuelles vous sont présentés avant votre accord. La grille est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
+- **Une rémunération annoncée à l'avance.** Honoraires et commissions éventuelles vous sont présentés avant votre accord. Le mode de rémunération est décrit à la rubrique [tarifs](/accompagnement/#tarifs).
 - **Aucune garantie de résultat.** Nous ne garantissons ni rendement, ni résultat fiscal, ni résultat juridique. Nous expliquons les options, leurs avantages et leurs limites.
 
 Les sources des articles sont indiquées, et les chiffres qui n'ont pas été lus à la source officielle sont marqués « à vérifier à la date de publication ». Chaque article et chaque guide indique sa date de mise à jour.

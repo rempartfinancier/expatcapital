@@ -15,7 +15,7 @@ maj: 2026-12-04
 
 Votre contrat à l'étranger se termine dans quinze mois. Votre assurance santé a une franchise annuelle élevée. Votre loyer et vos factures sont en monnaie locale, et vos économies sont sur un compte en euros dans une banque française qui vous demande de plus en plus de justificatifs. Vous vous demandez combien garder de côté, où, et sous quelle forme.
 
-En France, la réponse habituelle tient en une phrase : trois à six mois de dépenses sur un livret. Cette règle de pouce suppose un système de santé qui prend en charge l'essentiel, un marché du travail connu et un compte bancaire toujours accessible. À l'étranger, aucune de ces trois hypothèses n'est acquise. Cet article reprend la question dans l'ordre : combien, dans quelle devise, où, et dans quel ordre la constituer. Les repères de durée sont indicatifs, ils ne sont pas une norme, et la grille propre au cabinet est [à compléter].
+En France, la réponse habituelle tient en une phrase : trois à six mois de dépenses sur un livret. Cette règle de pouce suppose un système de santé qui prend en charge l'essentiel, un marché du travail connu et un compte bancaire toujours accessible. À l'étranger, aucune de ces trois hypothèses n'est acquise. Cet article reprend la question dans l'ordre : combien, dans quelle devise, où, et dans quel ordre la constituer. Les repères de durée sont indicatifs, ils ne sont pas une norme.
 
 ## Combien de mois de dépenses garder de côté quand on vit à l'étranger ?
 
@@ -128,7 +128,7 @@ Dans de nombreux pays, oui, y compris pour un compte détenu en France. Voir [d�
 
 ## Par où commencer ?
 
-La réserve de précaution se construit avant tout placement. Chiffrez vos dépenses réelles, choisissez la devise, ouvrez ou conservez un second compte dans un autre pays, et notez où se trouve chaque somme. Si vous préparez un départ, le parcours [avant le départ](/accompagnement/avant-le-depart/) range cette étape dans le calendrier. Si vous êtes installé, [le point des douze premiers mois](/accompagnement/deja-installe/) le fait aussi. Aucun rendement n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+La réserve de précaution se construit avant tout placement. Chiffrez vos dépenses réelles, choisissez la devise, ouvrez ou conservez un second compte dans un autre pays, et notez où se trouve chaque somme. Si vous préparez un départ, le parcours [avant le départ](/accompagnement/avant-le-depart/) range cette étape dans le calendrier. Si vous êtes installé, [le point des douze premiers mois](/accompagnement/deja-installe/) le fait aussi. Aucun rendement n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

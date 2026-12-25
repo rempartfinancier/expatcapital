@@ -119,7 +119,7 @@ Souvent non. Les établissements de paiement et de monnaie électronique protèg
 
 ## Par où commencer ?
 
-Écrivez à votre banque avant votre départ pour connaître ce qu'elle maintient pour un non-résident, et conservez la réponse. Puis préparez votre authentification, un second compte dans le pays d'accueil ou en Europe, et la liste de vos prélèvements à réorienter. Pour situer vos comptes dans votre ensemble, voyez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Pour la réserve elle-même, lisez [l'épargne de précaution à l'étranger](/epargne-investissement/epargne-de-precaution-expatrie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+Écrivez à votre banque avant votre départ pour connaître ce qu'elle maintient pour un non-résident, et conservez la réponse. Puis préparez votre authentification, un second compte dans le pays d'accueil ou en Europe, et la liste de vos prélèvements à réorienter. Pour situer vos comptes dans votre ensemble, voyez le [plan d'ensemble de l'épargne à l'étranger](/epargne-investissement/plan-epargne-investissement-expatrie/). Pour la réserve elle-même, lisez [l'épargne de précaution à l'étranger](/epargne-investissement/epargne-de-precaution-expatrie/). Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

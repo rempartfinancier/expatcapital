@@ -146,7 +146,7 @@ Demandez la règle de révision des primes et la devise des plafonds. **Résulta
 Faites examiner votre cas au regard des deux pays. **Résultat : un pays de résidence fiscale établi et des déclarations à faire.**
 :::
 
-Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
+Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
 
 ## Sources officielles
 

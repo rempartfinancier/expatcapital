@@ -116,7 +116,7 @@ Tableau : Les trois modes de rémunération d'un conseil
 | Commissions seules | Le conseiller est rémunéré par l'assureur ou l'établissement si vous souscrivez | Aucune facture initiale | Un conseil qui peut être orienté vers le produit qui rémunère |
 | Mode mixte | Honoraires pour le bilan, commissions éventuelles pour la mise en œuvre | Un bilan distinct de la vente | Les deux annoncés par écrit avant toute signature |
 
-Quel que soit le mode, demandez par écrit le montant des honoraires ou leur mode de calcul, l'existence et le montant de toute commission, ce qui est inclus et ce qui ne l'est pas, et ce qui se passe si vous interrompez la mission. Chez Expat Capital, la grille est [à compléter] ; elle figure sur la page [accompagnement](/accompagnement/#tarifs) dès qu'elle est arrêtée.
+Quel que soit le mode, demandez par écrit le montant des honoraires ou leur mode de calcul, l'existence et le montant de toute commission, ce qui est inclus et ce qui ne l'est pas, et ce qui se passe si vous interrompez la mission. Chez Expat Capital, la structure des honoraires est décrite sur la page [accompagnement](/accompagnement/#tarifs).
 
 ## Quelles erreurs éviter, et que risque-t-on en s'y prenant trop tard ?
 

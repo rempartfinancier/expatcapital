@@ -187,4 +187,4 @@ Comptez vos années de résidence, rassemblez la valeur de tous vos titres, puis
 
 Lisez aussi [l'année du départ](/fiscalite-residence/annee-du-depart-declarations/) et [ce que vous payez encore en France](/fiscalite-residence/non-resident-fiscal-france/).
 
-La résidence fiscale se détermine selon les règles nationales et les conventions, et aucun résultat n'est garanti : le cas par cas est indispensable pour l'exit tax. Pour un examen avant votre départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+La résidence fiscale se détermine selon les règles nationales et les conventions, et aucun résultat n'est garanti : le cas par cas est indispensable pour l'exit tax. Pour un examen avant votre départ, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

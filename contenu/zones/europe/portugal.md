@@ -158,7 +158,7 @@ Faites examiner votre situation au regard des critères des deux pays et de la c
 Choisissez la loi applicable à votre succession et répartissez l'épargne par usage. **Résultat : un plan écrit, validé par un notaire et un conseil local.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable), qui conservent leurs propres responsabilités. Un [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) ou, si vous êtes déjà installé, un [bilan après l'installation](/accompagnement/deja-installe/) ordonne ces décisions.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable), qui conservent leurs propres responsabilités. Un [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) ou, si vous êtes déjà installé, un [bilan après l'installation](/accompagnement/deja-installe/) ordonne ces décisions.
 
 ## Sources officielles
 

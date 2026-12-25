@@ -285,6 +285,9 @@ figcaption{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--filet)
 .zone-tete{display:grid;gap:1.5rem;align-items:start;padding:1.5rem 0 0}
 @media (min-width:900px){.zone-tete{grid-template-columns:minmax(0,1fr) 340px;gap:3rem}}
 .suite{padding-top:1rem}
+.voisines h2{font-size:1.25rem;margin:2rem 0 .5rem}
+.voisines ul{margin:0;padding-left:1.2rem}
+.voisines li{margin:.4rem 0}
 .suite h2{margin-top:2.5rem}
 .retour{font:.95rem var(--sans)}
 

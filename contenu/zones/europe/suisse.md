@@ -164,7 +164,7 @@ Vérifiez l'impôt à la source, la taxation ordinaire ou, pour un frontalier, l
 Faites relire vos dispositions par un notaire de chaque pays et étudiez les 2e et 3e piliers. **Résultat : un plan écrit, sans double imposition imprévue.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (fiscaliste, notaire) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (fiscaliste, notaire) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

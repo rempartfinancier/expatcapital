@@ -85,18 +85,18 @@ Un build en échec n'écrit rien : ni `site/` (versionné et déployé tel quel)
 
 ## Contrôles bloquants (section 7 de la spec)
 
-Liens internes, ancres et fichiers `/assets/` ; un h1 par page et titres sans saut dans `<main>` ; `title` de 60 caractères au plus ; `description` de 140 à 160 caractères ; aucun tiret cadratin ni demi-cadratin de phrase ; aucun tutoiement ; liste noire de formules ; marque « Expat Capital » (pas « Capital Expat ») ; articles, guides pays et fiches : 1 200 mots au moins, un tableau ou une figure, une FAQ, une date `maj` ; SVG avec `role="img"`, `<title>`, `<desc>` ; tableaux avec légende ; images avec `alt` ; mention « [à compléter] » conservée dans `/mentions-legales/` et `/accompagnement/` ; avertissement réglementaire (`class="avertissement"`) en pied ; six zones liées depuis chaque page ; chaque article lie son hub et au moins trois autres contenus ; chaque hub lie les six zones (`/<zone>/#<theme>`) ; chaque page zone expose les cinq thèmes en sections ancrées ; pages requises (accueil, `/zones/`, cinq hubs, six zones). Avertissements non bloquants : ids en double, CSS au-dessus de 25 Ko, image au-dessus de 150 Ko, article absent des rubriques d'un hub.
+Liens internes, ancres et fichiers `/assets/` ; un h1 par page et titres sans saut dans `<main>` ; `title` de 60 caractères au plus ; `description` de 140 à 160 caractères ; aucun tiret cadratin ni demi-cadratin de phrase ; aucun tutoiement ; liste noire de formules ; marque « Expat Capital » (pas « Capital Expat ») ; articles, guides pays et fiches : 1 200 mots au moins, un tableau ou une figure, une FAQ, une date `maj` ; SVG avec `role="img"`, `<title>`, `<desc>` ; tableaux avec légende ; images avec `alt` ; aucune mention « [à compléter] » publiée ; avertissement réglementaire (`class="avertissement"`) en pied ; six zones liées depuis chaque page ; chaque article lie son hub et au moins trois autres contenus ; chaque hub lie les six zones (`/<zone>/#<theme>`) ; chaque page zone expose les cinq thèmes en sections ancrées ; pages requises (accueil, `/zones/`, cinq hubs, six zones). Avertissements non bloquants : ids en double, CSS au-dessus de 25 Ko, image au-dessus de 150 Ko, article absent des rubriques d'un hub.
 
 ## Règles éditoriales
 
 - Vouvoiement systématique, phrases sobres, sources officielles, règles et seuils « à vérifier à la date de publication ».
 - Aucune promesse de rendement ni de résultat fiscal ; exemples chiffrés fictifs et signalés.
-- Aucun témoignage, chiffre de satisfaction, diplôme ou partenaire inventé ; données du cabinet entre crochets « [à compléter] ».
+- Aucun témoignage, chiffre de satisfaction, diplôme ou partenaire inventé ; une donnée du cabinet inconnue n'est pas publiée (pas de mention « [à compléter] »).
 - Prise de rendez-vous uniquement via Cal.com (compte `rempartfinancier`, slug `capitalexpat`), chargé au clic.
 
 ## Avant mise en ligne
 
-1. Compléter tous les champs « [à compléter] » (mentions légales, adresse, éditeur, médiateur, hébergeur, DPO, équipe, tarifs).
+1. Vérifier les lignes retirées faute de donnée (garantie financière, DPO, durées de conservation, équipe, tarifs).
 2. Faire relire les mentions légales et la politique de confidentialité par un professionnel.
 3. Vérifier les seuils et règles cités à la date de publication.
 4. `python3 build.py` doit sortir avec le code 0 ; contrôler visuellement mobile et bureau.

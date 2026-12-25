@@ -37,10 +37,9 @@ Aucun document n'est à envoyer. Il est utile de savoir où vous résidez ou all
 ## Quels autres moyens de nous joindre ?
 
 - Téléphone : +33 1 84 16 37 91
-- E-mail : [à compléter]
-- Adresse : [à compléter]
+- Adresse : 25 bis rue de la Côte, 78220 Viroflay
 
-Si vous préférez écrire, décrivez en quelques lignes votre pays de résidence et votre question. Nous répondons par écrit. Ne joignez aucun document d'identité, relevé bancaire ou numéro de sécurité sociale avant d'avoir échangé avec nous : nous vous indiquerons le moyen sécurisé à utiliser.
+Si vous préférez nous écrire par courrier, décrivez en quelques lignes votre pays de résidence et votre question. Nous répondons par écrit. Ne joignez aucun document d'identité, relevé bancaire ou numéro de sécurité sociale avant d'avoir échangé avec nous : nous vous indiquerons le moyen sécurisé à utiliser.
 
 ## Que deviennent vos données ?
 

@@ -140,6 +140,6 @@ Les parts entrent dans sa succession. Les statuts peuvent prévoir un agrément 
 
 Commencez par la question qui précède la SCI : pourquoi détenir ce bien, avec qui, pour combien de temps. Si la réponse est « à plusieurs » ou « pour transmettre », comparez la SCI avec l'indivision et la détention en nom propre sur un tableau, devis à l'appui. Faites relire les statuts par un professionnel avant de signer.
 
-Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons structurer avec vous la comparaison et préparer les questions à poser au notaire et au comptable, dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour la décision d'ensemble sur le bien, lisez [garder, louer ou vendre un bien en France](/epargne-investissement/bien-immobilier-france-expatriation/).
+Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons structurer avec vous la comparaison et préparer les questions à poser au notaire et au comptable, dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour la décision d'ensemble sur le bien, lisez [garder, louer ou vendre un bien en France](/epargne-investissement/bien-immobilier-france-expatriation/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

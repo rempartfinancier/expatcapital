@@ -169,13 +169,13 @@ class Site:
              hero="oui")
         page("pages/zones.md", title="Les six zones", url="/zones/", type="page")
         page("pages/accompagnement.md", title="Accompagnement", url="/accompagnement/", type="page",
-             _corps="## Parcours\n\nTexte.\n\n## Tarifs\n\nGrille : [à compléter]\n")
+             _corps="## Parcours\n\nTexte.\n\n## Tarifs\n\nGrille : sur devis\n")
         page("pages/a-propos.md", title="À propos", url="/a-propos/", type="page")
         page("pages/contact.md", title="Contact", url="/contact/", type="page")
         page("pages/questions.md", title="Questions", url="/questions/", type="page")
         page("pages/confidentialite.md", title="Confidentialité", url="/confidentialite/", type="page")
         page("pages/mentions-legales.md", title="Mentions légales", url="/mentions-legales/", type="page",
-             _corps="## Éditeur\n\nRaison sociale : [à compléter]\n")
+             _corps="## Éditeur\n\nRaison sociale : ACME SAS\n")
         page("pages/avant.md", title="Avant le départ", url="/accompagnement/avant-le-depart/", type="parcours",
              zones="toutes", maj="2026-12-04")
         page("pages/apres.md", title="Déjà installé", url="/accompagnement/deja-installe/", type="parcours",
@@ -409,8 +409,8 @@ class TestBuild(unittest.TestCase):
         self.s.modifier(ARTICLE, "## Première question du lecteur", "### Trop tôt")
         self.echec("saut de titre")
 
-    def test_a_completer_disparu(self):
-        self.s.modifier("pages/mentions-legales.md", "[à compléter]", "ACME SAS")
+    def test_a_completer_publie(self):
+        self.s.modifier("pages/mentions-legales.md", "ACME SAS", "[à compléter]")
         self.echec("[à compléter]")
 
     # ------------------------------------------------------------ figures et SVG

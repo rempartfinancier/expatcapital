@@ -148,7 +148,7 @@ Faites examiner votre cas au regard des critères français, brésiliens et de l
 Décidez poche par poche, en précisant la devise de l'usage futur. **Résultat : un plan écrit.**
 :::
 
-Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
+Un appel de 30 minutes avec le cabinet permet de cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne avec les professionnels locaux (avocat, notaire, expert-comptable), qui gardent leurs propres responsabilités.
 
 ## Sources officielles
 

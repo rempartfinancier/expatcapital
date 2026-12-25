@@ -182,7 +182,7 @@ Faites examiner votre situation au regard des critères français, autrichiens e
 Faites relire votre situation par un notaire autrichien et un notaire français, et décidez d'un éventuel choix de loi. **Résultat : des dispositions cohérentes dans les deux pays.**
 :::
 
-Pour examiner votre situation avec le cabinet : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, voyez [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

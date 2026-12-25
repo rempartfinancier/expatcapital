@@ -150,6 +150,6 @@ Régularisez rapidement, avec un conseil fiscal : une démarche spontanée est e
 
 Commencez par l'inventaire et l'export des historiques : sans eux, aucune règle fiscale ne peut s'appliquer correctement. Fixez ensuite votre résidence fiscale pour l'année, et ne vendez pas avant d'avoir la réponse écrite sur l'imposition de la cession.
 
-Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation d'acheter ou de vendre. Nous pouvons structurer avec vous l'inventaire et les obligations à vérifier, dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour l'ensemble de votre épargne, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
+Cet article est général : il ne constitue pas un conseil personnalisé, ni une recommandation d'acheter ou de vendre. Nous pouvons structurer avec vous l'inventaire et les obligations à vérifier, dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour l'ensemble de votre épargne, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

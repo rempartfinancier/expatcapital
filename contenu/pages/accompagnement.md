@@ -94,19 +94,19 @@ Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 2
 
 ## Tarifs
 
-Aucun montant n'est publié sur cette page tant que la grille n'est pas arrêtée. Le prix est annoncé dans un devis écrit, après l'appel de 30 minutes et avant tout engagement. Vous pouvez le refuser.
+Aucun montant n'est publié sur cette page. Le prix est annoncé dans un devis écrit, après l'appel de 30 minutes et avant tout engagement. Vous pouvez le refuser.
 
-Tableau : Honoraires par étape (grille à compléter)
+Tableau : Les étapes de l'accompagnement
 
-| Étape | Ce qu'elle comprend | Honoraires |
-|---|---|---|
-| Appel de 30 minutes | Un échange en visio pour comprendre votre situation | [à compléter] |
-| Bilan | Une synthèse écrite, avec les options possibles | [à compléter] |
-| Plan d'action écrit | Les actions classées dans l'ordre, avec coûts et rémunération | [à compléter] |
-| Mise en œuvre | La préparation et le suivi de chaque action validée | [à compléter] |
-| Suivi annuel | Un point annuel sur votre situation et sur les règles | [à compléter] |
+| Étape | Ce qu'elle comprend |
+|---|---|
+| Appel de 30 minutes | Un échange en visio pour comprendre votre situation |
+| Bilan | Une synthèse écrite, avec les options possibles |
+| Plan d'action écrit | Les actions classées dans l'ordre, avec coûts et rémunération |
+| Mise en œuvre | La préparation et le suivi de chaque action validée |
+| Suivi annuel | Un point annuel sur votre situation et sur les règles |
 
-Le montant dépend de l'étendue de la mission (le nombre d'étapes retenues) et du travail que votre situation demande : plus elle fait intervenir de pays, de contrats et de biens, plus l'analyse prend de temps. Les critères précis de calcul, les conditions de règlement et d'interruption de la mission sont [à compléter].
+Le montant dépend de l'étendue de la mission (le nombre d'étapes retenues) et du travail que votre situation demande : plus elle fait intervenir de pays, de contrats et de biens, plus l'analyse prend de temps.
 
 ### Comment le cabinet est-il rémunéré ?
 
@@ -117,7 +117,7 @@ Tableau : Modes de rémunération
 | Honoraires | Vous, selon le devis | Le bilan, le plan, la mise en œuvre, le suivi | Dans le devis, avant tout engagement |
 | Commission éventuelle | L'assureur ou l'établissement | La souscription d'un contrat que vous avez choisi, par l'intermédiaire du cabinet | Par écrit, avant toute signature |
 
-Nature, taux et modalités exacts des commissions : [à compléter]. Une commission n'est pas gratuite pour autant : elle est en général incluse dans les frais du contrat et elle peut orienter un conseil. C'est pourquoi nous la déclarons et nous comparons plusieurs solutions par écrit. Vous pouvez demander une comparaison avec une solution sans commission, lorsqu'il en existe une pour votre besoin.
+Une commission n'est pas gratuite pour autant : elle est en général incluse dans les frais du contrat et elle peut orienter un conseil. C'est pourquoi nous la déclarons et nous comparons plusieurs solutions par écrit. Vous pouvez demander une comparaison avec une solution sans commission, lorsqu'il en existe une pour votre besoin.
 
 ### Que ne comprennent pas les honoraires ?
 
@@ -140,10 +140,6 @@ Ces frais pèsent sur le coût réel d'une solution. Ils vous sont indiqués par
 ## Questions sur l'accompagnement
 
 :::faq
-### L'appel de 30 minutes est-il payant ?
-Il est sans engagement : ni devis ni mission ne démarrent sans votre accord écrit. Son prix éventuel : [à compléter].
-### Puis-je ne commander que le bilan ?
-Vous décidez à l'issue du bilan de poursuivre ou non. La possibilité de ne commander que le bilan, et son prix, sont [à compléter].
 ### Qui règle les notaires et les avocats ?
 Vous, directement. Vous restez libre de les choisir.
 ### Que se passe-t-il si je ne donne pas suite après le devis ?

@@ -195,7 +195,7 @@ Faites examiner votre situation au regard des critères français, israéliens, 
 Relisez vos clauses bénéficiaires et faites établir un testament cohérent dans les deux pays. **Résultat : un dispositif écrit, validé par un professionnel de chaque pays.**
 :::
 
-Pour examiner votre situation avec le cabinet, un premier échange sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un premier échange sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

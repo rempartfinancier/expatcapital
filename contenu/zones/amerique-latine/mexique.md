@@ -152,7 +152,7 @@ Faites examiner votre situation au regard des critères français, mexicains et 
 Répartissez l'argent selon ce qu'il financera et dans quelle devise. **Résultat : un plan écrit, sans produit choisi avant la question de l'usage.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable) qui conservent leurs propres responsabilités.
 
 ## Sources officielles
 

@@ -165,6 +165,6 @@ Pour votre situation : listez ce qui est écrit (jugement, convention, accord), 
 
 Pour aller plus loin : [la protection d'une famille expatriée](/protection-prevoyance/famille-expatriee-protection/), [le divorce d'un couple qui vit à l'étranger](/transmission-succession/divorce-expatrie/) et [le calcul du capital décès](/protection-prevoyance/capital-deces-calcul/).
 
-Si vous voulez examiner la couverture santé, la prévoyance et les écrits à prévoir pour votre famille, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Le cabinet ne conduit pas de procédure de droit de la famille : il vous aide à préparer la partie protection et vous oriente vers un avocat. Honoraires : [à compléter].
+Si vous voulez examiner la couverture santé, la prévoyance et les écrits à prévoir pour votre famille, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Le cabinet ne conduit pas de procédure de droit de la famille : il vous aide à préparer la partie protection et vous oriente vers un avocat. Les honoraires sont annoncés par écrit avant tout engagement.
 
 > Cet article donne des repères généraux et ne constitue pas un conseil juridique personnalisé. Les textes, conventions et listes d'États parties sont à vérifier à la date de publication ; la décision relève du juge compétent.

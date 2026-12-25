@@ -155,7 +155,7 @@ Faites examiner votre situation au regard de la convention. **Résultat : un pay
 Choisissez la loi applicable et faites relire vos dispositions dans les deux pays. **Résultat : un dispositif cohérent pour vos héritiers.**
 :::
 
-Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : [à compléter] (modalités et tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable), qui conservent leurs propres responsabilités. Un [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) ou un [bilan après l'installation](/accompagnement/deja-installe/) ordonne ces décisions.
+Pour examiner votre situation avec le cabinet, un appel de 30 minutes sert à cadrer ces décisions : voir [les modalités et les honoraires](/accompagnement/#tarifs). Le cabinet coordonne ses recommandations avec les professionnels locaux (avocat, notaire, expert-comptable), qui conservent leurs propres responsabilités. Un [bilan patrimonial avant l'expatriation](/accompagnement/avant-le-depart/) ou un [bilan après l'installation](/accompagnement/deja-installe/) ordonne ces décisions.
 
 ## Sources officielles
 

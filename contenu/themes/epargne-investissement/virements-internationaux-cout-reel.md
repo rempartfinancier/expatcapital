@@ -140,7 +140,7 @@ Comparez le délai garanti et le montant reçu. Un virement plus rapide coûte p
 
 ## Par où commencer ?
 
-Le coût réel d'un virement se mesure en somme reçue, pas en frais affichés. Choisissez un taux de référence, demandez à deux ou trois établissements le montant que recevra le destinataire pour la même somme, puis testez sur un petit envoi. Pour les montants récurrents, un compte multidevise peut réduire le nombre de conversions. Pour situer ces flux dans votre organisation d'ensemble, lisez [le risque de change](/epargne-investissement/risque-de-change-expatrie/) et [la banque française quand on est non-résident](/epargne-investissement/banque-francaise-non-resident/). Aucun taux futur n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement : [à compléter].
+Le coût réel d'un virement se mesure en somme reçue, pas en frais affichés. Choisissez un taux de référence, demandez à deux ou trois établissements le montant que recevra le destinataire pour la même somme, puis testez sur un petit envoi. Pour les montants récurrents, un compte multidevise peut réduire le nombre de conversions. Pour situer ces flux dans votre organisation d'ensemble, lisez [le risque de change](/epargne-investissement/risque-de-change-expatrie/) et [la banque française quand on est non-résident](/epargne-investissement/banque-francaise-non-resident/). Aucun taux futur n'est promis. Si vous préférez en parler, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) ; honoraires annoncés par écrit avant tout engagement.
 
 Cet article est général : il ne constitue pas un conseil personnalisé, qui n'est délivré qu'après examen de votre situation.
 

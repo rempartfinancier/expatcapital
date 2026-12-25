@@ -146,6 +146,6 @@ Donnez à vos proches le numéro d'appel et la référence du contrat. **Résult
 
 Commencez par le relevé : il ne demande que vos contrats et un stylo. Puis lisez [rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/) pour comprendre la chaîne de décision.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire vos garanties actuelles. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire vos garanties actuelles. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds et exclusions varient selon les assureurs et les contrats ; seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

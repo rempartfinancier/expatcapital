@@ -165,6 +165,6 @@ Les droits acquis dans chaque pays restent acquis. Ce qui change, ce sont votre 
 
 Commencez par l'étape la moins coûteuse : demandez votre relevé de carrière sur info-retraite.fr et, pour chaque pays, le nom de l'organisme de retraite et votre numéro d'assuré. C'est gratuit et cela vous dit ce qu'il manque réellement. Ensuite, si un départ ou un changement de contrat est proche, posez les deux questions de la section « Maintenir » à votre employeur et à la CFE avant de signer.
 
-Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons reconstituer avec vous vos droits, pays par pays, et comparer les options dans le cadre de [notre accompagnement](/accompagnement/). Nos tarifs sont [à compléter]. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour replacer la retraite dans l'ensemble, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
+Cet article est général : il ne constitue pas un conseil personnalisé. Nous pouvons reconstituer avec vous vos droits, pays par pays, et comparer les options dans le cadre de [notre accompagnement](/accompagnement/). Les honoraires sont annoncés par écrit avant tout engagement. Vous pouvez aussi [réserver un appel de 30 minutes](/contact/#rendez-vous). Pour replacer la retraite dans l'ensemble, lisez [le plan d'épargne et d'investissement de l'expatrié](/epargne-investissement/plan-epargne-investissement-expatrie/).
 
 Ces éléments ne remplacent pas l'examen de votre situation personnelle.

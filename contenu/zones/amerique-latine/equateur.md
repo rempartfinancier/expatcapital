@@ -177,6 +177,6 @@ Réseau de soins, assurance, rapatriement, avis médical si altitude. **Résulta
 Résidence, convention, déclarations. **Résultat : un calendrier de déclarations dans les deux pays.**
 :::
 
-Si vous êtes déjà installé et que ces points n'ont pas été traités, le [point patrimonial des douze premiers mois](/accompagnement/deja-installe/) reprend l'ordre en partant de votre situation. Pour en parler directement, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : nous examinons ce qui est à faire et nous vous disons ce que nous pouvons et ne pouvons pas faire. Honoraires : [à compléter].
+Si vous êtes déjà installé et que ces points n'ont pas été traités, le [point patrimonial des douze premiers mois](/accompagnement/deja-installe/) reprend l'ordre en partant de votre situation. Pour en parler directement, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) : nous examinons ce qui est à faire et nous vous disons ce que nous pouvons et ne pouvons pas faire. Les honoraires sont annoncés par écrit avant tout engagement.
 
 > Ce guide donne des repères généraux et ne constitue pas un conseil juridique, fiscal ou médical personnalisé : une situation réelle se regarde au cas par cas. Les règles équatoriennes (visas, seuils de revenus, délais, santé, banque, taxes, résidence fiscale) sont à vérifier à la date de publication auprès du ministère des Relations extérieures et de la Mobilité humaine, de l'administration fiscale équatorienne, du consulat d'Équateur en France et de votre banque.

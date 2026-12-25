@@ -137,4 +137,4 @@ Identifiez le régime qui vous couvre et demandez l'attestation d'affiliation de
 
 Pour poursuivre : [revenus fonciers d'un non-résident](/fiscalite-residence/revenus-fonciers-non-resident/), [vendre un bien en France](/fiscalite-residence/vendre-bien-france-non-resident/) et [la résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/).
 
-Aucun résultat n'est garanti : l'affiliation et la résidence fiscale se déterminent selon les règles nationales et les conventions, au cas par cas. Pour faire vérifier votre affiliation et vos taux avant une signature, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Honoraires : [à compléter].
+Aucun résultat n'est garanti : l'affiliation et la résidence fiscale se déterminent selon les règles nationales et les conventions, au cas par cas. Pour faire vérifier votre affiliation et vos taux avant une signature, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Les honoraires sont annoncés par écrit avant tout engagement.

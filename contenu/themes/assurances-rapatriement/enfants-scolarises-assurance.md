@@ -133,6 +133,6 @@ Demandez à l'école ses exigences par écrit. Faites la liste des garanties don
 - [Famille expatriée : protéger ses proches](/protection-prevoyance/famille-expatriee-protection/) pour la protection d'ensemble de la famille.
 - [Épargne études des enfants](/epargne-investissement/epargne-etudes-enfants/) pour la suite, si vous financez les études.
 
-Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à dresser l'inventaire des garanties de la famille et à repérer ce qui manque. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger : nous vous aidons à dresser l'inventaire des garanties de la famille et à repérer ce qui manque. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit.
 
 > Cet article donne des repères généraux et ne constitue pas un avis médical ni un conseil personnalisé. Garanties, exigences des établissements, limites d'âge et délais de carence varient selon l'assureur, l'école et le pays : à vérifier à la date de publication. Aucune prise en charge n'est promise.
