@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 10
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 **Résumé.** En quittant la France pour vivre à l'étranger, vous perdez en général la couverture santé que votre activité ou votre résidence vous ouvrait. Trois voies existent : rester rattaché à votre régime d'origine dans des cas précis, relever du système du pays d'accueil, ou vous assurer à titre privé. Le risque n'est pas de ne pas avoir de solution. Il est de laisser un intervalle entre la fin des droits français et le début de la nouvelle couverture. Les durées et seuils cités sont des repères, à vérifier à la date de publication auprès de votre caisse.
@@ -145,6 +145,6 @@ Une couverture continue repose sur trois éléments : une date de fin de droits 
 3. Lisez le [fonctionnement d'une assurance santé internationale](/assurances-rapatriement/assurance-sante-internationale/), puis [apprenez à lire un tableau de garanties](/assurances-rapatriement/lire-tableau-de-garanties/) avant de demander des devis.
 4. Prévoyez aussi le transport médical : voyez [rapatriement sanitaire et assistance](/assurances-rapatriement/rapatriement-sanitaire-assistance/).
 
-Expat Capital accompagne les Français qui vivent ou partent vivre à l'étranger sur le patrimoine et la protection. Pour situer votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent ou partent vivre à l'étranger sur le patrimoine et la protection. Pour situer votre cas, vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Les garanties, plafonds et exclusions varient selon les contrats et les pays, et les règles d'affiliation évoluent. Retrouvez les autres sujets du thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

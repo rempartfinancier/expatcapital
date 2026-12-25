@@ -6,33 +6,32 @@ type: page
 theme:
 zones: toutes
 ordre: 11
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 ## Qui édite le site ?
 
 Le site Expat Capital est édité par :
 
-- Raison sociale : [à compléter]
-- Forme juridique et capital : [à compléter]
-- SIREN : [à compléter]
-- Siège social : [à compléter]
-- Directeur de la publication : [à compléter]
+- Raison sociale : EXP Capital
+- Forme juridique et capital : SASU au capital de 1 000 €
+- RCS : Versailles 987 986 247
+- Siège social : 25 bis rue de la Côte, 78220 Viroflay
+- Directeur de la publication : Alexandre Pollet
 - Téléphone : +33 1 84 16 37 91
 - E-mail : [à compléter]
 
-Le lien juridique entre la marque Expat Capital et l'éditeur est [à compléter].
+EXP Capital édite le site sous la marque Expat Capital.
 
 ## Quelles sont les activités réglementées ?
 
 Les activités de conseil en patrimoine et d'intermédiation en assurance sont encadrées. Les informations d'immatriculation sont les suivantes :
 
-- Numéro ORIAS : [à compléter]
-- Statuts exercés : [statut à confirmer]
+- Numéro ORIAS : 25005915 ([www.orias.fr](https://www.orias.fr/))
+- Statut exercé : mandataire d'intermédiaire d'assurance
 - Autorité de contrôle : [à compléter]
 - Assurance de responsabilité civile professionnelle et garantie financière : [à compléter]
 - Associations professionnelles : [à compléter]
-- Partenaires chargés de la mise en œuvre des contrats : [statut à confirmer]
 
 Vous pouvez vérifier ces informations sur les registres publics correspondants.
 
@@ -45,7 +44,7 @@ Conformément au Code de la consommation, tout client peut recourir gratuitement
 
 ## Qui héberge le site ?
 
-Le site est hébergé par : [à compléter]. Adresse de l'hébergeur : [à compléter].
+Le site est hébergé par : Vercel Inc. Adresse de l'hébergeur : 340 Pine Street, Suite 701, San Francisco, CA 94104, États-Unis.
 
 ## Comment les rendez-vous sont-ils pris ?
 

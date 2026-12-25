@@ -7,11 +7,11 @@ theme: fiscalite-residence
 zones: toutes
 ordre: 90
 parent: /fiscalite-residence/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 :::encadre retenir
-**En bref.** L'exit tax est un impôt français sur les plus-values latentes de certains titres, calculé au moment où vous transférez votre domicile fiscal hors de France. Elle suppose deux conditions cumulatives : avoir été domicilié en France au moins six des dix dernières années, et détenir des titres représentant au moins 50 % des bénéfices d'une société ou valant plus de 800 000 euros. Le paiement est suspendu de plein droit si vous partez dans l'Union européenne ou dans certains États, et l'impôt peut être dégrevé si vous conservez vos titres pendant un délai. Seuils et délais sont à vérifier à la date de publication.
+**En bref.** L'exit tax est un impôt français sur les plus-values latentes de certains titres, calculé au moment où vous transférez votre domicile fiscal hors de France. Pour les plus-values latentes, elle suppose deux conditions cumulatives : avoir été domicilié en France au moins six des dix dernières années, et détenir des titres représentant au moins 50 % des bénéfices d'une société ou valant plus de 800 000 euros. Les plus-values en report d'imposition (par exemple après un apport à une holding) sont imposables au départ même sans ces conditions. Le paiement est suspendu de plein droit si vous partez dans l'Union européenne ou dans certains États, et l'impôt peut être dégrevé si vous conservez vos titres pendant un délai. Seuils et délais sont à vérifier à la date de publication.
 :::
 
 Vous détenez des actions, les parts d'une société que vous avez fondée, ou un portefeuille de titres qui a pris de la valeur. Vous partez vivre à l'étranger. Vous n'avez rien vendu, donc rien gagné au sens ordinaire. Pourtant, la France peut calculer une plus-value fictive à la date de votre départ et vous demander de la déclarer, voire de la payer.
@@ -22,17 +22,17 @@ Cet article donne d'abord les deux conditions, puis le périmètre des titres, l
 
 ## Quelles sont les conditions pour être concerné ?
 
-Deux conditions se cumulent.
+Deux conditions se cumulent pour les plus-values latentes. Deux cas y échappent : les plus-values en report sont imposables au départ sans condition de durée ni de seuil, et les créances de complément de prix le sont dès six ans de résidence sur dix, sans seuil.
 
 :::figure exit-tax-expatriation-1.svg
-Légende : L'exit tax suppose d'avoir été résident en France au moins six ans sur les dix derniers et de dépasser l'un des deux seuils de détention de titres.
+Légende : Pour les plus-values latentes, l'exit tax suppose d'avoir été résident en France au moins six ans sur les dix derniers et de dépasser l'un des deux seuils de détention de titres.
 Source : Code général des impôts, article 167 bis ; seuils à vérifier à la date de publication.
 :::
 
 1. **Une durée de résidence.** Vous avez été fiscalement domicilié en France au moins six des dix années précédant le transfert de votre domicile fiscal hors de France. Le décompte se fait année par année, selon les règles de l'article 4 B. Voir [résidence fiscale](/fiscalite-residence/residence-fiscale-cesser-residence-francaise/).
 2. **Un seuil de détention.** Les titres de votre foyer fiscal représentent au moins 50 % des bénéfices sociaux d'une société, ou leur valeur globale dépasse 800 000 euros à la date du départ.
 
-Si l'une des deux conditions manque, vous n'êtes pas redevable de l'exit tax. Un expatrié installé depuis deux ans en France avant son départ, ou un détenteur de 400 000 euros de titres non liés à la même société, n'entre pas dans le champ.
+Si l'une des deux conditions manque, vos plus-values latentes ne sont pas imposées au départ. Un expatrié installé depuis deux ans en France avant son départ, ou un détenteur de 400 000 euros de titres non liés à la même société, n'entre pas dans le champ.
 
 Les seuils de 50 % et de 800 000 euros s'apprécient en tenant compte des titres détenus par l'ensemble du foyer fiscal. Une société familiale détenue à parts égales par deux époux peut franchir le premier seuil alors qu'aucun d'eux n'y parvient seul.
 
@@ -44,7 +44,7 @@ L'exit tax porte sur les plus-values latentes sur :
 - les **valeurs mobilières** et parts d'organismes de placement collectif ;
 - certains **droits et créances** (par exemple, des compléments de prix) selon le texte.
 
-S'y ajoutent les plus-values dont l'imposition a été reportée, par exemple après un apport de titres à une société (article 150-0 B ter). Elles sont imposées au départ même si vous ne franchissez aucun des deux seuils, sous la seule condition des six ans sur dix. À vérifier au BOFiP. Point à faire valider avant publication par un notaire ou un fiscaliste.
+S'y ajoutent les plus-values dont l'imposition avait été reportée, par exemple après un apport de titres à une société (article 150-0 B ter). Elles deviennent imposables lors du départ, sans que le texte pose de condition de durée de résidence ni de seuil (article 167 bis, II).
 
 Le périmètre précis (titres détenus par une société interposée, parts de sociétés de personnes, titres logés dans un PEA ou dans un contrat d'assurance-vie, stock-options et actions gratuites non encore acquises) est à vérifier au BOFiP. Certains supports n'entrent pas dans le champ, d'autres suivent leur régime propre : ne présumez ni l'un ni l'autre. Voir [actions gratuites et stock-options](/epargne-investissement/actions-gratuites-stock-options/).
 
@@ -58,30 +58,37 @@ Aucune vente n'a lieu. L'impôt se calcule donc sur un gain théorique, et il pe
 
 ## Comment fonctionnent le sursis et le dégrèvement ?
 
-**Le sursis de paiement.** Il permet de ne pas payer l'impôt au départ et de le déclarer seulement.
+**Le sursis de paiement.** Il permet de ne pas payer l'impôt au départ. La déclaration reste due.
 
-- **De plein droit** si vous transférez votre domicile dans un État de l'Union européenne, ou dans un État de l'Espace économique européen ou lié à la France par des conventions d'assistance administrative et de recouvrement comparables, hors États non coopératifs.
-- **Sur demande**, dans les autres cas : avec la désignation d'un représentant fiscal en France et des garanties (dépôt, hypothèque, nantissement) selon le cas. Le coût et la complexité de ces garanties pèsent dans le choix du pays de destination.
+- **De plein droit** si vous transférez votre domicile dans un État de l'Union européenne, ou dans un autre État ou territoire qui a conclu avec la France à la fois une convention d'assistance administrative contre la fraude et une convention d'assistance au recouvrement, hors États non coopératifs (article 167 bis, IV). Si vous partez ensuite de cet État vers un État hors de ce champ, le sursis devient un sursis sur demande, avec représentant et garanties à mettre en place (article 167 bis, V).
+- **Sur demande**, dans les autres cas : avant le départ, vous déclarez les plus-values, désignez un représentant établi en France et constituez des garanties, en principe égales à 12,8 % du montant des plus-values (article 167 bis, V). Le coût de ces garanties pèse dans le choix du pays de destination.
 
-**Le dégrèvement.** Si vous conservez vos titres, l'impôt est dégrevé d'office à l'expiration d'un délai de deux ans, porté à cinq ans lorsque la valeur globale des titres dépasse 2,57 millions d'euros à la date du départ. Un retour en France avant ce terme produit le même effet, sous conditions. En revanche, une cession, un rachat ou un remboursement des titres avant le terme met fin au sursis, et l'impôt calculé au départ devient exigible ; il est réduit si la plus-value réalisée est inférieure à la plus-value latente.
+**Le dégrèvement.** L'impôt afférent aux plus-values latentes est dégrevé, ou restitué s'il a été payé, si vous détenez encore vos titres à l'expiration d'un délai de deux ans, porté à cinq ans lorsque leur valeur globale dépasse 2,57 millions d'euros à la date du départ, ou si vous revenez vous installer en France avant ce terme. Le décès produit le même effet. La donation aussi : sans condition particulière si vous résidez alors dans un État ouvrant le sursis de plein droit ; ailleurs, à condition de démontrer qu'elle n'a pas pour motif principal d'éluder l'impôt (article 167 bis, VII).
 
-Tableau : Sursis et dégrèvement de l'exit tax selon la destination et la situation des titres (article 167 bis du CGI, à vérifier à la date de publication)
+À l'inverse, une cession, un rachat, un remboursement ou une annulation des titres avant le terme met fin au sursis et rend exigible l'impôt calculé au départ. Cet impôt est réduit si la plus-value réalisée est inférieure à la plus-value latente, et dégrevé si les titres ont alors une valeur inférieure à leur valeur d'acquisition (article 167 bis, VIII). Ces événements se déclarent l'année suivante.
+
+La loi de finances pour 2027, votée en décembre 2026 mais non promulguée à la date de cette mise à jour, modifie ce régime pour les titres reçus d'apports (article 150-0 B ter) réalisés à compter du 1er janvier 2027. Vérifiez le texte publié si vous êtes dans ce cas.
+
+Tableau : Sursis et dégrèvement de l'exit tax selon la destination et la situation des titres (article 167 bis du CGI)
 
 | Situation | Sursis de paiement | Sort de l'impôt |
 |---|---|---|
-| Départ vers l'UE, l'EEE ou un État lié par des conventions d'assistance administrative et de recouvrement | De plein droit, sur simple déclaration | Dégrevé si les titres sont conservés deux ans (cinq ans au-delà de 2,57 millions d'euros) |
+| Départ vers l'UE ou un État lié par les deux conventions d'assistance | De plein droit, à condition de déclarer | Dégrevé si les titres sont conservés deux ans (cinq ans au-delà de 2,57 millions d'euros) |
 | Départ vers un autre État | Sur demande, avec représentant fiscal et garanties | Même dégrèvement si le sursis est accordé et les titres conservés |
-| Cession, rachat ou remboursement des titres avant le terme | Fin du sursis | Impôt calculé au départ exigible, réduit si la plus-value réalisée est plus faible |
-| Retour en France avant le terme | Fin du sursis | Dégrèvement sous conditions |
+| Cession, rachat ou remboursement des titres avant le terme | Fin du sursis | Impôt calculé au départ exigible, réduit ou dégrevé si le gain réel est plus faible |
+| Donation des titres avant le terme | Fin du délai pour les titres donnés | Dégrevé ; hors des États à sursis de plein droit, seulement si la donation n'a pas pour motif principal d'éluder l'impôt |
+| Retour en France avant le terme, titres toujours détenus | Fin du sursis | Dégrevé ou restitué |
 
-Délais, seuils et cas de déchéance (donation des titres, perte de la garantie, oubli de déclaration) sont à vérifier à la date de publication.
+Le délai de deux ou cinq ans ne concerne que les plus-values latentes. Pour les plus-values en report, l'impôt reste en sursis jusqu'à un événement prévu par le texte, et un retour en France vous replace dans la situation antérieure au départ.
+
+Ces règles résument le texte : faites vérifier votre situation avant toute opération sur les titres.
 
 ## Quelles obligations déclaratives accompagnent l'exit tax ?
 
-La plus-value latente se déclare avec un formulaire spécifique (le formulaire 2074-ETD, à vérifier à la date de publication), à joindre à la déclaration de revenus de l'année du transfert de domicile. Pendant la durée du sursis, vous devez ensuite déclarer chaque année la situation de vos titres (détention maintenue, cession) selon des modalités fixées par l'administration, y compris depuis l'étranger.
+La plus-value latente se déclare sur la déclaration de revenus, avec le formulaire 2074-ETD, l'année qui suit le transfert de domicile ; en cas de sursis sur demande, une déclaration est en plus exigée avant le départ. La déclaration annuelle pendant le sursis vise, selon le texte, les plus-values en report et les créances de complément de prix (article 167 bis, IX) : faites confirmer votre cas avec la notice du formulaire de suivi. Vous devez aussi communiquer à l'administration votre nouvelle adresse dans les deux mois de chaque transfert de domicile.
 
 :::encadre attention
-L'oubli de déclaration ou du suivi annuel rend l'impôt en sursis immédiatement exigible dans les cas prévus par le texte. Constituez dès le départ un dossier de suivi : valeur au départ, justification de l'évaluation, relevés annuels de détention.
+Le défaut de déclaration ou de formulaire, ou l'omission d'un renseignement, entraîne l'exigibilité immédiate de l'impôt en sursis (article 167 bis, IX). Constituez dès le départ un dossier : valeur au départ, justification de l'évaluation, relevés de détention.
 :::
 
 Le suivi pendant le sursis s'ajoute aux obligations de l'année du départ : voir [l'année du départ : déclarer dans deux pays](/fiscalite-residence/annee-du-depart-declarations/).
@@ -119,7 +126,7 @@ Taux, délais et seuils sont supposés et à vérifier à la date de publication
 
 ### Compter vos années de résidence
 
-Établissez, année par année, si vous étiez fiscalement domicilié en France sur les dix dernières années. Si le compte est inférieur à six, l'exit tax ne vous concerne pas.
+Établissez, année par année, si vous étiez fiscalement domicilié en France sur les dix dernières années. Si le compte est inférieur à six, vos plus-values latentes ne sont pas concernées ; vérifiez toutefois vos plus-values en report.
 
 ### Valoriser vos titres
 
@@ -131,7 +138,7 @@ Le pays de destination fixe le type de sursis. La date de départ fixe la valeur
 
 ### Préparer la déclaration et le suivi
 
-Constituez le dossier de valorisation, déposez le formulaire dans le délai, et prévoyez le suivi annuel pendant le sursis.
+Constituez le dossier de valorisation, déposez le formulaire dans le délai, et notez les déclarations à faire pendant le sursis.
 
 :::
 
@@ -140,7 +147,7 @@ Constituez le dossier de valorisation, déposez le formulaire dans le délai, et
 - **Oublier une société interposée** dans le calcul des seuils.
 - **Sous-évaluer des titres non cotés**, sans dossier d'évaluation.
 - **Croire que le sursis dispense de déclarer.** Il suspend le paiement, pas l'obligation déclarative.
-- **Vendre ou donner les titres avant le terme du délai de dégrèvement** sans en mesurer l'effet.
+- **Vendre les titres avant le terme du délai de dégrèvement** sans en mesurer l'effet, ou les donner depuis un État hors sursis de plein droit sans pouvoir justifier la donation.
 - **Partir vers un État hors du champ du sursis automatique** sans prévoir les garanties.
 - **Ignorer l'imposition du pays d'accueil** sur la cession ultérieure des titres.
 
@@ -150,11 +157,11 @@ Constituez le dossier de valorisation, déposez le formulaire dans le délai, et
 
 ### L'exit tax s'applique-t-elle à un salarié qui part trois ans ?
 
-Seulement si les deux conditions sont réunies : six ans de résidence sur dix, et un seuil de détention de titres franchi. Un détachement de trois ans n'y suffit pas ; c'est la détention et la durée de résidence qui comptent.
+Pour les plus-values latentes, seulement si les deux conditions sont réunies : six ans de résidence sur dix, et un seuil de détention de titres franchi. Un détachement de trois ans n'y suffit pas ; c'est la détention et la durée de résidence qui comptent.
 
 ### Dois-je payer l'exit tax si je pars dans l'Union européenne ?
 
-Le paiement est suspendu de plein droit dans l'Union européenne, sous conditions. La déclaration reste obligatoire, ainsi que le suivi. L'impôt peut être dégrevé si vous conservez vos titres pendant le délai.
+Le paiement est suspendu de plein droit dans l'Union européenne, sous conditions. La déclaration reste obligatoire, y compris celle des événements qui mettent fin au sursis. L'impôt peut être dégrevé si vous conservez vos titres pendant le délai.
 
 ### Mon assurance-vie ou mon PEA sont-ils concernés ?
 

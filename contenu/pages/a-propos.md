@@ -6,7 +6,7 @@ type: page
 theme:
 zones: toutes
 ordre: 8
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 ## Que fait Expat Capital ?
@@ -17,12 +17,12 @@ Le site couvre six zones, présentées de la même façon : l'[Europe](/europe/)
 
 ## Qui est derrière ce site ?
 
-Le lien entre la marque Expat Capital et son éditeur, la raison sociale de l'éditeur et les statuts réglementés sont [statut à confirmer] avant la mise en ligne définitive.
+Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance.
 
-- Dénomination et forme juridique : [à compléter]
+- Dénomination et forme juridique : EXP Capital, société par actions simplifiée unipersonnelle (SASU)
 - Dirigeant et équipe : [à compléter]
-- Statuts réglementés : [statut à confirmer]
-- Numéros d'immatriculation : [à compléter]
+- Statut réglementé : mandataire d'intermédiaire d'assurance
+- Numéros d'immatriculation : RCS Versailles 987 986 247 ; ORIAS n° 25005915 ([www.orias.fr](https://www.orias.fr/))
 - Parcours et photographie : [à compléter]
 
 Vous pouvez demander ces éléments par écrit et les vérifier sur les registres publics avant tout engagement. Les [mentions légales](/mentions-legales/) les rassemblent. Le site ne contient aucune photographie d'illustration : un portrait ne sera publié que s'il est celui d'une personne du cabinet.
@@ -38,7 +38,7 @@ Les sources des articles sont indiquées, et les chiffres qui n'ont pas été lu
 
 ## Que ne fait pas le cabinet ?
 
-Nous ne remplaçons pas un avocat, un notaire, un expert-comptable ou un conseil fiscal local lorsque votre situation l'exige. Quand un sujet relève d'un de ces professionnels, nous vous le disons et nous coordonnons notre travail avec le sien. La mise en œuvre des contrats est confiée à des partenaires habilités : leur statut est [statut à confirmer].
+Nous ne remplaçons pas un avocat, un notaire, un expert-comptable ou un conseil fiscal local lorsque votre situation l'exige. Quand un sujet relève d'un de ces professionnels, nous vous le disons et nous coordonnons notre travail avec le sien.
 
 ## Comment faire connaissance ?
 

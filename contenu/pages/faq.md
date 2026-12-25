@@ -6,7 +6,7 @@ type: page
 theme:
 zones: toutes
 ordre: 7
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 :::encadre retenir
@@ -47,7 +47,7 @@ Nous commençons par établir votre résidence fiscale et ce qui s'applique dans
 ### Combien cela coûte-t-il ?
 Le prix est annoncé par écrit dans un devis, avant tout engagement. La grille par étape est [à compléter] ; la structure est décrite à la rubrique [tarifs](/accompagnement/#tarifs).
 ### Comment êtes-vous rémunérés ?
-Par des honoraires et, lorsqu'un contrat est souscrit à votre demande par l'intermédiaire d'un partenaire habilité ([statut à confirmer]), par une commission éventuelle versée par l'assureur ou l'établissement. Dans les deux cas, elle vous est déclarée par écrit avant toute signature. Nature et taux : [à compléter].
+Par des honoraires et, lorsqu'un contrat est souscrit à votre demande par l'intermédiaire du cabinet, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), par une commission éventuelle versée par l'assureur ou l'établissement. Dans les deux cas, elle vous est déclarée par écrit avant toute signature. Nature et taux : [à compléter].
 ### Garantissez-vous un rendement ou une économie d'impôt ?
 Non. Aucun rendement n'est garanti, et un placement peut perdre de la valeur. Les décisions fiscales et juridiques relèvent des administrations et des tribunaux. Nous vous disons ce qui est établi, ce qui est probable et ce qui reste incertain.
 :::

@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 160
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Un contrat n'exclut presque jamais « le sport » en bloc : il liste des activités couvertes, couvertes sous conditions, ou exclues, et ses conditions portent moins sur le nom du sport que sur la manière de le pratiquer (encadrement, équipement, altitude, profondeur, compétition). Une garantie accident répond à une autre question que l'assurance santé : que se passe-t-il si l'accident laisse une séquelle durable ? Listez vos activités réelles, déclarez-les, lisez la liste des exclusions et gardez la preuve de l'encadrement. Garanties et exclusions varient selon l'assureur : seul le contrat fait foi.
 
@@ -138,6 +138,6 @@ Faites l'inventaire de vos activités pendant une semaine type et une année typ
 - [Assurance santé internationale : comment elle fonctionne](/assurances-rapatriement/assurance-sante-internationale/) pour les soins.
 - [Garantie invalidité](/protection-prevoyance/garantie-invalidite/) pour la protection de votre revenu.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à relire vos contrats au regard de vos activités réelles et à repérer ce qui n'est pas couvert. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à relire vos contrats au regard de vos activités réelles et à repérer ce qui n'est pas couvert. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Garanties, exclusions, plafonds et délais de déclaration varient selon l'assureur et le contrat : seuls les conditions générales et l'examen de votre situation permettent de conclure. Aucune prise en charge ni indemnisation n'est promise.

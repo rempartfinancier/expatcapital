@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 100
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** L'assurance emprunteur rembourse tout ou partie du prêt en cas de décès, d'invalidité ou d'arrêt de travail. Quand vous vivez à l'étranger, deux risques s'ajoutent : le contrat peut exclure votre pays de résidence ou perdre ses effets si vous ne déclarez pas votre départ, et certains assureurs refusent les non-résidents. La banque impose un niveau de garanties, pas un assureur : vous pouvez en principe déléguer l'assurance, puis la changer. Comparez les garanties et les exclusions avant le prix. Les règles de délégation et de résiliation citées sont à vérifier à la date de publication.
@@ -129,4 +129,4 @@ Relisez votre contrat actuel et notez le territoire, la clause de résidence et 
 
 Si le coût vous paraît élevé, ou si le contrat de la banque ne vous suit pas, demandez des devis de délégation et comparez le coût total sur la durée, à garanties équivalentes. Ne résiliez rien avant l'accord écrit de la banque.
 
-Expat Capital peut vous aider à lire votre contrat et à comparer des offres . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à lire votre contrat et à comparer des offres . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

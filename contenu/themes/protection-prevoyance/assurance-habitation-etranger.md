@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 90
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Un logement habité, un mobilier en transit et un bien laissé vide ne s'assurent pas de la même façon. Le locataire assure son contenu et sa responsabilité, le propriétaire son bâtiment, le déménagement demande une assurance de transport, et un logement inoccupé doit être déclaré à son assureur, car beaucoup de contrats limitent le vol et le dégât des eaux au-delà d'une durée fixée par le contrat. Les risques naturels varient selon les pays et leur prise en charge est une option ou une exclusion. Lisez les plafonds, les exclusions et les obligations de surveillance avant de partir.
@@ -156,4 +156,4 @@ Déclarez-le à l'assureur dans le délai prévu au contrat, avec photos et cons
 
 Ensuite, obtenez des devis du pays d'accueil avec une date d'effet alignée sur la remise des clés, et organisez la surveillance du bien laissé en France.
 
-Expat Capital peut vous aider à recenser vos logements et à lire les contrats . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à recenser vos logements et à lire les contrats . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

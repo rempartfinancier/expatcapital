@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 30
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Deux contrats d'invalidité au même prix peuvent verser des sommes très différentes, ou ne rien verser, selon la manière dont ils mesurent l'invalidité : barème fonctionnel (atteinte du corps), barème professionnel (impossibilité d'exercer votre métier) ou barème croisé qui combine les deux. Lisez la définition, les seuils, les exclusions et la zone géographique avant de regarder le prix. À l'étranger, ajoutez deux questions : le contrat vous suit-il dans votre pays, et comment l'expertise médicale se déroule-t-elle à distance ?
@@ -132,4 +132,4 @@ Sortez vos conditions générales et cherchez trois choses : la définition de l
 
 Si vous comparez plusieurs devis, comparez-les sur le même barème et le même revenu de référence. Un prix plus bas qui cache un barème plus étroit n'est pas une économie.
 
-Expat Capital peut vous aider à lire ces définitions et à les comparer . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). D'autres sujets de protection sont réunis dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à lire ces définitions et à les comparer . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). D'autres sujets de protection sont réunis dans le [hub protection et prévoyance](/protection-prevoyance/).

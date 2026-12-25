@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 120
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** Marié, pacsé ou concubin : le droit français ne protège pas ces trois situations de la même façon, et cette différence pèse surtout au décès. Un partenaire pacsé est exonéré de droits de succession mais n'hérite pas sans testament ; un concubin n'hérite pas non plus et peut être taxé lourdement s'il reçoit. À l'étranger, la reconnaissance du PACS n'est pas automatique, et le pays de résidence peut traiter le couple comme deux étrangers sans lien. Les outils sont connus : testament, clause bénéficiaire, mandat, convention. Les montants et règles cités sont à vérifier à la date de publication.
@@ -128,4 +128,4 @@ Commencez par vérifier, par écrit, comment le pays où vous vivez traite votre
 
 Le plus souvent, un testament à jour et une clause bénéficiaire précise comblent la plus grande partie de l'écart, à condition d'être valables dans le pays concerné.
 
-Expat Capital peut vous aider à organiser ces désignations et à coordonner les spécialistes locaux . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à organiser ces désignations et à coordonner les spécialistes locaux . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

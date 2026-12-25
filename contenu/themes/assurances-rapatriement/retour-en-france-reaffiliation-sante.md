@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 150
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Au retour en France, le risque principal est un trou de couverture de quelques semaines entre la fin de votre contrat étranger et la réouverture de vos droits français. La couverture maladie française se rétablit selon votre situation (activité, résidence stable et régulière, ancienne affiliation), avec des délais et des exceptions à vérifier auprès de votre caisse à la date de publication. La règle de prudence : ne résiliez le contrat étranger qu'après avoir obtenu, par écrit, la date de début de vos droits en France, puis couvrez par une assurance temporaire toute période intermédiaire.
 
@@ -134,6 +134,6 @@ Dressez la liste de vos contrats, avec leur assureur, leur date d'échéance et 
 - [Lire un tableau de garanties](/assurances-rapatriement/lire-tableau-de-garanties/) pour lire les carences d'un nouveau contrat.
 - [Retour en France : repères fiscaux et patrimoniaux](/fiscalite-residence/retour-en-france-fiscal-patrimonial/) pour l'autre volet du retour.
 
-Expat Capital accompagne les Français qui vivent à l'étranger, y compris au moment du retour. Nous vous aidons à dresser l'inventaire de vos contrats et à repérer les trous de garantie. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger, y compris au moment du retour. Nous vous aidons à dresser l'inventaire de vos contrats et à repérer les trous de garantie. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Les règles de rattachement à l'Assurance Maladie, les délais de reprise et les conditions des complémentaires évoluent et dépendent de votre situation : à vérifier auprès des organismes compétents à la date de publication. Aucune prise en charge n'est promise.

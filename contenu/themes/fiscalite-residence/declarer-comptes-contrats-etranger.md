@@ -7,12 +7,12 @@ theme: fiscalite-residence
 zones: toutes
 ordre: 50
 parent: /fiscalite-residence/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 
 :::encadre retenir
-**En bref.** Un résident fiscal français déclare chaque année les comptes, contrats d'assurance-vie et comptes d'actifs numériques ouverts, utilisés ou clos à l'étranger, avec le formulaire 3916 (et 3916-bis pour les actifs numériques). Une fois non-résident, cette obligation française cesse, mais le pays d'accueil a ses propres déclarations, souvent plus tôt qu'on ne le croit. Les administrations échangent automatiquement les données de comptes. L'oubli se sanctionne d'amendes lourdes : montants à vérifier à la date de publication.
+**En bref.** Un résident fiscal français déclare chaque année les comptes, contrats d'assurance-vie et comptes d'actifs numériques ouverts, détenus, utilisés ou clos à l'étranger, avec le formulaire 3916 (et 3916-bis pour les actifs numériques). Une fois non-résident, cette obligation française cesse, mais le pays d'accueil a ses propres déclarations, souvent plus tôt qu'on ne le croit. Les administrations échangent automatiquement les données de comptes. L'oubli coûte en principe 1 500 euros par compte ou par contrat non déclaré (750 euros par portefeuille de crypto-actifs), davantage dans certains cas.
 :::
 
 Vous avez ouvert un compte dans votre pays d'accueil avant votre date de départ, ou gardé un contrat d'assurance-vie souscrit auprès d'un assureur étranger. Vous ne savez pas si la France doit le savoir, ni si le pays d'accueil attend de vous une déclaration dès la première année.
@@ -23,7 +23,7 @@ Cet article distingue deux obligations qui se succèdent : celle du résident fr
 
 ## Qui doit déclarer un compte à l'étranger auprès de la France ?
 
-L'obligation pèse sur les personnes fiscalement domiciliées en France. Elle concerne les comptes ouverts, utilisés ou clos à l'étranger au cours de l'année, que vous en soyez titulaire, ayant droit économique ou titulaire d'une procuration (selon les cas), sous les conditions du texte. Elle figure à l'[article 1649 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006314158) et se prolonge dans la doctrine.
+L'obligation pèse sur les personnes fiscalement domiciliées en France. Elle concerne les comptes ouverts, détenus, utilisés ou clos à l'étranger au cours de l'année, que vous en soyez titulaire, ayant droit économique ou titulaire d'une procuration (selon les cas), sous les conditions du texte. Elle figure à l'[article 1649 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006314158) et se prolonge dans la doctrine.
 
 Deux conséquences pour un expatrié :
 
@@ -38,7 +38,7 @@ Tableau : Ce qu'un résident français déclare au titre de ses avoirs à l'étr
 
 | Élément | Déclaration | Points à retenir |
 |---|---|---|
-| Compte bancaire à l'étranger | Formulaire 3916, joint à la déclaration de revenus | Comptes ouverts, utilisés ou clos dans l'année, y compris comptes de paiement et comptes titres |
+| Compte bancaire à l'étranger | Formulaire 3916, joint à la déclaration de revenus | Comptes ouverts, détenus, utilisés ou clos dans l'année, y compris comptes de paiement et comptes titres |
 | Contrat d'assurance-vie ou de capitalisation souscrit hors de France | Formulaire 3916 (ou rubrique dédiée, à vérifier) | Concerne par exemple un contrat souscrit auprès d'un assureur établi à l'étranger |
 | Compte d'actifs numériques ouvert auprès d'une plateforme étrangère | Formulaire 3916-bis | Plateformes d'échange et de conservation établies hors de France ; les cessions s'ajoutent à la déclaration de revenus |
 | Trust, fiducie étrangère | Déclaration spécifique | Régime propre, à faire examiner avant toute opération |
@@ -49,7 +49,20 @@ Les adresses des comptes, les identifiants, les dates d'ouverture ou de clôture
 
 ## Quelles sanctions s'appliquent en cas d'oubli ?
 
-Le défaut de déclaration d'un compte à l'étranger est sanctionné par une amende par compte et par année de non-déclaration (article 1736 IV du CGI). Elle est de 1 500 € par compte et par année, de 10 000 € pour un compte situé dans un État ou territoire non coopératif, et de 5 % du solde, avec ces montants pour minimum, si le total des soldes atteint 50 000 € (article 1736 IV du CGI, à vérifier à la date de publication). L'administration peut aussi présumer que les sommes détenues constituent des revenus non déclarés, avec majorations. Les montants exacts, les seuils et leur évolution sont à vérifier à la date de publication sur le BOFiP et sur Légifrance.
+Le défaut de déclaration est sanctionné par une amende forfaitaire, encourue pour chaque déclaration omise.
+
+Tableau : Amendes pour défaut de déclaration à l'étranger (code général des impôts)
+
+| Ce qui n'a pas été déclaré | Amende | Amende majorée |
+|---|---|---|
+| Compte (article 1736, IV) | 1 500 € par compte | 10 000 € par compte si l'État n'a pas conclu avec la France de convention d'assistance administrative donnant accès aux renseignements bancaires |
+| Contrat d'assurance-vie ou de capitalisation (article 1766) | 1 500 € par contrat | 10 000 € par contrat dans le même cas |
+| Portefeuille de crypto-actifs (article 1736, X) | 750 € par portefeuille, ou 125 € par omission ou inexactitude, dans la limite de 10 000 € par déclaration | 1 500 € et 250 € si la valeur a dépassé 50 000 € à un moment de l'année |
+| Trust : obligations de l'administrateur (article 1736, IV bis) | 20 000 € | |
+
+Il n'existe plus d'amende proportionnelle de 5 % du solde : le Conseil constitutionnel l'a censurée en 2016 pour les comptes ([décision n° 2016-554 QPC](https://www.conseil-constitutionnel.fr/decision/2016/2016554QPC.htm)).
+
+Lorsque des sommes non déclarées donnent lieu à un redressement, les droits rappelés supportent une majoration de 80 %, qui ne peut être inférieure à l'amende forfaitaire et qui la remplace pour les comptes, contrats et trusts ; pour les crypto-actifs, le texte ne prévoit pas ce remplacement (article 1729-0 A). Les sommes transférées depuis ou vers l'étranger par un compte non déclaré sont présumées être des revenus imposables, sauf preuve contraire (article 1649 A) ; la même présomption vise les versements passant par un contrat non déclaré (article 1649 AA). Le délai de contrôle de l'administration peut aussi être allongé.
 
 Une régularisation spontanée est possible : un dépôt rectificatif ou une démarche auprès du service des impôts compétent, selon les cas. Elle se prépare avec un professionnel, car les conséquences varient selon l'ancienneté de l'omission et l'origine des fonds. Ne déposez pas à la hâte sans avoir fait le point sur l'historique du compte.
 
@@ -133,7 +146,7 @@ Les comptes d'actifs numériques ouverts auprès d'une plateforme établie à l'
 
 ### Que risque-t-on en cas d'oubli ?
 
-Une amende par compte et par année, plus lourde pour certains États et certains soldes, et un risque de présomption de revenus non déclarés. Montants à vérifier à la date de publication. Une régularisation se prépare avec un professionnel.
+En principe 1 500 euros par compte ou par contrat et par déclaration omise, 10 000 euros pour certains États, 750 euros par portefeuille de crypto-actifs, et une majoration de 80 % des droits si des revenus ont été dissimulés. Une régularisation se prépare avec un professionnel.
 
 ### Mon pays d'accueil sait-il que j'ai un compte en France ?
 

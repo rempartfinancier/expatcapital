@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 70
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** La dépendance est la perte d'autonomie qui oblige à se faire aider pour les gestes du quotidien. Ses coûts s'inscrivent dans la durée, et les aides publiques dépendent le plus souvent de la résidence dans le pays qui les verse. Loin de votre pays d'origine, trois leviers se combinent : une assurance dépendance, une épargne dédiée et une anticipation juridique et familiale. Lisez la définition de la dépendance, les délais, les plafonds et les exclusions de tout contrat, et décidez avant que l'âge ou la santé ne limitent vos choix. Aucun montant de coût n'est affirmé ici : ils sont à chiffrer pour votre situation.
@@ -141,4 +141,4 @@ Commencez par la question du lieu et par un document écrit : elle conditionne l
 
 Ensuite, chiffrez deux scénarios, à domicile et en établissement, sur devis. Si une assurance entre dans la réflexion, comparez-la à votre patrimoine et à votre âge, et lisez la définition de la dépendance avant la prime.
 
-Expat Capital peut vous aider à poser ce calcul et à lire les contrats . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/), notamment [Famille expatriée : protéger le conjoint et les enfants](/protection-prevoyance/famille-expatriee-protection/).
+Expat Capital peut vous aider à poser ce calcul et à lire les contrats . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/), notamment [Famille expatriée : protéger le conjoint et les enfants](/protection-prevoyance/famille-expatriee-protection/).

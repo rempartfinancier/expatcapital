@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 120
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 > **La réponse en bref.** Après un décès à l'étranger, vos proches contactent d'abord l'ambassade ou le consulat du pays du défunt et, si un contrat existe, l'organisme d'assistance, avant d'engager des frais. Le décès se déclare à l'état civil local, qui établit un acte de décès ; pour un Français, la transcription de cet acte par le consulat de France n'est pas obligatoire, mais elle est recommandée. Le choix entre obsèques sur place et rapatriement suit d'abord les volontés du défunt. Les frais restent à la charge de la famille, sauf contrat qui les couvre. Préparez dès maintenant un dossier de secours : vos proches n'auront pas à le chercher le jour venu.
 
@@ -159,6 +159,6 @@ Pour la suite :
 - [Succession d'un expatrié dans l'Union européenne](/transmission-succession/succession-union-europeenne/) : la loi applicable et la préparation du testament.
 - [Succession hors Union européenne](/transmission-succession/succession-hors-union-europeenne/) pour les autres cas.
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à rassembler ce dossier de secours, à relire vos contrats d'assistance et de prévoyance et à repérer ce qui doit être confié à un notaire ou à un avocat local. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Nous vous aidons à rassembler ce dossier de secours, à relire vos contrats d'assistance et de prévoyance et à repérer ce qui doit être confié à un notaire ou à un avocat local. Pour un premier échange, [réservez un appel de 30 minutes](/contact/#rendez-vous). Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 > Cet article donne des repères généraux et ne constitue pas un conseil personnalisé. Les démarches décrites suivent la procédure française publiée par Service-Public ; celles d'un autre pays diffèrent. Les règles et délais évoluent : à vérifier à la date de publication. Aucun coût, délai ni décision d'une autorité ne peut être promis.

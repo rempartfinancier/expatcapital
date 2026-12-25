@@ -7,7 +7,7 @@ theme: protection-prevoyance
 zones: toutes
 ordre: 80
 parent: /protection-prevoyance/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 > **Résumé.** La responsabilité civile indemnise les personnes à qui vous causez un dommage ; la protection juridique finance, dans des limites fixées au contrat, votre défense en cas de litige. Un contrat souscrit dans votre pays d'origine ne suit pas toujours votre installation à l'étranger, et un litige local relève en principe du droit et d'un avocat du pays concerné. Vérifiez le territoire couvert, les plafonds, la date à laquelle le litige est né et les exclusions avant de signer. Les plafonds, délais et usages locaux cités sont à vérifier à la date de publication.
@@ -139,4 +139,4 @@ Elle offre en général des garanties de voyage limitées, conçues pour des sé
 
 Pour un logement loué, demandez à votre bailleur ce qu'il exige comme attestation avant l'emménagement, puis comparez les offres locales. Si une activité indépendante est en jeu, traitez la responsabilité professionnelle à part.
 
-Expat Capital peut vous aider à recenser vos contrats et à lire les garanties . La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).
+Expat Capital peut vous aider à recenser vos contrats et à lire les garanties . Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter]. Voir [notre accompagnement](/accompagnement/) ou [réserver un appel de 30 minutes](/contact/#rendez-vous). Les autres sujets de protection sont dans le [hub protection et prévoyance](/protection-prevoyance/).

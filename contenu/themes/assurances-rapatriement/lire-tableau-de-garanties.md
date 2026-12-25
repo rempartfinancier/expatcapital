@@ -7,7 +7,7 @@ theme: assurances-rapatriement
 zones: toutes
 ordre: 60
 parent: /assurances-rapatriement/
-maj: 2026-12-04
+maj: 2026-12-25
 prioritaire: oui
 ---
 **Résumé.** Deux contrats qui affichent la même garantie peuvent rembourser très différemment. Quatre mécanismes décident de la somme versée : la franchise (votre part d'abord), le plafond (le maximum versé), le délai de carence (la période où la garantie n'est pas encore active) et les exclusions (ce qui n'est jamais couvert). La base de remboursement, souvent oubliée, compte autant. Ce guide donne la méthode de lecture, avec un tableau fictif annoté. Les garanties, plafonds et carences varient selon l'assureur : seule la lecture de votre contrat permet de savoir ce qui est couvert.
@@ -128,6 +128,6 @@ Respectez le délai prévu au contrat, rassemblez les factures, les comptes rend
 
 Prenez un devis en cours, imprimez son tableau de garanties, puis appliquez les cinq étapes de lecture. Vous saurez alors lesquelles de ses lignes tiennent à l'épreuve d'un cas réel, et lesquelles ne sont que des affichages. Poursuivez avec [comparer des devis d'assurance expatrié](/assurances-rapatriement/comparer-devis-assurance-expatrie/), ou revenez au [fonctionnement d'une assurance santé internationale](/assurances-rapatriement/assurance-sante-internationale/).
 
-Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire un tableau de garanties. La mise en œuvre est confiée à des partenaires habilités [statut à confirmer]. Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
+Expat Capital accompagne les Français qui vivent à l'étranger. Vous pouvez [réserver un appel de 30 minutes](/contact/#rendez-vous) pour faire relire un tableau de garanties. Le cabinet est EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915). Rien ne démarre sans votre accord écrit, et la rémunération du cabinet vous est annoncée par écrit [à compléter].
 
 Cet article donne des repères généraux, sans conseil personnalisé. Les garanties, plafonds, franchises et carences varient selon les assureurs ; seule la lecture du contrat et l'examen de votre cas permettent de savoir ce qui est couvert. Retrouvez le thème sur la page [assurances de personnes et rapatriement](/assurances-rapatriement/).

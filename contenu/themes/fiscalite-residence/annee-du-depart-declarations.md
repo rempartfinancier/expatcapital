@@ -7,7 +7,7 @@ theme: fiscalite-residence
 zones: toutes
 ordre: 40
 parent: /fiscalite-residence/
-maj: 2026-12-04
+maj: 2026-12-25
 ---
 
 :::encadre retenir
@@ -104,7 +104,7 @@ Le principal écart d'un pays à l'autre est la période d'imposition. Quand ell
 L'année du départ, plusieurs obligations se superposent à la déclaration de revenus.
 
 - **Comptes à l'étranger.** Tant que vous êtes résident fiscal français, vous déclarez les comptes ouverts à l'étranger. Un compte ouvert dans le pays d'accueil avant votre date de départ est à examiner. Voir [déclarer ses comptes et contrats à l'étranger](/fiscalite-residence/declarer-comptes-contrats-etranger/).
-- **Exit tax.** Si vos titres dépassent les seuils, une déclaration spécifique accompagne la déclaration de revenus de l'année du départ ou de l'année suivante, selon le cas : à vérifier. Voir [exit tax](/fiscalite-residence/exit-tax-expatriation/).
+- **Exit tax.** Si vous y êtes soumis, les plus-values se déclarent l'année suivant le départ, avec la déclaration de revenus ; un sursis sur demande exige en plus une déclaration avant le départ. Voir [exit tax](/fiscalite-residence/exit-tax-expatriation/).
 - **Pays d'accueil.** Il peut exiger la déclaration de vos comptes et biens étrangers dès la première année (par exemple en Espagne ou aux États-Unis, selon leurs propres seuils, à vérifier).
 - **Banque.** La résidence indiquée à votre banque doit correspondre à celle que vous déclarez au fisc. Voir [banque française et non-résident](/epargne-investissement/banque-francaise-non-resident/).
 
