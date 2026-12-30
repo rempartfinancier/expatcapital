@@ -66,6 +66,7 @@ Contrat CSS : le HTML produit s'appuie sur assets/style.css. Le corps rendu par 
 ------------------------------------------------------------------------------------------------------
 """
 import functools
+import hashlib
 import html
 import json
 import os
@@ -339,6 +340,25 @@ def fil_ariane(fil):
     return f'<nav class="conteneur fil" aria-label="Fil d\'Ariane"><ol>{lis}</ol></nav>'
 
 
+def balises_partage(titre, url):
+    """og:image et twitter:image. Images faites par outils/og/generer.mjs ; image de secours sinon."""
+    nom = ("accueil" if url == "/" else "--".join(x for x in url.replace(".html", "").split("/") if x)) + ".jpg"
+    if not os.path.isfile(os.path.join(ASSETS, "og", nom)):
+        nom = "defaut.jpg"
+    try:
+        with open(os.path.join(ASSETS, "og", nom), "rb") as f:
+            v = hashlib.sha1(f.read()).hexdigest()[:8]
+    except OSError:
+        return ""
+    image = e(f"{CONFIG['site_url']}/assets/og/{nom}?v={v}")
+    return (f'<meta property="og:image" content="{image}">\n'
+            '<meta property="og:image:width" content="1200">\n'
+            '<meta property="og:image:height" content="630">\n'
+            f'<meta property="og:image:alt" content="{e(titre)}">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n'
+            f'<meta name="twitter:image" content="{image}">\n')
+
+
 def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None):
     noindex = CONFIG["noindex"] if noindex is None else noindex
     canon = CONFIG["site_url"] + url
@@ -362,7 +382,7 @@ def gabarit(titre, desc, url, corps, classe="", ld=None, fil=None, noindex=None)
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}">
-<meta name="theme-color" content="#F7F7F7">
+{balises_partage(titre, url)}<meta name="theme-color" content="#F7F7F7">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css{v}">
 {bloc_ld}</head>
@@ -641,7 +661,7 @@ def page_landing(d):
 <meta name="description" content="{e(d.get("desc", ""))}">
 <link rel="canonical" href="{e(CONFIG["site_url"] + d["url"])}">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#DCEBFD">
+{balises_partage(d["titre"], d["url"])}<meta name="theme-color" content="#DCEBFD">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/landing.css{v}">
 </head>

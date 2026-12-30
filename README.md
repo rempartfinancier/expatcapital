@@ -101,3 +101,7 @@ Liens internes, ancres et fichiers `/assets/` ; un h1 par page et titres sans sa
 3. Vérifier les seuils et règles cités à la date de publication.
 4. `python3 build.py` doit sortir avec le code 0 ; contrôler visuellement mobile et bureau.
 5. La branche `refonte-site` reste locale : Vercel déploie `main`, la fusion est une décision à part.
+
+## Images de partage (og:image, twitter:image)
+
+Une image 1200×630 par page, dans `assets/og/`. Après l'ajout d'une page ou un changement de titre : `node outils/og/generer.mjs` (Node 22+, Google Chrome), puis committer `assets/og/`, `outils/og/manifeste.json` et `site/`. Sans cela la page reprend `assets/og/defaut.jpg`. Photos, choix par page et mentions de risque : `outils/og/regles.mjs` ; la page `/credits-photos/` est régénérée à partir de cette table. Un produit à capital exposé doit être ajouté à la liste `RISQUES`.
