@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" />
+  <style>
+    /* Charte « carnet de conseiller » de assets/style.css : papier, encre, crayon rouge, Charter. */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      display: flex;
+      flex-direction: column;
+      background: #f6f3ec;
+      color: #0a1628;
+      font-family: Charter, "Bitstream Charter", Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    #cadre { flex: 1; min-height: 0; position: relative; overflow: hidden; border-bottom: 5px solid #0a1628; }
+    #photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #credit {
+      position: absolute; right: 0; top: 0;
+      background: rgba(10, 22, 40, 0.65); color: #fff;
+      font: 14px system-ui, sans-serif; padding: 5px 10px;
+    }
+    #bandeau { padding: 26px 60px 30px; }
+    h1 { font-weight: 700; line-height: 1.12; text-wrap: balance; width: 1080px; margin-bottom: 22px; }
+    .insecable { white-space: nowrap; }
+    #pied { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+    #mot { position: relative; font-weight: 700; font-size: 34px; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; padding-bottom: 6px; }
+    #mot em { font-weight: 400; color: #1f5476; margin-left: 0.2em; }
+    #mot::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #a8402a; transform: rotate(-1.2deg); }
+    #droite { font: 600 21px/1.3 system-ui, sans-serif; color: #5a6474; text-align: right; text-wrap: balance; padding-bottom: 3px; }
+    #droite.risque { color: #a8402a; }
+  </style>
+  <body>
+    <div id="cadre">
+      <img id="photo" alt="" />
+      <span id="credit"></span>
+    </div>
+    <div id="bandeau">
+      <h1 id="titre"></h1>
+      <div id="pied">
+        <span id="mot">Expat<em>Capital</em></span>
+        <span id="droite"></span>
+      </div>
+    </div>
+    <script>
+      const el = (id) => document.getElementById(id);
+      window.rendre = async (d) => {
+        const photo = el("photo");
+        photo.src = d.src;
+        photo.style.objectPosition = d.position;
+        el("credit").textContent = "Photo : " + d.credit;
+        el("droite").textContent = d.droite;
+        el("droite").className = d.risque ? "risque" : "";
+        const h1 = el("titre");
+        h1.replaceChildren();
+        // Ni un mot composé ni une ponctuation double ne passent à la ligne. L'espace
+        // reste ordinaire : l'espace insécable de Charter est deux fois trop large.
+        const mots = [];
+        for (const mot of d.titre.replace("Corée du Sud", "Corée\u0001du\u0001Sud").split(" ").map((m) => m.replaceAll("\u0001", " "))) {
+          if (mots.length && /^([:;?!»%€]|ans\b|millions?\b|milliards?\b)/.test(mot)) mots[mots.length - 1] += " " + mot;
+          else mots.push(mot);
+        }
+        for (const [i, mot] of mots.entries()) {
+          if (i) h1.append(" ");
+          const span = document.createElement("span");
+          if (/[- ]/.test(mot)) span.className = "insecable";
+          span.textContent = mot;
+          h1.append(span);
+        }
+        await document.fonts.ready;
+        await photo.decode();
+        // Deux lignes en grand, sinon trois en plus petit.
+        const tient = (lignes, taille) => {
+          h1.style.fontSize = taille + "px";
+          return h1.offsetHeight <= lignes * taille * 1.12 + 2 && h1.scrollWidth <= h1.clientWidth;
+        };
+        // D'abord une ligne avant et une ligne après les deux-points, si cela tient.
+        let ok = false;
+        const deuxPoints = [...h1.children].find((s) => s.textContent.endsWith(" :"));
+        if (deuxPoints) {
+          const saut = document.createElement("br");
+          deuxPoints.after(saut);
+          for (let t = 56; t >= 46 && !ok; t -= 2) ok = tient(2, t);
+          if (!ok) saut.remove();
+        }
+        if (!ok) for (const [lignes, max, min] of [[2, 56, 44], [3, 44, 34]]) {
+          for (let t = max; t >= min && !ok; t -= 2) ok = tient(lignes, t);
+          if (ok) break;
+        }
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+        return { ok, hauteurPhoto: el("cadre").offsetHeight };
+      };
+    </script>
+  </body>
+</html>
